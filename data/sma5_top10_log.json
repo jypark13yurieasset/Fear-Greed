@@ -1,76 +1,4 @@
 {
-  "2026-11-18": [
-    {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 5.55,
-      "rsi14": 47.75
-    },
-    {
-      "ticker": "TJX",
-      "name": "The TJX Companies, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": 4.45,
-      "rsi14": 53.41
-    },
-    {
-      "ticker": "CRWD",
-      "name": "CrowdStrike Holdings, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 4.3,
-      "rsi14": 50.03
-    },
-    {
-      "ticker": "FTNT",
-      "name": "Fortinet, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 3.57,
-      "rsi14": 39.97
-    },
-    {
-      "ticker": "CMG",
-      "name": "Chipotle Mexican Grill, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": 3.11,
-      "rsi14": 67.2
-    },
-    {
-      "ticker": "DIS",
-      "name": "The Walt Disney Company",
-      "sector": "Communication Services",
-      "dist_sma5": 2.79,
-      "rsi14": 69.59
-    },
-    {
-      "ticker": "TGT",
-      "name": "Target Corporation",
-      "sector": "Consumer Staples",
-      "dist_sma5": 2.66,
-      "rsi14": 60.22
-    },
-    {
-      "ticker": "SPCX",
-      "name": "SpaceX",
-      "sector": "Industrials",
-      "dist_sma5": 2.26,
-      "rsi14": 50.57
-    },
-    {
-      "ticker": "A",
-      "name": "Agilent Technologies, Inc.",
-      "sector": "Health Care",
-      "dist_sma5": 1.98,
-      "rsi14": 55.22
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 1.71,
-      "rsi14": 55.12
-    }
-  ],
   "2026-11-19": [
     {
       "ticker": "PANW",
@@ -501,6 +429,78 @@
       "sector": "Consumer Discretionary",
       "dist_sma5": 5.78,
       "rsi14": 51.95
+    }
+  ],
+  "2026-11-30": [
+    {
+      "ticker": "BE",
+      "name": "Bloom Energy Corporation",
+      "sector": "Industrials",
+      "dist_sma5": 15.51,
+      "rsi14": 50.83
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "sector": "Information Technology",
+      "dist_sma5": 12.89,
+      "rsi14": 55.27
+    },
+    {
+      "ticker": "STX",
+      "name": "Seagate Technology Holdings plc",
+      "sector": "Information Technology",
+      "dist_sma5": 10.59,
+      "rsi14": 50.0
+    },
+    {
+      "ticker": "WDC",
+      "name": "Western Digital Corporation",
+      "sector": "Information Technology",
+      "dist_sma5": 10.34,
+      "rsi14": 51.39
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 10.17,
+      "rsi14": 65.2
+    },
+    {
+      "ticker": "RKLB",
+      "name": "Rocket Lab Corporation",
+      "sector": "Industrials",
+      "dist_sma5": 9.51,
+      "rsi14": 49.4
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike Holdings, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 8.75,
+      "rsi14": 52.12
+    },
+    {
+      "ticker": "SNDK",
+      "name": "Sandisk Corporation",
+      "sector": "Information Technology",
+      "dist_sma5": 8.37,
+      "rsi14": 37.4
+    },
+    {
+      "ticker": "AXON",
+      "name": "Axon Enterprise, Inc.",
+      "sector": "Industrials",
+      "dist_sma5": 7.79,
+      "rsi14": 54.15
+    },
+    {
+      "ticker": "MRNA",
+      "name": "Moderna, Inc.",
+      "sector": "Health Care",
+      "dist_sma5": 7.62,
+      "rsi14": 58.58
     }
   ]
 }
