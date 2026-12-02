@@ -1,76 +1,4 @@
 {
-  "2026-11-20": [
-    {
-      "ticker": "PDD",
-      "name": "PDD Holdings Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": 3.92,
-      "rsi14": 57.78
-    },
-    {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 2.77,
-      "rsi14": 48.78
-    },
-    {
-      "ticker": "TJX",
-      "name": "The TJX Companies, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": 2.62,
-      "rsi14": 52.39
-    },
-    {
-      "ticker": "TGT",
-      "name": "Target Corporation",
-      "sector": "Consumer Staples",
-      "dist_sma5": 1.23,
-      "rsi14": 59.11
-    },
-    {
-      "ticker": "VZ",
-      "name": "Verizon Communications Inc.",
-      "sector": "Communication Services",
-      "dist_sma5": 0.77,
-      "rsi14": 55.89
-    },
-    {
-      "ticker": "T",
-      "name": "AT&T Inc.",
-      "sector": "Communication Services",
-      "dist_sma5": 0.71,
-      "rsi14": 50.4
-    },
-    {
-      "ticker": "WMT",
-      "name": "Walmart Inc.",
-      "sector": "Consumer Staples",
-      "dist_sma5": 0.39,
-      "rsi14": 63.98
-    },
-    {
-      "ticker": "DUK",
-      "name": "Duke Energy Corporation",
-      "sector": "Utilities",
-      "dist_sma5": -0.03,
-      "rsi14": 62.22
-    },
-    {
-      "ticker": "COST",
-      "name": "Costco Wholesale Corporation",
-      "sector": "Consumer Staples",
-      "dist_sma5": -0.1,
-      "rsi14": 69.6
-    },
-    {
-      "ticker": "MRSH",
-      "name": "Marsh & McLennan Companies, Inc.",
-      "sector": "Financials",
-      "dist_sma5": -0.11,
-      "rsi14": 60.64
-    }
-  ],
   "2026-11-23": [
     {
       "ticker": "NVDA",
@@ -501,6 +429,78 @@
       "sector": "Information Technology",
       "dist_sma5": 11.2,
       "rsi14": 45.91
+    }
+  ],
+  "2026-12-02": [
+    {
+      "ticker": "BE",
+      "name": "Bloom Energy Corporation",
+      "sector": "Industrials",
+      "dist_sma5": 17.44,
+      "rsi14": 58.48
+    },
+    {
+      "ticker": "PWR",
+      "name": "Quanta Services, Inc.",
+      "sector": "Industrials",
+      "dist_sma5": 10.55,
+      "rsi14": 61.64
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "sector": "Information Technology",
+      "dist_sma5": 9.59,
+      "rsi14": 58.54
+    },
+    {
+      "ticker": "CRWV",
+      "name": "CoreWeave, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 9.56,
+      "rsi14": 49.7
+    },
+    {
+      "ticker": "RKLB",
+      "name": "Rocket Lab Corporation",
+      "sector": "Industrials",
+      "dist_sma5": 8.88,
+      "rsi14": 54.26
+    },
+    {
+      "ticker": "ANET",
+      "name": "Arista Networks, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 8.63,
+      "rsi14": 56.74
+    },
+    {
+      "ticker": "LITE",
+      "name": "Lumentum Holdings Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 8.38,
+      "rsi14": 46.6
+    },
+    {
+      "ticker": "DDOG",
+      "name": "Datadog, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 8.33,
+      "rsi14": 47.74
+    },
+    {
+      "ticker": "DELL",
+      "name": "Dell Technologies Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 8.06,
+      "rsi14": 48.67
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group N.V.",
+      "sector": "Communication Services",
+      "dist_sma5": 7.54,
+      "rsi14": 41.3
     }
   ]
 }
