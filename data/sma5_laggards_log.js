@@ -1,76 +1,4 @@
 const SMA5_LAGGARDS_LOG = {
-  "2026-11-19": [
-    {
-      "ticker": "UNH",
-      "name": "UnitedHealth Group Incorporated",
-      "sector": "Health Care",
-      "dist_sma5": -12.55,
-      "rsi14": 24.19
-    },
-    {
-      "ticker": "MSTR",
-      "name": "Strategy Inc",
-      "sector": "Information Technology",
-      "dist_sma5": -11.68,
-      "rsi14": 22.68
-    },
-    {
-      "ticker": "HUM",
-      "name": "Humana Inc.",
-      "sector": "Health Care",
-      "dist_sma5": -10.39,
-      "rsi14": 36.61
-    },
-    {
-      "ticker": "FCX",
-      "name": "Freeport-McMoRan Inc.",
-      "sector": "Materials",
-      "dist_sma5": -9.14,
-      "rsi14": 23.72
-    },
-    {
-      "ticker": "NBIS",
-      "name": "Nebius Group N.V.",
-      "sector": "Communication Services",
-      "dist_sma5": -9.07,
-      "rsi14": 31.78
-    },
-    {
-      "ticker": "CRWV",
-      "name": "CoreWeave, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": -8.59,
-      "rsi14": 36.51
-    },
-    {
-      "ticker": "CRM",
-      "name": "Salesforce, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": -8.43,
-      "rsi14": 21.61
-    },
-    {
-      "ticker": "RKLB",
-      "name": "Rocket Lab Corporation",
-      "sector": "Industrials",
-      "dist_sma5": -8.29,
-      "rsi14": 40.89
-    },
-    {
-      "ticker": "ACN",
-      "name": "Accenture plc",
-      "sector": "Information Technology",
-      "dist_sma5": -7.66,
-      "rsi14": 37.22
-    },
-    {
-      "ticker": "NEM",
-      "name": "Newmont Corporation",
-      "sector": "Materials",
-      "dist_sma5": -7.24,
-      "rsi14": 33.63
-    }
-  ],
   "2026-11-20": [
     {
       "ticker": "NBIS",
@@ -501,6 +429,78 @@ const SMA5_LAGGARDS_LOG = {
       "sector": "Industrials",
       "dist_sma5": -1.57,
       "rsi14": 55.23
+    }
+  ],
+  "2026-12-01": [
+    {
+      "ticker": "CPRT",
+      "name": "Copart, Inc.",
+      "sector": "Industrials",
+      "dist_sma5": -6.06,
+      "rsi14": 43.89
+    },
+    {
+      "ticker": "CAH",
+      "name": "Cardinal Health, Inc.",
+      "sector": "Health Care",
+      "dist_sma5": -4.68,
+      "rsi14": 46.48
+    },
+    {
+      "ticker": "HCA",
+      "name": "HCA Healthcare, Inc.",
+      "sector": "Health Care",
+      "dist_sma5": -4.09,
+      "rsi14": 44.65
+    },
+    {
+      "ticker": "TJX",
+      "name": "The TJX Companies, Inc.",
+      "sector": "Consumer Discretionary",
+      "dist_sma5": -3.83,
+      "rsi14": 45.73
+    },
+    {
+      "ticker": "VRTX",
+      "name": "Vertex Pharmaceuticals Incorporated",
+      "sector": "Health Care",
+      "dist_sma5": -3.76,
+      "rsi14": 44.58
+    },
+    {
+      "ticker": "ACN",
+      "name": "Accenture plc",
+      "sector": "Information Technology",
+      "dist_sma5": -3.59,
+      "rsi14": 44.37
+    },
+    {
+      "ticker": "ROST",
+      "name": "Ross Stores, Inc.",
+      "sector": "Consumer Discretionary",
+      "dist_sma5": -3.54,
+      "rsi14": 39.24
+    },
+    {
+      "ticker": "SYK",
+      "name": "Stryker Corporation",
+      "sector": "Health Care",
+      "dist_sma5": -3.41,
+      "rsi14": 50.19
+    },
+    {
+      "ticker": "PGR",
+      "name": "The Progressive Corporation",
+      "sector": "Financials",
+      "dist_sma5": -3.32,
+      "rsi14": 45.3
+    },
+    {
+      "ticker": "AZO",
+      "name": "AutoZone, Inc.",
+      "sector": "Consumer Discretionary",
+      "dist_sma5": -3.25,
+      "rsi14": 48.48
     }
   ]
 };
