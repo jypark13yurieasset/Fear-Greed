@@ -1,76 +1,4 @@
 const SMA20_TOP10_LOG = {
-  "2026-11-25": [
-    {
-      "ticker": "APP",
-      "name": "AppLovin Corporation",
-      "sector": "Communication Services",
-      "dist_sma20": 7.41,
-      "rsi14": 58.32
-    },
-    {
-      "ticker": "PDD",
-      "name": "PDD Holdings Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma20": 7.35,
-      "rsi14": 63.94
-    },
-    {
-      "ticker": "TTWO",
-      "name": "Take-Two Interactive Software, Inc.",
-      "sector": "Communication Services",
-      "dist_sma20": 7.35,
-      "rsi14": 59.52
-    },
-    {
-      "ticker": "DIS",
-      "name": "The Walt Disney Company",
-      "sector": "Communication Services",
-      "dist_sma20": 6.36,
-      "rsi14": 68.86
-    },
-    {
-      "ticker": "CMG",
-      "name": "Chipotle Mexican Grill, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma20": 6.19,
-      "rsi14": 65.46
-    },
-    {
-      "ticker": "TGT",
-      "name": "Target Corporation",
-      "sector": "Consumer Staples",
-      "dist_sma20": 6.09,
-      "rsi14": 62.7
-    },
-    {
-      "ticker": "TJX",
-      "name": "The TJX Companies, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma20": 5.47,
-      "rsi14": 61.06
-    },
-    {
-      "ticker": "ORLY",
-      "name": "O'Reilly Automotive, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma20": 5.45,
-      "rsi14": 71.03
-    },
-    {
-      "ticker": "FTNT",
-      "name": "Fortinet, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": 5.22,
-      "rsi14": 45.6
-    },
-    {
-      "ticker": "LOW",
-      "name": "Lowe's Companies, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma20": 5.18,
-      "rsi14": 68.01
-    }
-  ],
   "2026-11-27": [
     {
       "ticker": "APP",
@@ -501,6 +429,78 @@ const SMA20_TOP10_LOG = {
       "sector": "Information Technology",
       "dist_sma20": 9.5,
       "rsi14": 53.15
+    }
+  ],
+  "2026-12-07": [
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": 24.25,
+      "rsi14": 70.29
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": 22.31,
+      "rsi14": 64.27
+    },
+    {
+      "ticker": "AXON",
+      "name": "Axon Enterprise, Inc.",
+      "sector": "Industrials",
+      "dist_sma20": 15.96,
+      "rsi14": 58.14
+    },
+    {
+      "ticker": "MRNA",
+      "name": "Moderna, Inc.",
+      "sector": "Health Care",
+      "dist_sma20": 11.9,
+      "rsi14": 61.51
+    },
+    {
+      "ticker": "CSCO",
+      "name": "Cisco Systems, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": 11.77,
+      "rsi14": 63.78
+    },
+    {
+      "ticker": "ALNY",
+      "name": "Alnylam Pharmaceuticals, Inc.",
+      "sector": "Health Care",
+      "dist_sma20": 10.33,
+      "rsi14": 54.12
+    },
+    {
+      "ticker": "IBM",
+      "name": "International Business Machines Corporation",
+      "sector": "Information Technology",
+      "dist_sma20": 9.44,
+      "rsi14": 65.71
+    },
+    {
+      "ticker": "DIS",
+      "name": "The Walt Disney Company",
+      "sector": "Communication Services",
+      "dist_sma20": 7.61,
+      "rsi14": 74.74
+    },
+    {
+      "ticker": "REGN",
+      "name": "Regeneron Pharmaceuticals, Inc.",
+      "sector": "Health Care",
+      "dist_sma20": 7.24,
+      "rsi14": 71.94
+    },
+    {
+      "ticker": "DASH",
+      "name": "DoorDash, Inc.",
+      "sector": "Consumer Discretionary",
+      "dist_sma20": 6.6,
+      "rsi14": 56.29
     }
   ]
 };
