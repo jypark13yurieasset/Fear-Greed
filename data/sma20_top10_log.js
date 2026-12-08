@@ -1,76 +1,4 @@
 const SMA20_TOP10_LOG = {
-  "2026-11-27": [
-    {
-      "ticker": "APP",
-      "name": "AppLovin Corporation",
-      "sector": "Communication Services",
-      "dist_sma20": 10.88,
-      "rsi14": 62.42
-    },
-    {
-      "ticker": "FTNT",
-      "name": "Fortinet, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": 8.73,
-      "rsi14": 49.74
-    },
-    {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": 8.18,
-      "rsi14": 55.98
-    },
-    {
-      "ticker": "PDD",
-      "name": "PDD Holdings Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma20": 7.98,
-      "rsi14": 65.62
-    },
-    {
-      "ticker": "TTWO",
-      "name": "Take-Two Interactive Software, Inc.",
-      "sector": "Communication Services",
-      "dist_sma20": 7.77,
-      "rsi14": 60.96
-    },
-    {
-      "ticker": "AXON",
-      "name": "Axon Enterprise, Inc.",
-      "sector": "Industrials",
-      "dist_sma20": 7.37,
-      "rsi14": 53.36
-    },
-    {
-      "ticker": "QCOM",
-      "name": "QUALCOMM Incorporated",
-      "sector": "Information Technology",
-      "dist_sma20": 7.25,
-      "rsi14": 56.25
-    },
-    {
-      "ticker": "DIS",
-      "name": "The Walt Disney Company",
-      "sector": "Communication Services",
-      "dist_sma20": 7.01,
-      "rsi14": 70.91
-    },
-    {
-      "ticker": "TGT",
-      "name": "Target Corporation",
-      "sector": "Consumer Staples",
-      "dist_sma20": 5.28,
-      "rsi14": 62.31
-    },
-    {
-      "ticker": "HONA",
-      "name": "Honeywell Aerospace Inc.",
-      "sector": "Industrials",
-      "dist_sma20": 5.28,
-      "rsi14": 57.49
-    }
-  ],
   "2026-11-30": [
     {
       "ticker": "PANW",
@@ -501,6 +429,78 @@ const SMA20_TOP10_LOG = {
       "sector": "Consumer Discretionary",
       "dist_sma20": 6.6,
       "rsi14": 56.29
+    }
+  ],
+  "2026-12-08": [
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": 31.09,
+      "rsi14": 70.58
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": 26.2,
+      "rsi14": 72.66
+    },
+    {
+      "ticker": "AXON",
+      "name": "Axon Enterprise, Inc.",
+      "sector": "Industrials",
+      "dist_sma20": 19.41,
+      "rsi14": 62.43
+    },
+    {
+      "ticker": "CSCO",
+      "name": "Cisco Systems, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": 17.12,
+      "rsi14": 69.79
+    },
+    {
+      "ticker": "IBM",
+      "name": "International Business Machines Corporation",
+      "sector": "Information Technology",
+      "dist_sma20": 15.89,
+      "rsi14": 73.14
+    },
+    {
+      "ticker": "MRNA",
+      "name": "Moderna, Inc.",
+      "sector": "Health Care",
+      "dist_sma20": 11.46,
+      "rsi14": 60.68
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike Holdings, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": 10.41,
+      "rsi14": 57.06
+    },
+    {
+      "ticker": "ALNY",
+      "name": "Alnylam Pharmaceuticals, Inc.",
+      "sector": "Health Care",
+      "dist_sma20": 9.98,
+      "rsi14": 54.61
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": 9.7,
+      "rsi14": 58.18
+    },
+    {
+      "ticker": "APP",
+      "name": "AppLovin Corporation",
+      "sector": "Communication Services",
+      "dist_sma20": 9.18,
+      "rsi14": 64.22
     }
   ]
 };

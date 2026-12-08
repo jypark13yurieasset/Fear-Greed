@@ -1,76 +1,4 @@
 const SMA5_LAGGARDS_LOG = {
-  "2026-11-27": [
-    {
-      "ticker": "MDT",
-      "name": "Medtronic plc",
-      "sector": "Health Care",
-      "dist_sma5": -2.3,
-      "rsi14": 41.2
-    },
-    {
-      "ticker": "EBAY",
-      "name": "eBay Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": -1.6,
-      "rsi14": 41.4
-    },
-    {
-      "ticker": "VRTX",
-      "name": "Vertex Pharmaceuticals Incorporated",
-      "sector": "Health Care",
-      "dist_sma5": -1.59,
-      "rsi14": 49.34
-    },
-    {
-      "ticker": "CEG",
-      "name": "Constellation Energy Corporation",
-      "sector": "Utilities",
-      "dist_sma5": -1.4,
-      "rsi14": 40.41
-    },
-    {
-      "ticker": "INTU",
-      "name": "Intuit Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": -0.68,
-      "rsi14": 30.09
-    },
-    {
-      "ticker": "LRCX",
-      "name": "Lam Research Corporation",
-      "sector": "Information Technology",
-      "dist_sma5": -0.36,
-      "rsi14": 39.13
-    },
-    {
-      "ticker": "MNST",
-      "name": "Monster Beverage Corporation",
-      "sector": "Consumer Staples",
-      "dist_sma5": -0.25,
-      "rsi14": 37.04
-    },
-    {
-      "ticker": "TMO",
-      "name": "Thermo Fisher Scientific Inc.",
-      "sector": "Health Care",
-      "dist_sma5": -0.19,
-      "rsi14": 48.03
-    },
-    {
-      "ticker": "TRGP",
-      "name": "Targa Resources Corp.",
-      "sector": "Energy",
-      "dist_sma5": -0.15,
-      "rsi14": 44.93
-    },
-    {
-      "ticker": "ABBV",
-      "name": "AbbVie Inc.",
-      "sector": "Health Care",
-      "dist_sma5": -0.13,
-      "rsi14": 53.63
-    }
-  ],
   "2026-11-30": [
     {
       "ticker": "VRTX",
@@ -501,6 +429,78 @@ const SMA5_LAGGARDS_LOG = {
       "sector": "Information Technology",
       "dist_sma5": -9.17,
       "rsi14": 43.2
+    }
+  ],
+  "2026-12-08": [
+    {
+      "ticker": "BE",
+      "name": "Bloom Energy Corporation",
+      "sector": "Industrials",
+      "dist_sma5": -10.34,
+      "rsi14": 47.48
+    },
+    {
+      "ticker": "ALAB",
+      "name": "Astera Labs, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -8.88,
+      "rsi14": 39.54
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "sector": "Consumer Discretionary",
+      "dist_sma5": -8.5,
+      "rsi14": 42.19
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group N.V.",
+      "sector": "Communication Services",
+      "dist_sma5": -8.39,
+      "rsi14": 39.42
+    },
+    {
+      "ticker": "CRWV",
+      "name": "CoreWeave, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -8.34,
+      "rsi14": 42.63
+    },
+    {
+      "ticker": "MSTR",
+      "name": "Strategy Inc",
+      "sector": "Information Technology",
+      "dist_sma5": -7.68,
+      "rsi14": 25.45
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "sector": "Information Technology",
+      "dist_sma5": -7.48,
+      "rsi14": 31.47
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -6.77,
+      "rsi14": 41.73
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm Holdings plc",
+      "sector": "Information Technology",
+      "dist_sma5": -6.69,
+      "rsi14": 37.84
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -6.34,
+      "rsi14": 42.89
     }
   ]
 };

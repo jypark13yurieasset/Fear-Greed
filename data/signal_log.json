@@ -1,117 +1,5 @@
 [
   {
-    "date": "2026-10-02",
-    "ticker": "MO",
-    "name": "Altria Group, Inc.",
-    "type": "dead",
-    "streak": 3,
-    "entry_price": 67.3499984741211
-  },
-  {
-    "date": "2026-10-02",
-    "ticker": "URI",
-    "name": "United Rentals, Inc.",
-    "type": "golden",
-    "streak": 1,
-    "entry_price": 1081.0400390625
-  },
-  {
-    "date": "2026-10-02",
-    "ticker": "COHR",
-    "name": "Coherent Corp.",
-    "type": "golden",
-    "streak": 2,
-    "entry_price": 337.0400085449219
-  },
-  {
-    "date": "2026-10-02",
-    "ticker": "CIEN",
-    "name": "Ciena Corporation",
-    "type": "golden",
-    "streak": 1,
-    "entry_price": 391.3399963378906
-  },
-  {
-    "date": "2026-10-02",
-    "ticker": "BDX",
-    "name": "Becton, Dickinson and Company",
-    "type": "dead",
-    "streak": 3,
-    "entry_price": 176.8000030517578
-  },
-  {
-    "date": "2026-10-02",
-    "ticker": "EBAY",
-    "name": "eBay Inc.",
-    "type": "dead",
-    "streak": 3,
-    "entry_price": 106.4000015258789
-  },
-  {
-    "date": "2026-10-02",
-    "ticker": "ALNY",
-    "name": "Alnylam Pharmaceuticals, Inc.",
-    "type": "dead",
-    "streak": 2,
-    "entry_price": 219.72000122070312
-  },
-  {
-    "date": "2026-10-05",
-    "ticker": "GOOG",
-    "name": "Alphabet Inc.",
-    "type": "golden",
-    "streak": 1,
-    "entry_price": 343.8299865722656
-  },
-  {
-    "date": "2026-10-05",
-    "ticker": "LLY",
-    "name": "Eli Lilly and Company",
-    "type": "dead",
-    "streak": 1,
-    "entry_price": 1143.1199951171875
-  },
-  {
-    "date": "2026-10-05",
-    "ticker": "CSCO",
-    "name": "Cisco Systems, Inc.",
-    "type": "golden",
-    "streak": 1,
-    "entry_price": 112.81999969482422
-  },
-  {
-    "date": "2026-10-05",
-    "ticker": "MRK",
-    "name": "Merck & Co., Inc.",
-    "type": "dead",
-    "streak": 1,
-    "entry_price": 139.5399932861328
-  },
-  {
-    "date": "2026-10-05",
-    "ticker": "PM",
-    "name": "Philip Morris International Inc.",
-    "type": "dead",
-    "streak": 2,
-    "entry_price": 189.52999877929688
-  },
-  {
-    "date": "2026-10-05",
-    "ticker": "PH",
-    "name": "Parker-Hannifin Corporation",
-    "type": "golden",
-    "streak": 2,
-    "entry_price": 975.6799926757812
-  },
-  {
-    "date": "2026-10-05",
-    "ticker": "MCK",
-    "name": "McKesson Corporation",
-    "type": "golden",
-    "streak": 1,
-    "entry_price": 915.4500122070312
-  },
-  {
     "date": "2026-10-05",
     "ticker": "ROST",
     "name": "Ross Stores, Inc.",
@@ -7998,5 +7886,117 @@
     "type": "dead",
     "streak": 3,
     "entry_price": 28.610000610351562
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "AVGO",
+    "name": "Broadcom Inc.",
+    "type": "dead",
+    "streak": 1,
+    "entry_price": 312.0400085449219
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "MRK",
+    "name": "Merck & Co., Inc.",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 143.85000610351562
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "DE",
+    "name": "Deere & Company",
+    "type": "golden",
+    "streak": 3,
+    "entry_price": 652.6900024414062
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "DHR",
+    "name": "Danaher Corporation",
+    "type": "golden",
+    "streak": 3,
+    "entry_price": 235.6199951171875
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "ACN",
+    "name": "Accenture plc",
+    "type": "golden",
+    "streak": 3,
+    "entry_price": 251.9499969482422
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "NEM",
+    "name": "Newmont Corporation",
+    "type": "golden",
+    "streak": 2,
+    "entry_price": 111.36000061035156
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "AMT",
+    "name": "American Tower Corporation",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 186.75999450683594
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "MCO",
+    "name": "Moody's Corporation",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 503.5299987792969
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "KKR",
+    "name": "KKR & Co. Inc.",
+    "type": "dead",
+    "streak": 2,
+    "entry_price": 93.13999938964844
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "MET",
+    "name": "MetLife, Inc.",
+    "type": "dead",
+    "streak": 2,
+    "entry_price": 99.55999755859375
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "TEL",
+    "name": "TE Connectivity plc",
+    "type": "dead",
+    "streak": 1,
+    "entry_price": 210.82000732421875
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "ETR",
+    "name": "Entergy Corporation",
+    "type": "dead",
+    "streak": 1,
+    "entry_price": 106.30999755859375
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "AZO",
+    "name": "AutoZone, Inc.",
+    "type": "dead",
+    "streak": 1,
+    "entry_price": 3018.949951171875
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "TRI",
+    "name": "Thomson Reuters Corporation",
+    "type": "golden",
+    "streak": 2,
+    "entry_price": 111.83999633789062
   }
 ]
