@@ -1,101 +1,5 @@
 [
   {
-    "date": "2026-10-05",
-    "ticker": "ROST",
-    "name": "Ross Stores, Inc.",
-    "type": "dead",
-    "streak": 1,
-    "entry_price": 226.3699951171875
-  },
-  {
-    "date": "2026-10-05",
-    "ticker": "URI",
-    "name": "United Rentals, Inc.",
-    "type": "golden",
-    "streak": 2,
-    "entry_price": 1074.280029296875
-  },
-  {
-    "date": "2026-10-05",
-    "ticker": "COHR",
-    "name": "Coherent Corp.",
-    "type": "golden",
-    "streak": 3,
-    "entry_price": 333.6400146484375
-  },
-  {
-    "date": "2026-10-05",
-    "ticker": "HUM",
-    "name": "Humana Inc.",
-    "type": "golden",
-    "streak": 1,
-    "entry_price": 404.07000732421875
-  },
-  {
-    "date": "2026-10-05",
-    "ticker": "ALNY",
-    "name": "Alnylam Pharmaceuticals, Inc.",
-    "type": "dead",
-    "streak": 3,
-    "entry_price": 219.88999938964844
-  },
-  {
-    "date": "2026-10-07",
-    "ticker": "AMZN",
-    "name": "Amazon.com, Inc.",
-    "type": "golden",
-    "streak": 1,
-    "entry_price": 259.9200134277344
-  },
-  {
-    "date": "2026-10-07",
-    "ticker": "GOOGL",
-    "name": "Alphabet Inc.",
-    "type": "golden",
-    "streak": 1,
-    "entry_price": 350.5
-  },
-  {
-    "date": "2026-10-07",
-    "ticker": "GOOG",
-    "name": "Alphabet Inc.",
-    "type": "golden",
-    "streak": 2,
-    "entry_price": 347.3699951171875
-  },
-  {
-    "date": "2026-10-07",
-    "ticker": "AVGO",
-    "name": "Broadcom Inc.",
-    "type": "golden",
-    "streak": 1,
-    "entry_price": 376.510009765625
-  },
-  {
-    "date": "2026-10-07",
-    "ticker": "LLY",
-    "name": "Eli Lilly and Company",
-    "type": "golden",
-    "streak": 1,
-    "entry_price": 1188.719970703125
-  },
-  {
-    "date": "2026-10-07",
-    "ticker": "CSCO",
-    "name": "Cisco Systems, Inc.",
-    "type": "golden",
-    "streak": 2,
-    "entry_price": 117.38999938964844
-  },
-  {
-    "date": "2026-10-07",
-    "ticker": "PG",
-    "name": "The Procter & Gamble Company",
-    "type": "golden",
-    "streak": 1,
-    "entry_price": 147.82000732421875
-  },
-  {
     "date": "2026-10-07",
     "ticker": "STX",
     "name": "Seagate Technology Holdings plc",
@@ -7998,5 +7902,101 @@
     "type": "golden",
     "streak": 2,
     "entry_price": 111.83999633789062
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "TSLA",
+    "name": "Tesla, Inc.",
+    "type": "dead",
+    "streak": 1,
+    "entry_price": 349.0199890136719
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "UNP",
+    "name": "Union Pacific Corporation",
+    "type": "dead",
+    "streak": 1,
+    "entry_price": 293.04998779296875
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "NEM",
+    "name": "Newmont Corporation",
+    "type": "golden",
+    "streak": 3,
+    "entry_price": 114.58000183105469
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "AMT",
+    "name": "American Tower Corporation",
+    "type": "golden",
+    "streak": 2,
+    "entry_price": 190.64999389648438
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "MCO",
+    "name": "Moody's Corporation",
+    "type": "golden",
+    "streak": 2,
+    "entry_price": 498.4599914550781
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "KKR",
+    "name": "KKR & Co. Inc.",
+    "type": "dead",
+    "streak": 3,
+    "entry_price": 92.88999938964844
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "FDX",
+    "name": "FedEx Corporation",
+    "type": "dead",
+    "streak": 1,
+    "entry_price": 307.1600036621094
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "TEL",
+    "name": "TE Connectivity plc",
+    "type": "dead",
+    "streak": 2,
+    "entry_price": 210.02000427246094
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "ETR",
+    "name": "Entergy Corporation",
+    "type": "dead",
+    "streak": 2,
+    "entry_price": 107.0199966430664
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "PYPL",
+    "name": "PayPal Holdings, Inc.",
+    "type": "dead",
+    "streak": 1,
+    "entry_price": 56.810001373291016
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "SHOP",
+    "name": "Shopify Inc.",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 154.0800018310547
+  },
+  {
+    "date": "2026-12-09",
+    "ticker": "TRI",
+    "name": "Thomson Reuters Corporation",
+    "type": "golden",
+    "streak": 3,
+    "entry_price": 111.62999725341797
   }
 ]
