@@ -1,76 +1,4 @@
 const SMA20_LAGGARDS_LOG = {
-  "2026-12-01": [
-    {
-      "ticker": "MSTR",
-      "name": "Strategy Inc",
-      "sector": "Information Technology",
-      "dist_sma20": -17.64,
-      "rsi14": 33.86
-    },
-    {
-      "ticker": "INTU",
-      "name": "Intuit Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": -13.16,
-      "rsi14": 31.92
-    },
-    {
-      "ticker": "NBIS",
-      "name": "Nebius Group N.V.",
-      "sector": "Communication Services",
-      "dist_sma20": -8.87,
-      "rsi14": 41.73
-    },
-    {
-      "ticker": "ELV",
-      "name": "Elevance Health, Inc.",
-      "sector": "Health Care",
-      "dist_sma20": -8.46,
-      "rsi14": 35.47
-    },
-    {
-      "ticker": "EBAY",
-      "name": "eBay Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma20": -8.01,
-      "rsi14": 35.54
-    },
-    {
-      "ticker": "SNDK",
-      "name": "Sandisk Corporation",
-      "sector": "Information Technology",
-      "dist_sma20": -7.23,
-      "rsi14": 39.78
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Microsoft Corporation",
-      "sector": "Information Technology",
-      "dist_sma20": -7.13,
-      "rsi14": 34.19
-    },
-    {
-      "ticker": "MDT",
-      "name": "Medtronic plc",
-      "sector": "Health Care",
-      "dist_sma20": -7.03,
-      "rsi14": 35.91
-    },
-    {
-      "ticker": "WDAY",
-      "name": "Workday, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": -6.9,
-      "rsi14": 35.29
-    },
-    {
-      "ticker": "UNH",
-      "name": "UnitedHealth Group Incorporated",
-      "sector": "Health Care",
-      "dist_sma20": -6.82,
-      "rsi14": 38.14
-    }
-  ],
   "2026-12-02": [
     {
       "ticker": "MSTR",
@@ -501,6 +429,78 @@ const SMA20_LAGGARDS_LOG = {
       "sector": "Information Technology",
       "dist_sma20": -7.11,
       "rsi14": 41.58
+    }
+  ],
+  "2026-12-10": [
+    {
+      "ticker": "MSTR",
+      "name": "Strategy Inc",
+      "sector": "Information Technology",
+      "dist_sma20": -22.1,
+      "rsi14": 29.06
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "sector": "Information Technology",
+      "dist_sma20": -14.95,
+      "rsi14": 31.03
+    },
+    {
+      "ticker": "ALAB",
+      "name": "Astera Labs, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": -12.32,
+      "rsi14": 40.13
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": -11.92,
+      "rsi14": 41.05
+    },
+    {
+      "ticker": "LRCX",
+      "name": "Lam Research Corporation",
+      "sector": "Information Technology",
+      "dist_sma20": -11.6,
+      "rsi14": 37.33
+    },
+    {
+      "ticker": "NOW",
+      "name": "ServiceNow, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": -11.55,
+      "rsi14": 25.34
+    },
+    {
+      "ticker": "ROST",
+      "name": "Ross Stores, Inc.",
+      "sector": "Consumer Discretionary",
+      "dist_sma20": -11.42,
+      "rsi14": 27.1
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": -11.4,
+      "rsi14": 26.31
+    },
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": -11.03,
+      "rsi14": 38.22
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm Holdings plc",
+      "sector": "Information Technology",
+      "dist_sma20": -11.0,
+      "rsi14": 38.65
     }
   ]
 };

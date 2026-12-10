@@ -1,76 +1,4 @@
 const SMA5_LAGGARDS_LOG = {
-  "2026-12-01": [
-    {
-      "ticker": "CPRT",
-      "name": "Copart, Inc.",
-      "sector": "Industrials",
-      "dist_sma5": -6.06,
-      "rsi14": 43.89
-    },
-    {
-      "ticker": "CAH",
-      "name": "Cardinal Health, Inc.",
-      "sector": "Health Care",
-      "dist_sma5": -4.68,
-      "rsi14": 46.48
-    },
-    {
-      "ticker": "HCA",
-      "name": "HCA Healthcare, Inc.",
-      "sector": "Health Care",
-      "dist_sma5": -4.09,
-      "rsi14": 44.65
-    },
-    {
-      "ticker": "TJX",
-      "name": "The TJX Companies, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": -3.83,
-      "rsi14": 45.73
-    },
-    {
-      "ticker": "VRTX",
-      "name": "Vertex Pharmaceuticals Incorporated",
-      "sector": "Health Care",
-      "dist_sma5": -3.76,
-      "rsi14": 44.58
-    },
-    {
-      "ticker": "ACN",
-      "name": "Accenture plc",
-      "sector": "Information Technology",
-      "dist_sma5": -3.59,
-      "rsi14": 44.37
-    },
-    {
-      "ticker": "ROST",
-      "name": "Ross Stores, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": -3.54,
-      "rsi14": 39.24
-    },
-    {
-      "ticker": "SYK",
-      "name": "Stryker Corporation",
-      "sector": "Health Care",
-      "dist_sma5": -3.41,
-      "rsi14": 50.19
-    },
-    {
-      "ticker": "PGR",
-      "name": "The Progressive Corporation",
-      "sector": "Financials",
-      "dist_sma5": -3.32,
-      "rsi14": 45.3
-    },
-    {
-      "ticker": "AZO",
-      "name": "AutoZone, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": -3.25,
-      "rsi14": 48.48
-    }
-  ],
   "2026-12-02": [
     {
       "ticker": "CPRT",
@@ -501,6 +429,78 @@ const SMA5_LAGGARDS_LOG = {
       "sector": "Information Technology",
       "dist_sma5": -2.76,
       "rsi14": 33.72
+    }
+  ],
+  "2026-12-10": [
+    {
+      "ticker": "SNDK",
+      "name": "Sandisk Corporation",
+      "sector": "Information Technology",
+      "dist_sma5": -7.49,
+      "rsi14": 38.8
+    },
+    {
+      "ticker": "BE",
+      "name": "Bloom Energy Corporation",
+      "sector": "Industrials",
+      "dist_sma5": -7.38,
+      "rsi14": 45.25
+    },
+    {
+      "ticker": "URI",
+      "name": "United Rentals, Inc.",
+      "sector": "Industrials",
+      "dist_sma5": -6.64,
+      "rsi14": 44.36
+    },
+    {
+      "ticker": "MET",
+      "name": "MetLife, Inc.",
+      "sector": "Financials",
+      "dist_sma5": -6.32,
+      "rsi14": 28.81
+    },
+    {
+      "ticker": "GEV",
+      "name": "GE Vernova Inc.",
+      "sector": "Industrials",
+      "dist_sma5": -6.25,
+      "rsi14": 37.81
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike Holdings, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -6.24,
+      "rsi14": 48.34
+    },
+    {
+      "ticker": "CAT",
+      "name": "Caterpillar Inc.",
+      "sector": "Industrials",
+      "dist_sma5": -5.95,
+      "rsi14": 35.92
+    },
+    {
+      "ticker": "LRCX",
+      "name": "Lam Research Corporation",
+      "sector": "Information Technology",
+      "dist_sma5": -5.94,
+      "rsi14": 37.33
+    },
+    {
+      "ticker": "GLW",
+      "name": "Corning Incorporated",
+      "sector": "Information Technology",
+      "dist_sma5": -5.82,
+      "rsi14": 40.69
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group N.V.",
+      "sector": "Communication Services",
+      "dist_sma5": -5.66,
+      "rsi14": 39.72
     }
   ]
 };
