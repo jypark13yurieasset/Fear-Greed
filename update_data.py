@@ -312,7 +312,7 @@ def get_assets_by_market_cap():
             for tr in tr_blocks:
                 rank_match = re.search(r'class="rank-td[^"]*"[^>]*>\s*(\d+)', tr)
                 name_match = re.search(r'class="company-name">([^<]+)</div>', tr)
-                code_match = re.search(r'class="company-code">(?:<span[^>]*></span>)?\s*([^<]+?)\s*</div>', tr)
+                code_match = re.search(r'class="company-code">(?:<span[^>]*>[^<]*</span>)?\s*([^<]+?)\s*</div>', tr)
                 mcap_match = re.search(r'<td class="td-right"[^>]*data-sort="\d+">\s*(\$[^<]+)\s*</td>', tr)
                 
                 if rank_match and name_match and mcap_match:
