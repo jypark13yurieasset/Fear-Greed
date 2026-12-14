@@ -1,76 +1,4 @@
 const SMA5_LAGGARDS_LOG = {
-  "2026-12-03": [
-    {
-      "ticker": "DXCM",
-      "name": "DexCom, Inc.",
-      "sector": "Health Care",
-      "dist_sma5": -12.57,
-      "rsi14": 33.15
-    },
-    {
-      "ticker": "MSTR",
-      "name": "Strategy Inc",
-      "sector": "Information Technology",
-      "dist_sma5": -11.63,
-      "rsi14": 27.37
-    },
-    {
-      "ticker": "CPRT",
-      "name": "Copart, Inc.",
-      "sector": "Industrials",
-      "dist_sma5": -9.14,
-      "rsi14": 32.88
-    },
-    {
-      "ticker": "CRM",
-      "name": "Salesforce, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": -4.9,
-      "rsi14": 30.9
-    },
-    {
-      "ticker": "ADSK",
-      "name": "Autodesk, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": -3.23,
-      "rsi14": 41.49
-    },
-    {
-      "ticker": "ADBE",
-      "name": "Adobe Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": -3.19,
-      "rsi14": 35.73
-    },
-    {
-      "ticker": "ABT",
-      "name": "Abbott Laboratories",
-      "sector": "Health Care",
-      "dist_sma5": -3.18,
-      "rsi14": 41.2
-    },
-    {
-      "ticker": "ROST",
-      "name": "Ross Stores, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": -3.17,
-      "rsi14": 35.77
-    },
-    {
-      "ticker": "WDAY",
-      "name": "Workday, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": -3.03,
-      "rsi14": 34.87
-    },
-    {
-      "ticker": "NOW",
-      "name": "ServiceNow, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": -2.9,
-      "rsi14": 27.91
-    }
-  ],
   "2026-12-04": [
     {
       "ticker": "MSTR",
@@ -501,6 +429,78 @@ const SMA5_LAGGARDS_LOG = {
       "sector": "Energy",
       "dist_sma5": -5.83,
       "rsi14": 26.07
+    }
+  ],
+  "2026-12-14": [
+    {
+      "ticker": "BMY",
+      "name": "Bristol-Myers Squibb Company",
+      "sector": "Health Care",
+      "dist_sma5": -8.61,
+      "rsi14": 30.72
+    },
+    {
+      "ticker": "CRWV",
+      "name": "CoreWeave, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -8.47,
+      "rsi14": 38.14
+    },
+    {
+      "ticker": "TTWO",
+      "name": "Take-Two Interactive Software, Inc.",
+      "sector": "Communication Services",
+      "dist_sma5": -8.28,
+      "rsi14": 42.58
+    },
+    {
+      "ticker": "DELL",
+      "name": "Dell Technologies Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -8.14,
+      "rsi14": 39.38
+    },
+    {
+      "ticker": "SLB",
+      "name": "SLB N.V.",
+      "sector": "Energy",
+      "dist_sma5": -7.25,
+      "rsi14": 28.38
+    },
+    {
+      "ticker": "MSTR",
+      "name": "Strategy Inc",
+      "sector": "Information Technology",
+      "dist_sma5": -7.17,
+      "rsi14": 26.8
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group N.V.",
+      "sector": "Communication Services",
+      "dist_sma5": -6.55,
+      "rsi14": 37.84
+    },
+    {
+      "ticker": "HPE",
+      "name": "Hewlett Packard Enterprise Company",
+      "sector": "Information Technology",
+      "dist_sma5": -6.51,
+      "rsi14": 40.16
+    },
+    {
+      "ticker": "AFL",
+      "name": "Aflac Incorporated",
+      "sector": "Financials",
+      "dist_sma5": -6.28,
+      "rsi14": 23.01
+    },
+    {
+      "ticker": "APO",
+      "name": "Apollo Global Management, Inc.",
+      "sector": "Financials",
+      "dist_sma5": -6.09,
+      "rsi14": 32.44
     }
   ]
 };

@@ -2,937 +2,937 @@
   "NVDA": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "AAPL": {
     "type": "dead",
-    "count": 2,
-    "last_seen": "2026-12-11"
+    "count": 3,
+    "last_seen": "2026-12-14"
   },
   "MSFT": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "AMZN": {
     "type": "dead",
-    "count": 2,
-    "last_seen": "2026-12-11"
+    "count": 3,
+    "last_seen": "2026-12-14"
   },
   "GOOGL": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "GOOG": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "AVGO": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "META": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "TSLA": {
-    "type": "dead",
-    "count": 3,
-    "last_seen": "2026-12-11"
+    "type": null,
+    "count": 0,
+    "last_seen": "2026-12-14"
   },
   "MU": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "BRK.B": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "LLY": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "JPM": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "WMT": {
-    "type": null,
-    "count": 0,
-    "last_seen": "2026-12-11"
+    "type": "dead",
+    "count": 1,
+    "last_seen": "2026-12-14"
   },
   "AMD": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "V": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "JNJ": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "INTC": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "XOM": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "AMAT": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "MA": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ABBV": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "CSCO": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "CAT": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "LRCX": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "COST": {
-    "type": null,
-    "count": 0,
-    "last_seen": "2026-12-11"
+    "type": "dead",
+    "count": 1,
+    "last_seen": "2026-12-14"
   },
   "BAC": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ORCL": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "GE": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "UNH": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "KO": {
-    "type": null,
-    "count": 0,
-    "last_seen": "2026-12-11"
+    "type": "dead",
+    "count": 1,
+    "last_seen": "2026-12-14"
   },
   "HD": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "PG": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "MS": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "CVX": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "NFLX": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "MRK": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "PLTR": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "KLAC": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "GS": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "GEV": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "PM": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "PANW": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "IBM": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "RTX": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "TXN": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "WFC": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "SNDK": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "DELL": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "LIN": {
     "type": "dead",
-    "count": 1,
-    "last_seen": "2026-12-11"
+    "count": 2,
+    "last_seen": "2026-12-14"
   },
   "AXP": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "C": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "MRVL": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "APH": {
     "type": "dead",
-    "count": 2,
-    "last_seen": "2026-12-11"
+    "count": 3,
+    "last_seen": "2026-12-14"
   },
   "AMGN": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ANET": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "MCD": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "CRWD": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "PEP": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "TMO": {
     "type": "dead",
-    "count": 1,
-    "last_seen": "2026-12-11"
+    "count": 2,
+    "last_seen": "2026-12-14"
   },
   "TMUS": {
     "type": "dead",
-    "count": 2,
-    "last_seen": "2026-12-11"
+    "count": 3,
+    "last_seen": "2026-12-14"
   },
   "WDC": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "QCOM": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "STX": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "NEE": {
     "type": "dead",
-    "count": 1,
-    "last_seen": "2026-12-11"
+    "count": 2,
+    "last_seen": "2026-12-14"
   },
   "ADI": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "BA": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "VZ": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "APP": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "DIS": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "TJX": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "GLW": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "SCHW": {
     "type": "dead",
-    "count": 1,
-    "last_seen": "2026-12-11"
+    "count": 2,
+    "last_seen": "2026-12-14"
   },
   "DE": {
     "type": "dead",
-    "count": 1,
-    "last_seen": "2026-12-11"
+    "count": 2,
+    "last_seen": "2026-12-14"
   },
   "UNP": {
-    "type": "dead",
-    "count": 3,
-    "last_seen": "2026-12-11"
+    "type": null,
+    "count": 0,
+    "last_seen": "2026-12-14"
   },
   "WELL": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ABT": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "GILD": {
-    "type": null,
-    "count": 0,
-    "last_seen": "2026-12-11"
+    "type": "dead",
+    "count": 1,
+    "last_seen": "2026-12-14"
   },
   "ETN": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "BLK": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "UBER": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ISRG": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "BX": {
     "type": "dead",
-    "count": 2,
-    "last_seen": "2026-12-11"
+    "count": 3,
+    "last_seen": "2026-12-14"
   },
   "BKNG": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "T": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "DHR": {
     "type": "dead",
-    "count": 2,
-    "last_seen": "2026-12-11"
+    "count": 3,
+    "last_seen": "2026-12-14"
   },
   "CB": {
     "type": "dead",
-    "count": 1,
-    "last_seen": "2026-12-11"
+    "count": 2,
+    "last_seen": "2026-12-14"
   },
   "PFE": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "CRM": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "PGR": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "VRTX": {
-    "type": "dead",
-    "count": 2,
-    "last_seen": "2026-12-11"
+    "type": null,
+    "count": 0,
+    "last_seen": "2026-12-14"
   },
   "CVS": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "SPGI": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "PLD": {
-    "type": "dead",
-    "count": 1,
-    "last_seen": "2026-12-11"
+    "type": null,
+    "count": 0,
+    "last_seen": "2026-12-14"
   },
   "COP": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "LOW": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "COF": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "LMT": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "SYK": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "MO": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "PH": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "SBUX": {
-    "type": "dead",
-    "count": 1,
-    "last_seen": "2026-12-11"
+    "type": null,
+    "count": 0,
+    "last_seen": "2026-12-14"
   },
   "BMY": {
     "type": "dead",
-    "count": 1,
-    "last_seen": "2026-12-11"
+    "count": 2,
+    "last_seen": "2026-12-14"
   },
   "VRT": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "FTNT": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "SO": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "NOW": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "HWM": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "MDT": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "TT": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "NEM": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "CDNS": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "HOOD": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "DUK": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "GD": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "BNY": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "PWR": {
-    "type": null,
-    "count": 0,
-    "last_seen": "2026-12-11"
+    "type": "dead",
+    "count": 1,
+    "last_seen": "2026-12-14"
   },
   "PNC": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "EQIX": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "MAR": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ADP": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "USB": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "MNST": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "UPS": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "DDOG": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "WM": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "MCK": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "CMI": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "HCA": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "CSX": {
     "type": "dead",
-    "count": 2,
-    "last_seen": "2026-12-11"
+    "count": 3,
+    "last_seen": "2026-12-14"
   },
   "ELV": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "WMB": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ABNB": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "FCX": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ADBE": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "SHW": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "MRSH": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "JCI": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "MCO": {
     "type": "dead",
-    "count": 1,
-    "last_seen": "2026-12-11"
+    "count": 2,
+    "last_seen": "2026-12-14"
   },
   "CME": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "CEG": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "CMCSA": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "KKR": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ACN": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "SNPS": {
-    "type": null,
-    "count": 0,
-    "last_seen": "2026-12-11"
+    "type": "golden",
+    "count": 1,
+    "last_seen": "2026-12-14"
   },
   "MMM": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "DASH": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ECL": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "VLO": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "RCL": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ITW": {
     "type": "dead",
-    "count": 2,
-    "last_seen": "2026-12-11"
+    "count": 3,
+    "last_seen": "2026-12-14"
   },
   "HONA": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "MDLZ": {
     "type": "dead",
-    "count": 1,
-    "last_seen": "2026-12-11"
+    "count": 2,
+    "last_seen": "2026-12-14"
   },
   "NOC": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "EMR": {
     "type": "dead",
-    "count": 2,
-    "last_seen": "2026-12-11"
+    "count": 3,
+    "last_seen": "2026-12-14"
   },
   "MPC": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "AMT": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "HLT": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "AON": {
-    "type": null,
-    "count": 0,
-    "last_seen": "2026-12-11"
+    "type": "dead",
+    "count": 1,
+    "last_seen": "2026-12-14"
   },
   "CI": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "CL": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "TDG": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "AEP": {
     "type": "dead",
-    "count": 2,
-    "last_seen": "2026-12-11"
+    "count": 3,
+    "last_seen": "2026-12-14"
   },
   "INTU": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ICE": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ORLY": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "FDX": {
-    "type": "dead",
-    "count": 3,
-    "last_seen": "2026-12-11"
+    "type": null,
+    "count": 0,
+    "last_seen": "2026-12-14"
   },
   "SPG": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "HON": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "TRV": {
     "type": "dead",
-    "count": 1,
-    "last_seen": "2026-12-11"
+    "count": 2,
+    "last_seen": "2026-12-14"
   },
   "CTAS": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "NSC": {
     "type": "dead",
-    "count": 1,
-    "last_seen": "2026-12-11"
+    "count": 2,
+    "last_seen": "2026-12-14"
   },
   "CRH": {
-    "type": null,
-    "count": 0,
-    "last_seen": "2026-12-11"
+    "type": "dead",
+    "count": 1,
+    "last_seen": "2026-12-14"
   },
   "KMI": {
-    "type": null,
-    "count": 0,
-    "last_seen": "2026-12-11"
+    "type": "dead",
+    "count": 1,
+    "last_seen": "2026-12-14"
   },
   "PSX": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "MSI": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "APD": {
     "type": "dead",
-    "count": 2,
-    "last_seen": "2026-12-11"
+    "count": 3,
+    "last_seen": "2026-12-14"
   },
   "EOG": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "NXPI": {
-    "type": null,
-    "count": 0,
-    "last_seen": "2026-12-11"
+    "type": "dead",
+    "count": 1,
+    "last_seen": "2026-12-14"
   },
   "URI": {
-    "type": null,
-    "count": 0,
-    "last_seen": "2026-12-11"
+    "type": "dead",
+    "count": 1,
+    "last_seen": "2026-12-14"
   },
   "REGN": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "GM": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ROST": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "APO": {
     "type": "dead",
-    "count": 2,
-    "last_seen": "2026-12-11"
+    "count": 3,
+    "last_seen": "2026-12-14"
   },
   "SLB": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "BSX": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "RSG": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "WBD": {
     "type": null,
@@ -942,57 +942,57 @@
   "NKE": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "COHR": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "AJG": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ALL": {
     "type": "dead",
-    "count": 1,
-    "last_seen": "2026-12-11"
+    "count": 2,
+    "last_seen": "2026-12-14"
   },
   "TFC": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "GWW": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "MPWR": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "PCAR": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "DLR": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "AFL": {
     "type": "dead",
-    "count": 2,
-    "last_seen": "2026-12-11"
+    "count": 3,
+    "last_seen": "2026-12-14"
   },
   "D": {
     "type": "dead",
-    "count": 1,
-    "last_seen": "2026-12-11"
+    "count": 2,
+    "last_seen": "2026-12-14"
   },
   "FIX": {
     "type": null,
@@ -1002,12 +1002,12 @@
   "DAL": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "SRE": {
-    "type": null,
-    "count": 0,
-    "last_seen": "2026-12-11"
+    "type": "dead",
+    "count": 1,
+    "last_seen": "2026-12-14"
   },
   "CIEN": {
     "type": null,
@@ -1017,12 +1017,12 @@
   "O": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "TGT": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "CARR": {
     "type": null,
@@ -1032,27 +1032,27 @@
   "MET": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "PSA": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "TER": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "COR": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "TEL": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "CTVA": {
     "type": null,
@@ -1062,62 +1062,62 @@
   "LITE": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "LHX": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "CAH": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "FAST": {
     "type": "dead",
-    "count": 2,
-    "last_seen": "2026-12-11"
+    "count": 3,
+    "last_seen": "2026-12-14"
   },
   "TRGP": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "OKE": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "HPE": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "EW": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "AME": {
     "type": "dead",
-    "count": 2,
-    "last_seen": "2026-12-11"
+    "count": 3,
+    "last_seen": "2026-12-14"
   },
   "ETR": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "KEYS": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "F": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ROK": {
     "type": null,
@@ -1127,7 +1127,7 @@
   "BKR": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "FITB": {
     "type": null,
@@ -1137,7 +1137,7 @@
   "AZO": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "EA": {
     "type": null,
@@ -1146,13 +1146,13 @@
   },
   "XEL": {
     "type": "dead",
-    "count": 2,
-    "last_seen": "2026-12-11"
+    "count": 3,
+    "last_seen": "2026-12-14"
   },
   "EBAY": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "VST": {
     "type": null,
@@ -1160,9 +1160,9 @@
     "last_seen": "2026-12-09"
   },
   "NUE": {
-    "type": null,
-    "count": 0,
-    "last_seen": "2026-12-11"
+    "type": "dead",
+    "count": 1,
+    "last_seen": "2026-12-14"
   },
   "FLEX": {
     "type": "golden",
@@ -1172,42 +1172,42 @@
   "CVNA": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "EXC": {
     "type": "dead",
-    "count": 2,
-    "last_seen": "2026-12-11"
+    "count": 3,
+    "last_seen": "2026-12-14"
   },
   "OXY": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "FANG": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "AXON": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "NDAQ": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "HUM": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "TTWO": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "STT": {
     "type": null,
@@ -1222,42 +1222,42 @@
   "DVN": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "GRMN": {
     "type": "dead",
-    "count": 1,
-    "last_seen": "2026-12-11"
+    "count": 2,
+    "last_seen": "2026-12-14"
   },
   "MCHP": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "YUM": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "CMG": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "KDP": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ODFL": {
     "type": "dead",
-    "count": 2,
-    "last_seen": "2026-12-11"
+    "count": 3,
+    "last_seen": "2026-12-14"
   },
   "VTR": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "DHI": {
     "type": null,
@@ -1266,13 +1266,13 @@
   },
   "WAB": {
     "type": "dead",
-    "count": 1,
-    "last_seen": "2026-12-11"
+    "count": 2,
+    "last_seen": "2026-12-14"
   },
   "IDXX": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "AMP": {
     "type": null,
@@ -1282,12 +1282,12 @@
   "MSCI": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ADSK": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "COIN": {
     "type": null,
@@ -1297,12 +1297,12 @@
   "BDX": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "LYV": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "UAL": {
     "type": null,
@@ -1340,9 +1340,9 @@
     "last_seen": "2026-08-06"
   },
   "PYPL": {
-    "type": "dead",
-    "count": 3,
-    "last_seen": "2026-12-11"
+    "type": null,
+    "count": 0,
+    "last_seen": "2026-12-14"
   },
   "VMC": {
     "type": null,
@@ -1366,8 +1366,8 @@
   },
   "KMB": {
     "type": "dead",
-    "count": 2,
-    "last_seen": "2026-12-11"
+    "count": 3,
+    "last_seen": "2026-12-14"
   },
   "KVUE": {
     "type": null,
@@ -1376,8 +1376,8 @@
   },
   "PAYX": {
     "type": "dead",
-    "count": 1,
-    "last_seen": "2026-12-11"
+    "count": 2,
+    "last_seen": "2026-12-14"
   },
   "HIG": {
     "type": null,
@@ -1392,7 +1392,7 @@
   "WAT": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ADM": {
     "type": null,
@@ -1407,12 +1407,12 @@
   "A": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ROP": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "HBAN": {
     "type": null,
@@ -1472,7 +1472,7 @@
   "WDAY": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "CCI": {
     "type": null,
@@ -1522,7 +1522,7 @@
   "MRNA": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "EXR": {
     "type": null,
@@ -1585,9 +1585,9 @@
     "last_seen": "2026-08-06"
   },
   "GEHC": {
-    "type": null,
-    "count": 0,
-    "last_seen": "2026-12-11"
+    "type": "dead",
+    "count": 1,
+    "last_seen": "2026-12-14"
   },
   "CINF": {
     "type": null,
@@ -1676,8 +1676,8 @@
   },
   "CPRT": {
     "type": "golden",
-    "count": 1,
-    "last_seen": "2026-12-11"
+    "count": 2,
+    "last_seen": "2026-12-14"
   },
   "PPL": {
     "type": null,
@@ -1697,7 +1697,7 @@
   "DXCM": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "WTW": {
     "type": null,
@@ -2517,87 +2517,87 @@
   "ASML": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ARM": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "SHOP": {
-    "type": "golden",
-    "count": 3,
-    "last_seen": "2026-12-11"
+    "type": null,
+    "count": 0,
+    "last_seen": "2026-12-14"
   },
   "PDD": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "MELI": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ALAB": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "RKLB": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "NBIS": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "FER": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "CCEP": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "CRWV": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ALNY": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "TRI": {
     "type": "dead",
-    "count": 1,
-    "last_seen": "2026-12-11"
+    "count": 2,
+    "last_seen": "2026-12-14"
   },
   "MSTR": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "005930.KS": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "000660.KS": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "SPCX": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "ECHO": {
     "type": null,
@@ -2605,19 +2605,19 @@
     "last_seen": "2026-08-06"
   },
   "FERG": {
-    "type": null,
-    "count": 0,
-    "last_seen": "2026-12-11"
+    "type": "dead",
+    "count": 1,
+    "last_seen": "2026-12-14"
   },
   "VMRK": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-14"
   },
   "BE": {
-    "type": null,
-    "count": 0,
-    "last_seen": "2026-12-11"
+    "type": "dead",
+    "count": 1,
+    "last_seen": "2026-12-14"
   },
   "P": {
     "type": null,
@@ -2627,7 +2627,7 @@
   "VYLR": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-14"
   },
   "SKYD": {
     "type": null,
