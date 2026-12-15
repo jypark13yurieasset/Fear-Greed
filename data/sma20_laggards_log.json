@@ -1,76 +1,4 @@
 {
-  "2026-12-04": [
-    {
-      "ticker": "MSTR",
-      "name": "Strategy Inc",
-      "sector": "Information Technology",
-      "dist_sma20": -31.69,
-      "rsi14": 25.01
-    },
-    {
-      "ticker": "ORCL",
-      "name": "Oracle Corporation",
-      "sector": "Information Technology",
-      "dist_sma20": -13.73,
-      "rsi14": 35.2
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
-      "sector": "Information Technology",
-      "dist_sma20": -11.63,
-      "rsi14": 34.56
-    },
-    {
-      "ticker": "DXCM",
-      "name": "DexCom, Inc.",
-      "sector": "Health Care",
-      "dist_sma20": -10.73,
-      "rsi14": 35.16
-    },
-    {
-      "ticker": "NOW",
-      "name": "ServiceNow, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": -10.21,
-      "rsi14": 25.36
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Microsoft Corporation",
-      "sector": "Information Technology",
-      "dist_sma20": -10.18,
-      "rsi14": 27.05
-    },
-    {
-      "ticker": "CPRT",
-      "name": "Copart, Inc.",
-      "sector": "Industrials",
-      "dist_sma20": -9.61,
-      "rsi14": 37.16
-    },
-    {
-      "ticker": "CRM",
-      "name": "Salesforce, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": -9.36,
-      "rsi14": 29.58
-    },
-    {
-      "ticker": "ARM",
-      "name": "Arm Holdings plc",
-      "sector": "Information Technology",
-      "dist_sma20": -8.91,
-      "rsi14": 40.14
-    },
-    {
-      "ticker": "INTU",
-      "name": "Intuit Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": -8.9,
-      "rsi14": 35.55
-    }
-  ],
   "2026-12-07": [
     {
       "ticker": "MSTR",
@@ -501,6 +429,78 @@
       "sector": "Health Care",
       "dist_sma20": -10.44,
       "rsi14": 30.72
+    }
+  ],
+  "2026-12-15": [
+    {
+      "ticker": "MSTR",
+      "name": "Strategy Inc",
+      "sector": "Information Technology",
+      "dist_sma20": -24.24,
+      "rsi14": 25.81
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "sector": "Information Technology",
+      "dist_sma20": -15.98,
+      "rsi14": 29.42
+    },
+    {
+      "ticker": "MET",
+      "name": "MetLife, Inc.",
+      "sector": "Financials",
+      "dist_sma20": -12.36,
+      "rsi14": 20.99
+    },
+    {
+      "ticker": "TFC",
+      "name": "Truist Financial Corporation",
+      "sector": "Financials",
+      "dist_sma20": -12.08,
+      "rsi14": 19.46
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": -12.07,
+      "rsi14": 22.8
+    },
+    {
+      "ticker": "BMY",
+      "name": "Bristol-Myers Squibb Company",
+      "sector": "Health Care",
+      "dist_sma20": -12.0,
+      "rsi14": 28.41
+    },
+    {
+      "ticker": "SLB",
+      "name": "SLB N.V.",
+      "sector": "Energy",
+      "dist_sma20": -11.85,
+      "rsi14": 26.55
+    },
+    {
+      "ticker": "LRCX",
+      "name": "Lam Research Corporation",
+      "sector": "Information Technology",
+      "dist_sma20": -11.75,
+      "rsi14": 36.06
+    },
+    {
+      "ticker": "NOW",
+      "name": "ServiceNow, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": -10.99,
+      "rsi14": 26.88
+    },
+    {
+      "ticker": "OXY",
+      "name": "Occidental Petroleum Corporation",
+      "sector": "Energy",
+      "dist_sma20": -10.72,
+      "rsi14": 21.47
     }
   ]
 }
