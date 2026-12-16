@@ -1,76 +1,4 @@
 {
-  "2026-12-07": [
-    {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": 24.25,
-      "rsi14": 70.29
-    },
-    {
-      "ticker": "FTNT",
-      "name": "Fortinet, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": 22.31,
-      "rsi14": 64.27
-    },
-    {
-      "ticker": "AXON",
-      "name": "Axon Enterprise, Inc.",
-      "sector": "Industrials",
-      "dist_sma20": 15.96,
-      "rsi14": 58.14
-    },
-    {
-      "ticker": "MRNA",
-      "name": "Moderna, Inc.",
-      "sector": "Health Care",
-      "dist_sma20": 11.9,
-      "rsi14": 61.51
-    },
-    {
-      "ticker": "CSCO",
-      "name": "Cisco Systems, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": 11.77,
-      "rsi14": 63.78
-    },
-    {
-      "ticker": "ALNY",
-      "name": "Alnylam Pharmaceuticals, Inc.",
-      "sector": "Health Care",
-      "dist_sma20": 10.33,
-      "rsi14": 54.12
-    },
-    {
-      "ticker": "IBM",
-      "name": "International Business Machines Corporation",
-      "sector": "Information Technology",
-      "dist_sma20": 9.44,
-      "rsi14": 65.71
-    },
-    {
-      "ticker": "DIS",
-      "name": "The Walt Disney Company",
-      "sector": "Communication Services",
-      "dist_sma20": 7.61,
-      "rsi14": 74.74
-    },
-    {
-      "ticker": "REGN",
-      "name": "Regeneron Pharmaceuticals, Inc.",
-      "sector": "Health Care",
-      "dist_sma20": 7.24,
-      "rsi14": 71.94
-    },
-    {
-      "ticker": "DASH",
-      "name": "DoorDash, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma20": 6.6,
-      "rsi14": 56.29
-    }
-  ],
   "2026-12-08": [
     {
       "ticker": "FTNT",
@@ -501,6 +429,78 @@
       "sector": "Communication Services",
       "dist_sma20": 6.69,
       "rsi14": 61.35
+    }
+  ],
+  "2026-12-16": [
+    {
+      "ticker": "SHOP",
+      "name": "Shopify Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": 16.03,
+      "rsi14": 64.73
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": 14.22,
+      "rsi14": 55.72
+    },
+    {
+      "ticker": "WDC",
+      "name": "Western Digital Corporation",
+      "sector": "Information Technology",
+      "dist_sma20": 14.06,
+      "rsi14": 58.04
+    },
+    {
+      "ticker": "LITE",
+      "name": "Lumentum Holdings Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": 13.71,
+      "rsi14": 53.75
+    },
+    {
+      "ticker": "CSCO",
+      "name": "Cisco Systems, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": 13.15,
+      "rsi14": 67.78
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": 12.57,
+      "rsi14": 61.17
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": 11.11,
+      "rsi14": 64.04
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "sector": "Information Technology",
+      "dist_sma20": 10.25,
+      "rsi14": 56.83
+    },
+    {
+      "ticker": "APP",
+      "name": "AppLovin Corporation",
+      "sector": "Communication Services",
+      "dist_sma20": 9.88,
+      "rsi14": 64.65
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": 9.77,
+      "rsi14": 60.13
     }
   ]
 }
