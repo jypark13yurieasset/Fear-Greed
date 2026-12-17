@@ -1,76 +1,4 @@
 {
-  "2026-12-08": [
-    {
-      "ticker": "MSTR",
-      "name": "Strategy Inc",
-      "sector": "Information Technology",
-      "dist_sma20": -26.84,
-      "rsi14": 25.45
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
-      "sector": "Information Technology",
-      "dist_sma20": -14.48,
-      "rsi14": 31.47
-    },
-    {
-      "ticker": "ALAB",
-      "name": "Astera Labs, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": -13.09,
-      "rsi14": 39.54
-    },
-    {
-      "ticker": "ORCL",
-      "name": "Oracle Corporation",
-      "sector": "Information Technology",
-      "dist_sma20": -12.32,
-      "rsi14": 36.27
-    },
-    {
-      "ticker": "ARM",
-      "name": "Arm Holdings plc",
-      "sector": "Information Technology",
-      "dist_sma20": -12.07,
-      "rsi14": 37.84
-    },
-    {
-      "ticker": "NBIS",
-      "name": "Nebius Group N.V.",
-      "sector": "Communication Services",
-      "dist_sma20": -11.67,
-      "rsi14": 39.42
-    },
-    {
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": -11.56,
-      "rsi14": 41.73
-    },
-    {
-      "ticker": "ROST",
-      "name": "Ross Stores, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma20": -11.2,
-      "rsi14": 29.24
-    },
-    {
-      "ticker": "LRCX",
-      "name": "Lam Research Corporation",
-      "sector": "Information Technology",
-      "dist_sma20": -8.11,
-      "rsi14": 40.37
-    },
-    {
-      "ticker": "CRWV",
-      "name": "CoreWeave, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": -7.74,
-      "rsi14": 42.63
-    }
-  ],
   "2026-12-09": [
     {
       "ticker": "MSTR",
@@ -501,6 +429,78 @@
       "sector": "Information Technology",
       "dist_sma20": -9.83,
       "rsi14": 27.77
+    }
+  ],
+  "2026-12-17": [
+    {
+      "ticker": "MSTR",
+      "name": "Strategy Inc",
+      "sector": "Information Technology",
+      "dist_sma20": -17.42,
+      "rsi14": 30.83
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": -11.42,
+      "rsi14": 24.57
+    },
+    {
+      "ticker": "BMY",
+      "name": "Bristol-Myers Squibb Company",
+      "sector": "Health Care",
+      "dist_sma20": -10.29,
+      "rsi14": 30.42
+    },
+    {
+      "ticker": "ACN",
+      "name": "Accenture plc",
+      "sector": "Information Technology",
+      "dist_sma20": -9.02,
+      "rsi14": 36.23
+    },
+    {
+      "ticker": "GILD",
+      "name": "Gilead Sciences, Inc.",
+      "sector": "Health Care",
+      "dist_sma20": -8.6,
+      "rsi14": 31.1
+    },
+    {
+      "ticker": "ADSK",
+      "name": "Autodesk, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": -8.3,
+      "rsi14": 33.14
+    },
+    {
+      "ticker": "TTWO",
+      "name": "Take-Two Interactive Software, Inc.",
+      "sector": "Communication Services",
+      "dist_sma20": -8.24,
+      "rsi14": 41.37
+    },
+    {
+      "ticker": "CRH",
+      "name": "CRH plc",
+      "sector": "Materials",
+      "dist_sma20": -7.48,
+      "rsi14": 38.92
+    },
+    {
+      "ticker": "MET",
+      "name": "MetLife, Inc.",
+      "sector": "Financials",
+      "dist_sma20": -7.43,
+      "rsi14": 33.62
+    },
+    {
+      "ticker": "NOW",
+      "name": "ServiceNow, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": -7.32,
+      "rsi14": 32.63
     }
   ]
 }
