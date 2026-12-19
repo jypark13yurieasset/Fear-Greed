@@ -1,117 +1,5 @@
 [
   {
-    "date": "2026-10-16",
-    "ticker": "FIX",
-    "name": "Comfort Systems USA, Inc.",
-    "type": "dead",
-    "streak": 3,
-    "entry_price": 1439.0699462890625
-  },
-  {
-    "date": "2026-10-16",
-    "ticker": "ROK",
-    "name": "Rockwell Automation, Inc.",
-    "type": "dead",
-    "streak": 3,
-    "entry_price": 426.2300109863281
-  },
-  {
-    "date": "2026-10-16",
-    "ticker": "CIEN",
-    "name": "Ciena Corporation",
-    "type": "dead",
-    "streak": 1,
-    "entry_price": 332.7300109863281
-  },
-  {
-    "date": "2026-10-16",
-    "ticker": "XYZ",
-    "name": "Block, Inc.",
-    "type": "golden",
-    "streak": 2,
-    "entry_price": 77.88999938964844
-  },
-  {
-    "date": "2026-10-16",
-    "ticker": "WDAY",
-    "name": "Workday, Inc.",
-    "type": "golden",
-    "streak": 2,
-    "entry_price": 190.80999755859375
-  },
-  {
-    "date": "2026-10-16",
-    "ticker": "COHR",
-    "name": "Coherent Corp.",
-    "type": "dead",
-    "streak": 3,
-    "entry_price": 232.89999389648438
-  },
-  {
-    "date": "2026-10-16",
-    "ticker": "SPCX",
-    "name": "SpaceX",
-    "type": "dead",
-    "streak": 1,
-    "entry_price": 146.02999877929688
-  },
-  {
-    "date": "2026-10-16",
-    "ticker": "ASML",
-    "name": "ASML Holding N.V.",
-    "type": "dead",
-    "streak": 3,
-    "entry_price": 1641.52001953125
-  },
-  {
-    "date": "2026-10-16",
-    "ticker": "ALAB",
-    "name": "Astera Labs, Inc.",
-    "type": "dead",
-    "streak": 3,
-    "entry_price": 285.82000732421875
-  },
-  {
-    "date": "2026-10-16",
-    "ticker": "PAYX",
-    "name": "Paychex, Inc.",
-    "type": "golden",
-    "streak": 1,
-    "entry_price": 111.62999725341797
-  },
-  {
-    "date": "2026-10-16",
-    "ticker": "ROP",
-    "name": "Roper Technologies, Inc.",
-    "type": "golden",
-    "streak": 1,
-    "entry_price": 382.7099914550781
-  },
-  {
-    "date": "2026-10-19",
-    "ticker": "NVDA",
-    "name": "NVIDIA Corporation",
-    "type": "dead",
-    "streak": 3,
-    "entry_price": 217.08999633789062
-  },
-  {
-    "date": "2026-10-19",
-    "ticker": "AMD",
-    "name": "Advanced Micro Devices, Inc.",
-    "type": "dead",
-    "streak": 2,
-    "entry_price": 538.0499877929688
-  },
-  {
-    "date": "2026-10-19",
-    "ticker": "CSCO",
-    "name": "Cisco Systems, Inc.",
-    "type": "dead",
-    "streak": 1,
-    "entry_price": 106.5
-  },
-  {
     "date": "2026-10-19",
     "ticker": "DELL",
     "name": "Dell Technologies Inc.",
@@ -7998,5 +7886,117 @@
     "type": "dead",
     "streak": 3,
     "entry_price": 205.49000549316406
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "AMZN",
+    "name": "Amazon.com, Inc.",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 264.3800048828125
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "MU",
+    "name": "Micron Technology, Inc.",
+    "type": "golden",
+    "streak": 3,
+    "entry_price": 806.3699951171875
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "AMD",
+    "name": "Advanced Micro Devices, Inc.",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 512.8400268554688
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "TMO",
+    "name": "Thermo Fisher Scientific Inc.",
+    "type": "golden",
+    "streak": 2,
+    "entry_price": 712.3900146484375
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "CRWD",
+    "name": "CrowdStrike Holdings, Inc.",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 255.13999938964844
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "DHR",
+    "name": "Danaher Corporation",
+    "type": "golden",
+    "streak": 2,
+    "entry_price": 233.1699981689453
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "EQIX",
+    "name": "Equinix, Inc.",
+    "type": "golden",
+    "streak": 3,
+    "entry_price": 1054.31005859375
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "HCA",
+    "name": "HCA Healthcare, Inc.",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 490.260009765625
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "PWR",
+    "name": "Quanta Services, Inc.",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 658.010009765625
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "CEG",
+    "name": "Constellation Energy Corporation",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 273.6700134277344
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "NXPI",
+    "name": "NXP Semiconductors N.V.",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 273.5899963378906
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "A",
+    "name": "Agilent Technologies, Inc.",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 184.5800018310547
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "HUM",
+    "name": "Humana Inc.",
+    "type": "golden",
+    "streak": 3,
+    "entry_price": 431.75
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "P",
+    "name": "Everpure, Inc.",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 133.66000366210938
   }
 ]

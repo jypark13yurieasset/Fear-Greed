@@ -1,76 +1,4 @@
 {
-  "2026-12-09": [
-    {
-      "ticker": "TSLA",
-      "name": "Tesla, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": -8.98,
-      "rsi14": 38.35
-    },
-    {
-      "ticker": "BE",
-      "name": "Bloom Energy Corporation",
-      "sector": "Industrials",
-      "dist_sma5": -5.13,
-      "rsi14": 48.93
-    },
-    {
-      "ticker": "CRWD",
-      "name": "CrowdStrike Holdings, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": -4.36,
-      "rsi14": 52.68
-    },
-    {
-      "ticker": "ADBE",
-      "name": "Adobe Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": -3.66,
-      "rsi14": 33.03
-    },
-    {
-      "ticker": "GEV",
-      "name": "GE Vernova Inc.",
-      "sector": "Industrials",
-      "dist_sma5": -3.43,
-      "rsi14": 43.04
-    },
-    {
-      "ticker": "CSX",
-      "name": "CSX Corporation",
-      "sector": "Industrials",
-      "dist_sma5": -3.38,
-      "rsi14": 42.31
-    },
-    {
-      "ticker": "UBER",
-      "name": "Uber Technologies, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": -3.1,
-      "rsi14": 31.32
-    },
-    {
-      "ticker": "CRM",
-      "name": "Salesforce, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": -3.06,
-      "rsi14": 28.79
-    },
-    {
-      "ticker": "GEHC",
-      "name": "GE HealthCare Technologies Inc.",
-      "sector": "Health Care",
-      "dist_sma5": -2.82,
-      "rsi14": 48.08
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
-      "sector": "Information Technology",
-      "dist_sma5": -2.76,
-      "rsi14": 33.72
-    }
-  ],
   "2026-12-10": [
     {
       "ticker": "SNDK",
@@ -501,6 +429,78 @@
       "sector": "Industrials",
       "dist_sma5": -2.16,
       "rsi14": 37.3
+    }
+  ],
+  "2026-12-18": [
+    {
+      "ticker": "NKE",
+      "name": "NIKE, Inc.",
+      "sector": "Consumer Discretionary",
+      "dist_sma5": -5.32,
+      "rsi14": 34.19
+    },
+    {
+      "ticker": "PFE",
+      "name": "Pfizer Inc.",
+      "sector": "Health Care",
+      "dist_sma5": -2.2,
+      "rsi14": 30.29
+    },
+    {
+      "ticker": "AZO",
+      "name": "AutoZone, Inc.",
+      "sector": "Consumer Discretionary",
+      "dist_sma5": -1.75,
+      "rsi14": 36.35
+    },
+    {
+      "ticker": "LLY",
+      "name": "Eli Lilly and Company",
+      "sector": "Health Care",
+      "dist_sma5": -1.6,
+      "rsi14": 37.99
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -1.37,
+      "rsi14": 23.85
+    },
+    {
+      "ticker": "CMG",
+      "name": "Chipotle Mexican Grill, Inc.",
+      "sector": "Consumer Discretionary",
+      "dist_sma5": -1.06,
+      "rsi14": 46.05
+    },
+    {
+      "ticker": "CPRT",
+      "name": "Copart, Inc.",
+      "sector": "Industrials",
+      "dist_sma5": -0.99,
+      "rsi14": 57.08
+    },
+    {
+      "ticker": "ORLY",
+      "name": "O'Reilly Automotive, Inc.",
+      "sector": "Consumer Discretionary",
+      "dist_sma5": -0.9,
+      "rsi14": 36.18
+    },
+    {
+      "ticker": "BSX",
+      "name": "Boston Scientific Corporation",
+      "sector": "Health Care",
+      "dist_sma5": -0.8,
+      "rsi14": 53.53
+    },
+    {
+      "ticker": "ACN",
+      "name": "Accenture plc",
+      "sector": "Information Technology",
+      "dist_sma5": -0.72,
+      "rsi14": 42.15
     }
   ]
 }
