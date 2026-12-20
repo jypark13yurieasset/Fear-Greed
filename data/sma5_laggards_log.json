@@ -440,6 +440,13 @@
       "rsi14": 34.19
     },
     {
+      "ticker": "DHI",
+      "name": "D.R. Horton, Inc.",
+      "sector": "Consumer Discretionary",
+      "dist_sma5": -2.44,
+      "rsi14": 31.8
+    },
+    {
       "ticker": "PFE",
       "name": "Pfizer Inc.",
       "sector": "Health Care",
@@ -459,6 +466,13 @@
       "sector": "Health Care",
       "dist_sma5": -1.6,
       "rsi14": 37.99
+    },
+    {
+      "ticker": "HSY",
+      "name": "The Hershey Company",
+      "sector": "Consumer Staples",
+      "dist_sma5": -1.49,
+      "rsi14": 40.67
     },
     {
       "ticker": "CRM",
@@ -487,20 +501,6 @@
       "sector": "Consumer Discretionary",
       "dist_sma5": -0.9,
       "rsi14": 36.18
-    },
-    {
-      "ticker": "BSX",
-      "name": "Boston Scientific Corporation",
-      "sector": "Health Care",
-      "dist_sma5": -0.8,
-      "rsi14": 53.53
-    },
-    {
-      "ticker": "ACN",
-      "name": "Accenture plc",
-      "sector": "Information Technology",
-      "dist_sma5": -0.72,
-      "rsi14": 42.15
     }
   ]
 }

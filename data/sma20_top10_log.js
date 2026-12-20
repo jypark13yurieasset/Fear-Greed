@@ -447,6 +447,13 @@ const SMA20_TOP10_LOG = {
       "rsi14": 59.5
     },
     {
+      "ticker": "SKYD",
+      "name": "Skydance Corporation",
+      "sector": "Communication Services",
+      "dist_sma20": 21.15,
+      "rsi14": 67.84
+    },
+    {
       "ticker": "COHR",
       "name": "Coherent Corp.",
       "sector": "Information Technology",
@@ -494,13 +501,6 @@ const SMA20_TOP10_LOG = {
       "sector": "Information Technology",
       "dist_sma20": 18.61,
       "rsi14": 68.21
-    },
-    {
-      "ticker": "APP",
-      "name": "AppLovin Corporation",
-      "sector": "Communication Services",
-      "dist_sma20": 18.06,
-      "rsi14": 72.25
     }
   ]
 };

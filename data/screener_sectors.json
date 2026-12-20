@@ -2638,5 +2638,25 @@
     "sector": "Communication Services",
     "sub_industry": "Entertainment",
     "name": "Skydance Corporation"
+  },
+  "RKT": {
+    "sector": "Financials",
+    "sub_industry": "Mortgage Finance",
+    "name": "Rocket Companies, Inc."
+  },
+  "OKTA": {
+    "sector": "Information Technology",
+    "sub_industry": "Software - Infrastructure",
+    "name": "Okta, Inc."
+  },
+  "SN": {
+    "sector": "Consumer Discretionary",
+    "sub_industry": "Furnishings, Fixtures & Appliances",
+    "name": "SharkNinja, Inc."
+  },
+  "ILMN": {
+    "sector": "Health Care",
+    "sub_industry": "Diagnostics & Research",
+    "name": "Illumina, Inc."
   }
 }

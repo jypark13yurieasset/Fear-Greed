@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""최적 매수 타이밍(Golden Cross)과 황금눌림목(Golden Dip) 종목을 Finviz 탭으로 자동 오픈합니다."""
+"""골든크로스 임박(Pre-Golden Cross) 종목을 Finviz 탭으로 자동 오픈합니다."""
 
 import json
 import os
@@ -27,7 +27,7 @@ def parse_mcap(mcap_str):
         return 0.0
 
 
-def get_signal_tickers(json_path):
+def get_pre_golden_tickers(json_path):
     with open(json_path, "r", encoding="utf-8") as f:
         data = json.load(f)
 
@@ -38,29 +38,17 @@ def get_signal_tickers(json_path):
         fpe = s.get("forwardPE")
         s["eps_growth"] = ((pe / fpe - 1) * 100) if (pe and fpe and fpe > 0) else None
 
-    # 1. 최적 매수 타이밍 (Golden Cross)
-    golden = [
+    # 골든크로스 임박 (Pre-Golden Cross)
+    pre_golden = [
         s for s in stocks
-        if s.get("is_golden_cross_opportunity") and (s.get("eps_growth") or 0) > 0
+        if s.get("dist_ma200") is not None and s["dist_ma200"] > 0
+        and s.get("eps_growth") is not None and s["eps_growth"] > 0
+        and s.get("ema_signal") == 3
+        and s.get("macd_state") in (3, 4)
     ]
-    golden.sort(key=lambda s: parse_mcap(s.get("marketCap")), reverse=True)
+    pre_golden.sort(key=lambda s: parse_mcap(s.get("marketCap")), reverse=True)
 
-    # 2. 황금눌림목 (Golden Dip)
-    eps_positive = [s for s in stocks if s.get("eps_growth") is not None and s["eps_growth"] > 0]
-    eps_positive.sort(key=lambda s: s["eps_growth"], reverse=True)
-    eps_top50 = {s["ticker"] for s in eps_positive[:50]}
-
-    dip = [
-        s for s in stocks
-        if s["ticker"] in eps_top50
-        and s.get("dist_sma5") is not None and s["dist_sma5"] < 0
-        and s.get("rsi14") is not None and 30 <= s["rsi14"] <= 50
-        and s.get("dist_ma200") is not None and s["dist_ma200"] > 0
-        and not s.get("is_danger_dead_cross", False)
-    ]
-    dip.sort(key=lambda s: parse_mcap(s.get("marketCap")), reverse=True)
-
-    return [s["ticker"] for s in golden], [s["ticker"] for s in dip]
+    return [s["ticker"] for s in pre_golden]
 
 
 def open_url(url):
@@ -79,23 +67,15 @@ def main():
         print("⚠️ data/index_constituents.json 파일이 없습니다.")
         return
 
-    golden, dip = get_signal_tickers(json_path)
-    combined = []
-    seen = set()
-    for t in golden + dip:
-        if t not in seen:
-            seen.add(t)
-            combined.append(t)
+    pre_golden = get_pre_golden_tickers(json_path)
+    print(f"⚡ 골든크로스 임박 ({len(pre_golden)}개): {', '.join(pre_golden) if pre_golden else '없음'}")
 
-    print(f"🚀 최적 매수 타이밍 ({len(golden)}개): {', '.join(golden) if golden else '없음'}")
-    print(f"🎯 황금눌림목 ({len(dip)}개): {', '.join(dip) if dip else '없음'}")
-
-    if not combined:
+    if not pre_golden:
         print("📭 오픈할 Finviz 종목이 없습니다.")
         return
 
-    print(f"🌐 Finviz 차트 {len(combined)}개 탭을 순서대로 엽니다...")
-    for t in combined:
+    print(f"🌐 Finviz 차트 {len(pre_golden)}개 탭을 순서대로 엽니다...")
+    for t in pre_golden:
         finviz_ticker = t.replace(".", "-")
         url = f"https://finviz.com/quote.ashx?t={finviz_ticker}"
         open_url(url)

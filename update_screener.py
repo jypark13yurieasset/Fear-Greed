@@ -109,8 +109,8 @@ def fetch_slickcharts(url):
     return []
 
 sp500_full = fetch_slickcharts("https://www.slickcharts.com/sp500")
-sp500_list = sp500_full[:250]  # 비중 상위 250개만 사용
-print(f"   → S&P 500 비중 상위 250개 종목만 사용 (전체 {len(sp500_full)}개 중 {len(sp500_list)}개)")
+sp500_list = sp500_full[:300]  # 비중 상위 300개만 사용
+print(f"   → S&P 500 비중 상위 300개 종목만 사용 (전체 {len(sp500_full)}개 중 {len(sp500_list)}개)")
 ndx_list = fetch_slickcharts("https://www.slickcharts.com/nasdaq100")
 # Fallback to local cache if scraping fails (e.g., due to IP blocks in GitHub Actions)
 existing_sp500 = []
@@ -1191,7 +1191,7 @@ print(f"✅ SMA20 Laggards 로그 데이터가 {sma20_laggards_log_js_path}에 �
 
 # --- 8. Telegram Notification ---
 def send_telegram_notification(is_stale):
-    """골든크로스 종목 리스트를 텔레그램으로 전송합니다."""
+    """골든크로스 임박 종목 리스트를 텔레그램으로 전송합니다."""
     env_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env")
     if not os.path.exists(env_path):
         print("\n⚠️ .env 파일이 없어 텔레그램 알림을 건너뜁니다.")
@@ -1213,11 +1213,13 @@ def send_telegram_notification(is_stale):
         print("\n⚠️ TELEGRAM_BOT_TOKEN 또는 TELEGRAM_CHAT_ID가 .env에 없습니다.")
         return
     
-    # 골든크로스 + EPS 성장률(>0) + 미국 주요 지수(S&P500 or 나스닥100) 종목만 전송 (웹의 '오늘의 종목'과 완벽히 동일한 필터링 기준)
-    def has_positive_eps_growth(stock):
-        if not stock.get('is_golden_cross_opportunity'): return False
-        # 웹페이지의 인덱스 필터(S&P500, Nasdaq100) 반영 (관심종목 등 제외)
+    # 골든크로스 임박 (200일 이평선 상회 + EPS 성장률 양수 + EMA 상승 반전 + 상승 모멘텀)
+    # 미국 주요 지수(S&P500 or 나스닥100) 소속 종목만 전송 (웹의 '골든크로스 임박' 상자와 동일 기준)
+    def is_pre_golden_cross(stock):
         if not (stock.get('sp500') or stock.get('nasdaq100')): return False
+        if stock.get('dist_ma200') is None or stock['dist_ma200'] <= 0: return False
+        if stock.get('ema_signal') != 3: return False
+        if stock.get('macd_state') not in (3, 4): return False
         
         pe = stock.get('trailingPE')
         fpe = stock.get('forwardPE')
@@ -1225,10 +1227,10 @@ def send_telegram_notification(is_stale):
             return (pe / fpe - 1) > 0
         return False
         
-    golden_stocks = [s for s in stocks_output if has_positive_eps_growth(s)]
+    pre_golden_stocks = [s for s in stocks_output if is_pre_golden_cross(s)]
     
-    if not golden_stocks:
-        print("\n📭 골든크로스 종목이 없어 텔레그램 알림을 건너뜁니다.")
+    if not pre_golden_stocks:
+        print("\n📭 골든크로스 임박 종목이 없어 텔레그램 알림을 건너뜁니다.")
         return
         
     def parse_mcap(mcap_str):
@@ -1263,7 +1265,7 @@ def send_telegram_notification(is_stale):
         except:
             return 0
         
-    golden_stocks.sort(key=lambda x: parse_mcap(x.get('marketCap', '')), reverse=True)
+    pre_golden_stocks.sort(key=lambda x: parse_mcap(x.get('marketCap', '')), reverse=True)
     
     # 메시지 구성 (HTML 파싱 모드)
     msg_lines = [f"📊 <b>Jypark13 스크리너 알림</b>", f"📅 기준일: <code>{run_date_str}</code>", ""]
@@ -1272,50 +1274,14 @@ def send_telegram_notification(is_stale):
         msg_lines.append("⚠️ <b>[야후 파이낸스 데이터 지연 감지]</b>")
         msg_lines.append("현재 API 문제로 전일 종가가 반영되지 않아 어제와 동일한 결과가 송출됩니다.\n")
 
-    msg_lines.append(f"🚀 <b>최적 매수 타이밍</b> ({len(golden_stocks)}종목)")
+    msg_lines.append(f"⚡ <b>골든크로스 임박</b> ({len(pre_golden_stocks)}종목)")
     msg_lines.append("")
     
-    for s in golden_stocks:
+    for s in pre_golden_stocks:
         ticker = s['ticker']
         rsi14 = s.get('rsi14')
         rsi_str = f"{rsi14:.1f}" if rsi14 is not None else "-"
-        gc_count = s.get('golden_cross_count', 0)
-        count_str = f" ({gc_count})" if gc_count > 1 else ""
-        
-        msg_lines.append(f"• <code>{ticker}</code>{count_str} (RSI: {rsi_str})")
-    
-    # 황금눌림목 전략 (200일 이평선 상회 + EPS Top50 + SMA5 < 0 + RSI 30~50)
-    # EPS Top 50 추출
-    eps_candidates = []
-    for s in stocks_output:
-        pe = s.get('trailingPE')
-        fpe = s.get('forwardPE')
-        if pe and fpe and fpe > 0:
-            eg = (pe / fpe - 1) * 100
-            if eg > 0:
-                s['_eps_growth'] = eg
-                eps_candidates.append(s)
-    eps_candidates.sort(key=lambda x: x['_eps_growth'], reverse=True)
-    eps_top50_tickers = set(s['ticker'] for s in eps_candidates[:50])
-    
-    dip_stocks = [s for s in stocks_output if
-        s['ticker'] in eps_top50_tickers and
-        s.get('dist_sma5') is not None and s['dist_sma5'] < 0 and
-        s.get('rsi14') is not None and 30 <= s['rsi14'] <= 50 and
-        s.get('dist_ma200') is not None and s['dist_ma200'] > 0]
-    
-    if dip_stocks:
-        dip_stocks.sort(key=lambda x: parse_mcap(x.get('marketCap', '')), reverse=True)
-        msg_lines.append("")
-        msg_lines.append(f"🎯 <b>황금눌림목</b> ({len(dip_stocks)}종목)")
-        msg_lines.append("")
-        for s in dip_stocks:
-            ticker = s['ticker']
-            rsi14 = s.get('rsi14')
-            rsi_str = f"{rsi14:.1f}" if rsi14 is not None else "-"
-            dip_count = s.get('dip_count', 0)
-            count_str = f" ({dip_count})" if dip_count > 1 else ""
-            msg_lines.append(f"• <code>{ticker}</code>{count_str} (RSI: {rsi_str})")
+        msg_lines.append(f"• <code>{ticker}</code> (RSI: {rsi_str})")
         
     message = "\n".join(msg_lines)
     
@@ -1329,9 +1295,9 @@ def send_telegram_notification(is_stale):
     }
     
     try:
-        resp = requests.post(url, json=payload, timeout=10)
+        resp = requests.post(url, json=payload, timeout=15)
         if resp.status_code == 200:
-            print(f"\n📲 텔레그램 알림 전송 성공! (골든크로스 {len(golden_stocks)}개)")
+            print(f"\n📲 텔레그램 알림 전송 성공! (골든크로스 임박 {len(pre_golden_stocks)}개)")
         else:
             print(f"\n❌ 텔레그램 전송 실패: {resp.status_code} - {resp.text}")
     except Exception as e:

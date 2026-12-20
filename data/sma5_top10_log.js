@@ -475,6 +475,13 @@ const SMA5_TOP10_LOG = {
       "rsi14": 57.64
     },
     {
+      "ticker": "NTAP",
+      "name": "NetApp, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 9.91,
+      "rsi14": 61.42
+    },
+    {
       "ticker": "ANET",
       "name": "Arista Networks, Inc.",
       "sector": "Information Technology",
@@ -494,13 +501,6 @@ const SMA5_TOP10_LOG = {
       "sector": "Information Technology",
       "dist_sma5": 9.45,
       "rsi14": 46.08
-    },
-    {
-      "ticker": "MPWR",
-      "name": "Monolithic Power Systems, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 9.38,
-      "rsi14": 61.03
     }
   ]
 };

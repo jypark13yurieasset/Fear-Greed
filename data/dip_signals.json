@@ -841,7 +841,7 @@
   },
   "FIX": {
     "count": 0,
-    "last_seen": "2026-10-29"
+    "last_seen": "2026-12-18"
   },
   "FANG": {
     "count": 0,
@@ -897,7 +897,7 @@
   },
   "STT": {
     "count": 0,
-    "last_seen": "2026-12-17"
+    "last_seen": "2026-12-18"
   },
   "CVNA": {
     "count": 0,
@@ -933,11 +933,11 @@
   },
   "FITB": {
     "count": 0,
-    "last_seen": "2026-12-02"
+    "last_seen": "2026-12-18"
   },
   "AMP": {
     "count": 0,
-    "last_seen": "2026-09-30"
+    "last_seen": "2026-12-18"
   },
   "HUM": {
     "count": 0,
@@ -945,7 +945,7 @@
   },
   "CARR": {
     "count": 0,
-    "last_seen": "2026-12-03"
+    "last_seen": "2026-12-18"
   },
   "HONA": {
     "count": 0,
@@ -953,15 +953,15 @@
   },
   "CIEN": {
     "count": 0,
-    "last_seen": "2026-10-30"
+    "last_seen": "2026-12-18"
   },
   "XYZ": {
-    "count": 5,
-    "last_seen": "2026-12-09"
+    "count": 0,
+    "last_seen": "2026-12-18"
   },
   "ROK": {
     "count": 0,
-    "last_seen": "2026-11-05"
+    "last_seen": "2026-12-18"
   },
   "AZO": {
     "count": 0,
@@ -981,7 +981,7 @@
   },
   "EBAY": {
     "count": 0,
-    "last_seen": "2026-12-16"
+    "last_seen": "2026-12-18"
   },
   "COIN": {
     "count": 0,
@@ -1129,7 +1129,7 @@
   },
   "IQV": {
     "count": 0,
-    "last_seen": "2026-10-27"
+    "last_seen": "2026-12-18"
   },
   "A": {
     "count": 0,
@@ -1141,7 +1141,7 @@
   },
   "VEEV": {
     "count": 0,
-    "last_seen": "2026-11-20"
+    "last_seen": "2026-12-18"
   },
   "P": {
     "count": 0,
@@ -1149,15 +1149,15 @@
   },
   "NTAP": {
     "count": 0,
-    "last_seen": "2026-10-14"
+    "last_seen": "2026-12-18"
   },
   "VYLR": {
     "count": 0,
-    "last_seen": "2026-12-17"
+    "last_seen": "2026-12-18"
   },
   "SKYD": {
     "count": 0,
-    "last_seen": "2026-10-14"
+    "last_seen": "2026-12-18"
   },
   "WAT": {
     "count": 0,
@@ -1173,7 +1173,7 @@
   },
   "ED": {
     "count": 0,
-    "last_seen": "2026-11-20"
+    "last_seen": "2026-12-18"
   },
   "KMB": {
     "count": 0,
@@ -1181,7 +1181,7 @@
   },
   "YUM": {
     "count": 0,
-    "last_seen": "2026-12-16"
+    "last_seen": "2026-12-18"
   },
   "LYV": {
     "count": 0,
@@ -1189,6 +1189,106 @@
   },
   "BIIB": {
     "count": 0,
-    "last_seen": "2026-12-17"
+    "last_seen": "2026-12-18"
+  },
+  "RKT": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "CCL": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "KR": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "OKTA": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "EL": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "CBRE": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "MLM": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "SYY": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "CBOE": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "AIG": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "CCI": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "WEC": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "PRU": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "IBKR": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "PEG": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "SN": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "VMC": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "ILMN": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "DHI": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "UAL": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "HSY": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "RMD": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "IRM": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "HIG": {
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "MTD": {
+    "count": 0,
+    "last_seen": "2026-12-18"
   }
 }

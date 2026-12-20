@@ -997,7 +997,7 @@
   "FIX": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-10-28"
+    "last_seen": "2026-12-18"
   },
   "DAL": {
     "type": null,
@@ -1012,7 +1012,7 @@
   "CIEN": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-10-30"
+    "last_seen": "2026-12-18"
   },
   "O": {
     "type": null,
@@ -1027,7 +1027,7 @@
   "CARR": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-03"
+    "last_seen": "2026-12-18"
   },
   "MET": {
     "type": null,
@@ -1122,7 +1122,7 @@
   "ROK": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-11-04"
+    "last_seen": "2026-12-18"
   },
   "BKR": {
     "type": null,
@@ -1132,7 +1132,7 @@
   "FITB": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-02"
+    "last_seen": "2026-12-18"
   },
   "AZO": {
     "type": null,
@@ -1152,7 +1152,7 @@
   "EBAY": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-16"
+    "last_seen": "2026-12-18"
   },
   "VST": {
     "type": null,
@@ -1212,12 +1212,12 @@
   "STT": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-17"
+    "last_seen": "2026-12-18"
   },
   "XYZ": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-09"
+    "last_seen": "2026-12-18"
   },
   "DVN": {
     "type": null,
@@ -1237,7 +1237,7 @@
   "YUM": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-16"
+    "last_seen": "2026-12-18"
   },
   "CMG": {
     "type": null,
@@ -1262,7 +1262,7 @@
   "DHI": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-08-06"
+    "last_seen": "2026-12-18"
   },
   "WAB": {
     "type": null,
@@ -1277,7 +1277,7 @@
   "AMP": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-09-29"
+    "last_seen": "2026-12-18"
   },
   "MSCI": {
     "type": null,
@@ -1307,37 +1307,37 @@
   "UAL": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-08-06"
+    "last_seen": "2026-12-18"
   },
   "AIG": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-08-06"
+    "last_seen": "2026-12-18"
   },
   "ED": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-11-20"
+    "last_seen": "2026-12-18"
   },
   "CBRE": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-08-06"
+    "last_seen": "2026-12-18"
   },
   "IBKR": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-08-06"
+    "last_seen": "2026-12-18"
   },
   "PEG": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-08-06"
+    "last_seen": "2026-12-18"
   },
   "SYY": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-08-06"
+    "last_seen": "2026-12-18"
   },
   "PYPL": {
     "type": null,
@@ -1347,22 +1347,22 @@
   "VMC": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-08-06"
+    "last_seen": "2026-12-18"
   },
   "PRU": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-08-06"
+    "last_seen": "2026-12-18"
   },
   "WEC": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-08-06"
+    "last_seen": "2026-12-18"
   },
   "CCL": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-08-06"
+    "last_seen": "2026-12-18"
   },
   "KMB": {
     "type": null,
@@ -1382,7 +1382,7 @@
   "HIG": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-08-06"
+    "last_seen": "2026-12-18"
   },
   "PCG": {
     "type": null,
@@ -1400,9 +1400,9 @@
     "last_seen": "2026-08-06"
   },
   "HSY": {
-    "type": null,
-    "count": 0,
-    "last_seen": "2026-08-06"
+    "type": "dead",
+    "count": 1,
+    "last_seen": "2026-12-18"
   },
   "A": {
     "type": "golden",
@@ -1422,7 +1422,7 @@
   "MLM": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-08-06"
+    "last_seen": "2026-12-18"
   },
   "JBL": {
     "type": "golden",
@@ -1437,7 +1437,7 @@
   "KR": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-08-06"
+    "last_seen": "2026-12-18"
   },
   "ON": {
     "type": null,
@@ -1450,14 +1450,14 @@
     "last_seen": "2026-08-06"
   },
   "IRM": {
-    "type": "golden",
-    "count": 3,
-    "last_seen": "2026-08-06"
-  },
-  "IQV": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-10-26"
+    "last_seen": "2026-12-18"
+  },
+  "IQV": {
+    "type": "golden",
+    "count": 1,
+    "last_seen": "2026-12-18"
   },
   "EME": {
     "type": "golden",
@@ -1477,7 +1477,7 @@
   "CCI": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-08-06"
+    "last_seen": "2026-12-18"
   },
   "EQT": {
     "type": null,
@@ -1502,7 +1502,7 @@
   "BIIB": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-17"
+    "last_seen": "2026-12-18"
   },
   "AEE": {
     "type": null,
@@ -1542,7 +1542,7 @@
   "VEEV": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-11-20"
+    "last_seen": "2026-12-18"
   },
   "LVS": {
     "type": null,
@@ -1550,14 +1550,14 @@
     "last_seen": "2026-08-06"
   },
   "RMD": {
-    "type": null,
-    "count": 0,
-    "last_seen": "2026-08-06"
+    "type": "golden",
+    "count": 1,
+    "last_seen": "2026-12-18"
   },
   "EL": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-08-06"
+    "last_seen": "2026-12-18"
   },
   "TDY": {
     "type": null,
@@ -1565,9 +1565,9 @@
     "last_seen": "2026-08-06"
   },
   "NTAP": {
-    "type": null,
-    "count": 0,
-    "last_seen": "2026-10-13"
+    "type": "golden",
+    "count": 1,
+    "last_seen": "2026-12-18"
   },
   "KHC": {
     "type": null,
@@ -1727,7 +1727,7 @@
   "MTD": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-08-06"
+    "last_seen": "2026-12-18"
   },
   "ARES": {
     "type": null,
@@ -1747,7 +1747,7 @@
   "CBOE": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-08-06"
+    "last_seen": "2026-12-18"
   },
   "RF": {
     "type": null,
@@ -2627,11 +2627,31 @@
   "VYLR": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-12-17"
+    "last_seen": "2026-12-18"
   },
   "SKYD": {
     "type": null,
     "count": 0,
-    "last_seen": "2026-10-13"
+    "last_seen": "2026-12-18"
+  },
+  "RKT": {
+    "type": null,
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "OKTA": {
+    "type": null,
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "SN": {
+    "type": null,
+    "count": 0,
+    "last_seen": "2026-12-18"
+  },
+  "ILMN": {
+    "type": "golden",
+    "count": 1,
+    "last_seen": "2026-12-18"
   }
 }

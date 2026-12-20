@@ -447,6 +447,13 @@ const SMA20_LAGGARDS_LOG = {
       "rsi14": 23.85
     },
     {
+      "ticker": "DHI",
+      "name": "D.R. Horton, Inc.",
+      "sector": "Consumer Discretionary",
+      "dist_sma20": -9.97,
+      "rsi14": 31.8
+    },
+    {
       "ticker": "NKE",
       "name": "NIKE, Inc.",
       "sector": "Consumer Discretionary",
@@ -494,13 +501,6 @@ const SMA20_LAGGARDS_LOG = {
       "sector": "Financials",
       "dist_sma20": -6.55,
       "rsi14": 35.08
-    },
-    {
-      "ticker": "NOW",
-      "name": "ServiceNow, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": -6.4,
-      "rsi14": 33.34
     }
   ]
 };

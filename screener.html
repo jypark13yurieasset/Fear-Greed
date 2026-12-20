@@ -936,7 +936,7 @@
             </div>
             <div class="stat-card sp500-stat">
                 <div class="stat-value" id="stat-sp500">-</div>
-                <div class="stat-label">S&P 500</div>
+                <div class="stat-label">S&P 500 (Top 300)</div>
             </div>
             <div class="stat-card ndx-stat">
                 <div class="stat-value" id="stat-ndx">-</div>
@@ -989,17 +989,21 @@
                 <div style="display: flex; justify-content: space-between; width: 100%; align-items: center;">
                     <span class="table-count" id="table-count">로딩 중...</span>
                     <div style="display: flex; align-items: center; gap: 16px;">
-                        <a href="https://esignal.co.kr/kospi200-futures-night/" target="_blank" style="font-size: 0.75rem; color: var(--accent); text-decoration: none; font-weight: 600; transition: color 0.2s; display: flex; align-items: center; gap: 4px;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='var(--accent)'">
-                            코스피 야간 선물 ↗
-                        </a>
                         <a href="https://app.hyperliquid.xyz/trade" target="_blank" style="font-size: 0.75rem; color: var(--accent); text-decoration: none; font-weight: 600; transition: color 0.2s; display: flex; align-items: center; gap: 4px;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='var(--accent)'">
                             Hyperliquid Trade ↗
                         </a>
                         <span style="font-size: 0.75rem; color: var(--text-secondary);">⭐⭐ 관심종목 하이라이트</span>
                     </div>
                 </div>
+                <!-- Pre-Golden Cross Box -->
+                <div id="pre-golden-cross-box" style="margin-top: 15px; padding: 15px; width: 100%; background: rgba(245, 158, 11, 0.1); border: 1px solid rgba(245, 158, 11, 0.3); border-radius: 8px; display: none; box-sizing: border-box;">
+                    <div style="color: #f59e0b; font-weight: 700; font-size: 0.95rem; margin-bottom: 8px;">⚡ 골든크로스 임박 (Pre-Golden Cross) (200일 이평선 상회 + EPS 성장률 양수 + EMA 상승 반전 + 상승 모멘텀)</div>
+                    <div id="pre-golden-cross-list" style="font-size: 0.9rem; color: var(--text-primary); line-height: 2;">
+                        <!-- Tickers will be injected here -->
+                    </div>
+                </div>
                 <!-- Golden Cross Box -->
-                <div id="golden-cross-box" style="margin-top: 15px; padding: 15px; width: 100%; background: rgba(34, 197, 94, 0.1); border: 1px solid rgba(34, 197, 94, 0.3); border-radius: 8px; display: none; box-sizing: border-box;">
+                <div id="golden-cross-box" style="margin-top: 10px; padding: 15px; width: 100%; background: rgba(34, 197, 94, 0.1); border: 1px solid rgba(34, 197, 94, 0.3); border-radius: 8px; display: none; box-sizing: border-box;">
                     <div style="color: #22c55e; font-weight: 700; font-size: 0.95rem; margin-bottom: 8px;">🚀 최적 매수 타이밍 (Golden Cross) (200일 이평선 상회 + EPS 성장률 양수 + 최근 3일 골든크로스 발생 + 상승 모멘텀)</div>
                     <div id="golden-cross-list" style="font-size: 0.9rem; color: var(--text-primary); line-height: 2;">
                         <!-- Tickers will be injected here -->
@@ -1728,6 +1732,26 @@
                 return num;
             };
 
+            // Populate pre-golden cross box (EMA 상승 반전 선행 포착)
+            const preGoldenStocks = filteredStocks.filter(s =>
+                s.dist_ma200 !== null && s.dist_ma200 > 0 &&
+                s.eps_growth !== null && s.eps_growth > 0 &&
+                s.ema_signal === 3 &&
+                (s.macd_state === 3 || s.macd_state === 4)
+            );
+            preGoldenStocks.sort((a, b) => parseMcap(b.marketCap) - parseMcap(a.marketCap));
+
+            const preGoldenBox = document.getElementById('pre-golden-cross-box');
+            const preGoldenList = document.getElementById('pre-golden-cross-list');
+            if (preGoldenStocks.length > 0) {
+                preGoldenList.innerHTML = preGoldenStocks.map(s => {
+                    return `<a href="${getFinvizUrl(s.ticker)}" target="_blank" style="display:inline-block; margin-right:8px; margin-bottom:4px; background:rgba(245,158,11,0.2); padding:2px 8px; border-radius:4px; font-weight:600; font-size:0.85rem; color:inherit; text-decoration:none; cursor:pointer; transition:all 0.2s;" onmouseover="this.style.background='rgba(245,158,11,0.4)'; this.style.transform='translateY(-1px)';" onmouseout="this.style.background='rgba(245,158,11,0.2)'; this.style.transform='translateY(0)';">${s.ticker}</a>`;
+                }).join('');
+                preGoldenBox.style.display = 'block';
+            } else {
+                preGoldenBox.style.display = 'none';
+            }
+
             // Populate golden cross box
             const goldenStocks = filteredStocks.filter(s => s.is_golden_cross_opportunity && s.eps_growth > 0);
             goldenStocks.sort((a, b) => parseMcap(b.marketCap) - parseMcap(a.marketCap));
@@ -1737,8 +1761,7 @@
             if (goldenStocks.length > 0) {
                 goldenList.innerHTML = goldenStocks.map(s => {
                     const countText = s.golden_cross_count > 1 ? ` <span style="font-size:0.75rem; opacity:0.8;">(${s.golden_cross_count})</span>` : '';
-                    const titleText = s.golden_cross_count > 1 ? `누적 추천: ${s.golden_cross_count}일 (최근 지속 포착)` : '최적 매수 타이밍';
-                    return `<a href="${getFinvizUrl(s.ticker)}" title="${titleText}" target="_blank" style="display:inline-block; margin-right:8px; margin-bottom:4px; background:rgba(34,197,94,0.2); padding:2px 8px; border-radius:4px; font-weight:600; font-size:0.85rem; color:inherit; text-decoration:none; cursor:pointer; transition:all 0.2s;" onmouseover="this.style.background='rgba(34,197,94,0.4)'; this.style.transform='translateY(-1px)';" onmouseout="this.style.background='rgba(34,197,94,0.2)'; this.style.transform='translateY(0)';">${s.ticker}${countText}</a>`;
+                    return `<a href="${getFinvizUrl(s.ticker)}" target="_blank" style="display:inline-block; margin-right:8px; margin-bottom:4px; background:rgba(34,197,94,0.2); padding:2px 8px; border-radius:4px; font-weight:600; font-size:0.85rem; color:inherit; text-decoration:none; cursor:pointer; transition:all 0.2s;" onmouseover="this.style.background='rgba(34,197,94,0.4)'; this.style.transform='translateY(-1px)';" onmouseout="this.style.background='rgba(34,197,94,0.2)'; this.style.transform='translateY(0)';">${s.ticker}${countText}</a>`;
                 }).join('');
                 goldenBox.style.display = 'block';
             } else {
@@ -1769,8 +1792,7 @@
             if (rocketBoyStocks.length > 0) {
                 rocketList.innerHTML = rocketBoyStocks.map(s => {
                     const countText = s.dip_count > 1 ? ` <span style="font-size:0.75rem; opacity:0.8;">(${s.dip_count})</span>` : '';
-                    const titleText = `EPS Gr: ${s.eps_growth.toFixed(1)}% | SMA5: ${s.dist_sma5.toFixed(1)}% | RSI: ${s.rsi14.toFixed(1)}${s.dip_count > 1 ? ' | 연속 ' + s.dip_count + '일' : ''}`;
-                    return `<a href="${getFinvizUrl(s.ticker)}" title="${titleText}" target="_blank" style="display:inline-block; margin-right:8px; margin-bottom:4px; background:rgba(124,140,245,0.2); padding:2px 8px; border-radius:4px; font-weight:600; font-size:0.85rem; color:inherit; text-decoration:none; cursor:pointer; transition:all 0.2s;" onmouseover="this.style.background='rgba(124,140,245,0.4)'; this.style.transform='translateY(-1px)';" onmouseout="this.style.background='rgba(124,140,245,0.2)'; this.style.transform='translateY(0)';">${s.ticker}${countText}</a>`;
+                    return `<a href="${getFinvizUrl(s.ticker)}" target="_blank" style="display:inline-block; margin-right:8px; margin-bottom:4px; background:rgba(124,140,245,0.2); padding:2px 8px; border-radius:4px; font-weight:600; font-size:0.85rem; color:inherit; text-decoration:none; cursor:pointer; transition:all 0.2s;" onmouseover="this.style.background='rgba(124,140,245,0.4)'; this.style.transform='translateY(-1px)';" onmouseout="this.style.background='rgba(124,140,245,0.2)'; this.style.transform='translateY(0)';">${s.ticker}${countText}</a>`;
                 }).join('');
                 rocketBox.style.display = 'block';
             } else {
@@ -1786,8 +1808,7 @@
             if (dangerStocks.length > 0) {
                 dangerList.innerHTML = dangerStocks.map(s => {
                     const countText = s.dead_cross_count > 1 ? ` <span style="font-size:0.75rem; opacity:0.8;">(${s.dead_cross_count})</span>` : '';
-                    const titleText = s.dead_cross_count > 1 ? `누적 경고: ${s.dead_cross_count}일 (최근 지속 하락)` : '투매 경고 발생';
-                    return `<a href="${getFinvizUrl(s.ticker)}" title="${titleText}" target="_blank" style="display:inline-block; margin-right:8px; margin-bottom:4px; background:rgba(239,68,68,0.2); padding:2px 8px; border-radius:4px; font-weight:600; font-size:0.85rem; color:inherit; text-decoration:none; cursor:pointer; transition:all 0.2s;" onmouseover="this.style.background='rgba(239,68,68,0.4)'; this.style.transform='translateY(-1px)';" onmouseout="this.style.background='rgba(239,68,68,0.2)'; this.style.transform='translateY(0)';">${s.ticker}${countText}</a>`;
+                    return `<a href="${getFinvizUrl(s.ticker)}" target="_blank" style="display:inline-block; margin-right:8px; margin-bottom:4px; background:rgba(239,68,68,0.2); padding:2px 8px; border-radius:4px; font-weight:600; font-size:0.85rem; color:inherit; text-decoration:none; cursor:pointer; transition:all 0.2s;" onmouseover="this.style.background='rgba(239,68,68,0.4)'; this.style.transform='translateY(-1px)';" onmouseout="this.style.background='rgba(239,68,68,0.2)'; this.style.transform='translateY(0)';">${s.ticker}${countText}</a>`;
                 }).join('');
                 dangerBox.style.display = 'block';
             } else {

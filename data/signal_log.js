@@ -1,46 +1,6 @@
 const SIGNAL_LOG_DATA = [
   {
     "date": "2026-10-19",
-    "ticker": "DELL",
-    "name": "Dell Technologies Inc.",
-    "type": "dead",
-    "streak": 3,
-    "entry_price": 455.44000244140625
-  },
-  {
-    "date": "2026-10-19",
-    "ticker": "PANW",
-    "name": "Palo Alto Networks, Inc.",
-    "type": "dead",
-    "streak": 2,
-    "entry_price": 346.95001220703125
-  },
-  {
-    "date": "2026-10-19",
-    "ticker": "GEV",
-    "name": "GE Vernova Inc.",
-    "type": "dead",
-    "streak": 2,
-    "entry_price": 908.4400024414062
-  },
-  {
-    "date": "2026-10-19",
-    "ticker": "CRWD",
-    "name": "CrowdStrike Holdings, Inc.",
-    "type": "dead",
-    "streak": 2,
-    "entry_price": 228.10000610351562
-  },
-  {
-    "date": "2026-10-19",
-    "ticker": "ANET",
-    "name": "Arista Networks, Inc.",
-    "type": "dead",
-    "streak": 3,
-    "entry_price": 182.9499969482422
-  },
-  {
-    "date": "2026-10-19",
     "ticker": "MRVL",
     "name": "Marvell Technology, Inc.",
     "type": "dead",
@@ -7998,5 +7958,45 @@ const SIGNAL_LOG_DATA = [
     "type": "golden",
     "streak": 1,
     "entry_price": 133.66000366210938
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "IQV",
+    "name": "IQVIA Holdings Inc.",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 268.9100036621094
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "NTAP",
+    "name": "NetApp, Inc.",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 198.07000732421875
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "ILMN",
+    "name": "Illumina, Inc.",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 233.47000122070312
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "HSY",
+    "name": "The Hershey Company",
+    "type": "dead",
+    "streak": 1,
+    "entry_price": 168.75999450683594
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "RMD",
+    "name": "ResMed Inc.",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 240.82000732421875
   }
 ];
