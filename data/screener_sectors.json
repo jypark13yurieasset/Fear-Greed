@@ -2658,5 +2658,15 @@
     "sector": "Health Care",
     "sub_industry": "Diagnostics & Research",
     "name": "Illumina, Inc."
+  },
+  "ANT": {
+    "sector": "Information Technology",
+    "sub_industry": "Software - Application",
+    "name": "Anthropic, PBC"
+  },
+  "MDLN": {
+    "sector": "Health Care",
+    "sub_industry": "Medical Instruments & Supplies",
+    "name": "Medline Inc."
   }
 }

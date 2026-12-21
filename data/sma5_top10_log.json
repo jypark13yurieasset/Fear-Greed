@@ -1,76 +1,4 @@
 {
-  "2026-12-10": [
-    {
-      "ticker": "CPRT",
-      "name": "Copart, Inc.",
-      "sector": "Industrials",
-      "dist_sma5": 7.07,
-      "rsi14": 57.13
-    },
-    {
-      "ticker": "APP",
-      "name": "AppLovin Corporation",
-      "sector": "Communication Services",
-      "dist_sma5": 5.11,
-      "rsi14": 65.09
-    },
-    {
-      "ticker": "SNPS",
-      "name": "Synopsys, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 4.04,
-      "rsi14": 52.34
-    },
-    {
-      "ticker": "SPCX",
-      "name": "SpaceX",
-      "sector": "Industrials",
-      "dist_sma5": 3.5,
-      "rsi14": 51.69
-    },
-    {
-      "ticker": "TDG",
-      "name": "TransDigm Group Incorporated",
-      "sector": "Industrials",
-      "dist_sma5": 2.44,
-      "rsi14": 63.26
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 2.21,
-      "rsi14": 48.54
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Netflix, Inc.",
-      "sector": "Communication Services",
-      "dist_sma5": 1.21,
-      "rsi14": 44.88
-    },
-    {
-      "ticker": "CSCO",
-      "name": "Cisco Systems, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 1.16,
-      "rsi14": 64.57
-    },
-    {
-      "ticker": "AZO",
-      "name": "AutoZone, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": 1.06,
-      "rsi14": 47.69
-    },
-    {
-      "ticker": "MU",
-      "name": "Micron Technology, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 0.84,
-      "rsi14": 47.45
-    }
-  ],
   "2026-12-11": [
     {
       "ticker": "AVGO",
@@ -501,6 +429,78 @@
       "sector": "Information Technology",
       "dist_sma5": 9.45,
       "rsi14": 46.08
+    }
+  ],
+  "2026-12-21": [
+    {
+      "ticker": "P",
+      "name": "Everpure, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 9.33,
+      "rsi14": 67.09
+    },
+    {
+      "ticker": "VST",
+      "name": "Vistra Corp.",
+      "sector": "Utilities",
+      "dist_sma5": 8.85,
+      "rsi14": 65.32
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm Holdings plc",
+      "sector": "Information Technology",
+      "dist_sma5": 8.08,
+      "rsi14": 58.46
+    },
+    {
+      "ticker": "GM",
+      "name": "General Motors Company",
+      "sector": "Consumer Discretionary",
+      "dist_sma5": 7.99,
+      "rsi14": 65.01
+    },
+    {
+      "ticker": "ANET",
+      "name": "Arista Networks, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 7.68,
+      "rsi14": 69.74
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Robinhood Markets, Inc.",
+      "sector": "Financials",
+      "dist_sma5": 7.48,
+      "rsi14": 52.81
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 7.2,
+      "rsi14": 70.33
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 7.05,
+      "rsi14": 68.83
+    },
+    {
+      "ticker": "APP",
+      "name": "AppLovin Corporation",
+      "sector": "Communication Services",
+      "dist_sma5": 6.99,
+      "rsi14": 72.89
+    },
+    {
+      "ticker": "AXON",
+      "name": "Axon Enterprise, Inc.",
+      "sector": "Industrials",
+      "dist_sma5": 6.93,
+      "rsi14": 70.3
     }
   ]
 }
