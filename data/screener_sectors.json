@@ -2668,5 +2668,10 @@
     "sector": "Health Care",
     "sub_industry": "Medical Instruments & Supplies",
     "name": "Medline Inc."
+  },
+  "LNG": {
+    "sector": "Energy",
+    "sub_industry": "Oil & Gas Midstream",
+    "name": "Cheniere Energy, Inc."
   }
 }

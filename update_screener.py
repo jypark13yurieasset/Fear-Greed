@@ -1229,8 +1229,12 @@ def send_telegram_notification(is_stale):
         
     pre_golden_stocks = [s for s in stocks_output if is_pre_golden_cross(s)]
     
-    if not pre_golden_stocks:
-        print("\n📭 골든크로스 임박 종목이 없어 텔레그램 알림을 건너뜁니다.")
+    # SMA 5 & 20 Distance Leaders Top 10 공통 주도주 추출
+    sma20_tickers = {s['ticker'] for s in sma20_top10}
+    sma_common_stocks = [s for s in sma5_top10 if s['ticker'] in sma20_tickers]
+    
+    if not pre_golden_stocks and not sma_common_stocks:
+        print("\n📭 골든크로스 임박 및 SMA 5·20 공통 주도주 종목이 없어 텔레그램 알림을 건너뜁니다.")
         return
         
     def parse_mcap(mcap_str):
@@ -1266,6 +1270,11 @@ def send_telegram_notification(is_stale):
             return 0
         
     pre_golden_stocks.sort(key=lambda x: parse_mcap(x.get('marketCap', '')), reverse=True)
+    sma_common_stocks.sort(key=lambda x: parse_mcap(x.get('marketCap', '')), reverse=True)
+    
+    # 교집합: 골든크로스 임박 ∩ SMA 5·20 공통 주도주
+    sma_common_tickers = {s['ticker'] for s in sma_common_stocks}
+    top_pick_stocks = [s for s in pre_golden_stocks if s['ticker'] in sma_common_tickers]
     
     # 메시지 구성 (HTML 파싱 모드)
     msg_lines = [f"📊 <b>Jypark13 스크리너 알림</b>", f"📅 기준일: <code>{run_date_str}</code>", ""]
@@ -1274,14 +1283,43 @@ def send_telegram_notification(is_stale):
         msg_lines.append("⚠️ <b>[야후 파이낸스 데이터 지연 감지]</b>")
         msg_lines.append("현재 API 문제로 전일 종가가 반영되지 않아 어제와 동일한 결과가 송출됩니다.\n")
 
-    msg_lines.append(f"⚡ <b>골든크로스 임박</b> ({len(pre_golden_stocks)}종목)")
+    # 1. 오늘의 최우선 픽 (교집합) — 0개여도 한 줄 표시
+    if top_pick_stocks:
+        msg_lines.append(f"👑 <b>오늘의 최우선 픽</b> (교집합 {len(top_pick_stocks)}종목)")
+        msg_lines.append("")
+        for s in top_pick_stocks:
+            ticker = s['ticker']
+            rsi14 = s.get('rsi14')
+            rsi_str = f"{rsi14:.1f}" if rsi14 is not None else "-"
+            msg_lines.append(f"• <code>{ticker}</code> (RSI: {rsi_str})")
+    else:
+        msg_lines.append("👑 <b>오늘의 최우선 픽</b> (교집합 0종목): 없음")
+
+    # 2. 골든크로스 임박
     msg_lines.append("")
-    
-    for s in pre_golden_stocks:
-        ticker = s['ticker']
-        rsi14 = s.get('rsi14')
-        rsi_str = f"{rsi14:.1f}" if rsi14 is not None else "-"
-        msg_lines.append(f"• <code>{ticker}</code> (RSI: {rsi_str})")
+    if pre_golden_stocks:
+        msg_lines.append(f"⚡ <b>골든크로스 임박</b> ({len(pre_golden_stocks)}종목)")
+        msg_lines.append("")
+        for s in pre_golden_stocks:
+            ticker = s['ticker']
+            rsi14 = s.get('rsi14')
+            rsi_str = f"{rsi14:.1f}" if rsi14 is not None else "-"
+            msg_lines.append(f"• <code>{ticker}</code> (RSI: {rsi_str})")
+    else:
+        msg_lines.append("⚡ <b>골든크로스 임박</b> (0종목): 없음")
+
+    # 3. SMA 5·20 공통 주도주
+    msg_lines.append("")
+    if sma_common_stocks:
+        msg_lines.append(f"🔥 <b>SMA 5·20 공통 주도주</b> ({len(sma_common_stocks)}종목)")
+        msg_lines.append("")
+        for s in sma_common_stocks:
+            ticker = s['ticker']
+            rsi14 = s.get('rsi14')
+            rsi_str = f"{rsi14:.1f}" if rsi14 is not None else "-"
+            msg_lines.append(f"• <code>{ticker}</code> (RSI: {rsi_str})")
+    else:
+        msg_lines.append("🔥 <b>SMA 5·20 공통 주도주</b> (0종목): 없음")
         
     message = "\n".join(msg_lines)
     
@@ -1297,7 +1335,7 @@ def send_telegram_notification(is_stale):
     try:
         resp = requests.post(url, json=payload, timeout=15)
         if resp.status_code == 200:
-            print(f"\n📲 텔레그램 알림 전송 성공! (골든크로스 임박 {len(pre_golden_stocks)}개)")
+            print(f"\n📲 텔레그램 알림 전송 성공! (최우선 픽 {len(top_pick_stocks)}개 / 임박 {len(pre_golden_stocks)}개 / SMA공통 {len(sma_common_stocks)}개)")
         else:
             print(f"\n❌ 텔레그램 전송 실패: {resp.status_code} - {resp.text}")
     except Exception as e:

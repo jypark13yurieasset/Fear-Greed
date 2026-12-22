@@ -1,76 +1,4 @@
 {
-  "2026-12-11": [
-    {
-      "ticker": "MSTR",
-      "name": "Strategy Inc",
-      "sector": "Information Technology",
-      "dist_sma20": -24.67,
-      "rsi14": 27.28
-    },
-    {
-      "ticker": "NOW",
-      "name": "ServiceNow, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": -15.24,
-      "rsi14": 22.39
-    },
-    {
-      "ticker": "NBIS",
-      "name": "Nebius Group N.V.",
-      "sector": "Communication Services",
-      "dist_sma20": -13.66,
-      "rsi14": 37.78
-    },
-    {
-      "ticker": "CRWV",
-      "name": "CoreWeave, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": -13.13,
-      "rsi14": 39.24
-    },
-    {
-      "ticker": "CRM",
-      "name": "Salesforce, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": -12.74,
-      "rsi14": 24.26
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
-      "sector": "Information Technology",
-      "dist_sma20": -12.47,
-      "rsi14": 32.6
-    },
-    {
-      "ticker": "ROST",
-      "name": "Ross Stores, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma20": -10.27,
-      "rsi14": 27.59
-    },
-    {
-      "ticker": "MET",
-      "name": "MetLife, Inc.",
-      "sector": "Financials",
-      "dist_sma20": -10.25,
-      "rsi14": 24.92
-    },
-    {
-      "ticker": "TFC",
-      "name": "Truist Financial Corporation",
-      "sector": "Financials",
-      "dist_sma20": -9.76,
-      "rsi14": 23.85
-    },
-    {
-      "ticker": "CEG",
-      "name": "Constellation Energy Corporation",
-      "sector": "Utilities",
-      "dist_sma20": -9.61,
-      "rsi14": 37.18
-    }
-  ],
   "2026-12-14": [
     {
       "ticker": "MSTR",
@@ -501,6 +429,78 @@
       "sector": "Consumer Discretionary",
       "dist_sma20": -6.77,
       "rsi14": 36.64
+    }
+  ],
+  "2026-12-22": [
+    {
+      "ticker": "CRM",
+      "name": "Salesforce, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": -11.95,
+      "rsi14": 22.48
+    },
+    {
+      "ticker": "DHI",
+      "name": "D.R. Horton, Inc.",
+      "sector": "Consumer Discretionary",
+      "dist_sma20": -9.32,
+      "rsi14": 33.19
+    },
+    {
+      "ticker": "MSTR",
+      "name": "Strategy Inc",
+      "sector": "Information Technology",
+      "dist_sma20": -9.17,
+      "rsi14": 35.11
+    },
+    {
+      "ticker": "CDNS",
+      "name": "Cadence Design Systems, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": -8.78,
+      "rsi14": 37.77
+    },
+    {
+      "ticker": "EL",
+      "name": "The Estée Lauder Companies Inc.",
+      "sector": "Consumer Staples",
+      "dist_sma20": -6.19,
+      "rsi14": 40.99
+    },
+    {
+      "ticker": "ADSK",
+      "name": "Autodesk, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": -5.97,
+      "rsi14": 38.06
+    },
+    {
+      "ticker": "BMY",
+      "name": "Bristol-Myers Squibb Company",
+      "sector": "Health Care",
+      "dist_sma20": -5.95,
+      "rsi14": 39.41
+    },
+    {
+      "ticker": "NOW",
+      "name": "ServiceNow, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": -5.88,
+      "rsi14": 33.1
+    },
+    {
+      "ticker": "NKE",
+      "name": "NIKE, Inc.",
+      "sector": "Consumer Discretionary",
+      "dist_sma20": -5.77,
+      "rsi14": 39.3
+    },
+    {
+      "ticker": "CRH",
+      "name": "CRH plc",
+      "sector": "Materials",
+      "dist_sma20": -5.69,
+      "rsi14": 41.88
     }
   ]
 }
