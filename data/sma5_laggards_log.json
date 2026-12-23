@@ -1,76 +1,4 @@
 {
-  "2026-12-14": [
-    {
-      "ticker": "BMY",
-      "name": "Bristol-Myers Squibb Company",
-      "sector": "Health Care",
-      "dist_sma5": -8.61,
-      "rsi14": 30.72
-    },
-    {
-      "ticker": "CRWV",
-      "name": "CoreWeave, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": -8.47,
-      "rsi14": 38.14
-    },
-    {
-      "ticker": "TTWO",
-      "name": "Take-Two Interactive Software, Inc.",
-      "sector": "Communication Services",
-      "dist_sma5": -8.28,
-      "rsi14": 42.58
-    },
-    {
-      "ticker": "DELL",
-      "name": "Dell Technologies Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": -8.14,
-      "rsi14": 39.38
-    },
-    {
-      "ticker": "SLB",
-      "name": "SLB N.V.",
-      "sector": "Energy",
-      "dist_sma5": -7.25,
-      "rsi14": 28.38
-    },
-    {
-      "ticker": "MSTR",
-      "name": "Strategy Inc",
-      "sector": "Information Technology",
-      "dist_sma5": -7.17,
-      "rsi14": 26.8
-    },
-    {
-      "ticker": "NBIS",
-      "name": "Nebius Group N.V.",
-      "sector": "Communication Services",
-      "dist_sma5": -6.55,
-      "rsi14": 37.84
-    },
-    {
-      "ticker": "HPE",
-      "name": "Hewlett Packard Enterprise Company",
-      "sector": "Information Technology",
-      "dist_sma5": -6.51,
-      "rsi14": 40.16
-    },
-    {
-      "ticker": "AFL",
-      "name": "Aflac Incorporated",
-      "sector": "Financials",
-      "dist_sma5": -6.28,
-      "rsi14": 23.01
-    },
-    {
-      "ticker": "APO",
-      "name": "Apollo Global Management, Inc.",
-      "sector": "Financials",
-      "dist_sma5": -6.09,
-      "rsi14": 32.44
-    }
-  ],
   "2026-12-15": [
     {
       "ticker": "MSTR",
@@ -501,6 +429,78 @@
       "sector": "Information Technology",
       "dist_sma5": -5.32,
       "rsi14": 48.68
+    }
+  ],
+  "2026-12-23": [
+    {
+      "ticker": "CDNS",
+      "name": "Cadence Design Systems, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -10.38,
+      "rsi14": 38.04
+    },
+    {
+      "ticker": "SNPS",
+      "name": "Synopsys, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -8.22,
+      "rsi14": 44.58
+    },
+    {
+      "ticker": "TER",
+      "name": "Teradyne, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -6.38,
+      "rsi14": 45.23
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "sector": "Information Technology",
+      "dist_sma5": -5.58,
+      "rsi14": 53.69
+    },
+    {
+      "ticker": "ALAB",
+      "name": "Astera Labs, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -5.56,
+      "rsi14": 49.41
+    },
+    {
+      "ticker": "SNDK",
+      "name": "Sandisk Corporation",
+      "sector": "Information Technology",
+      "dist_sma5": -5.1,
+      "rsi14": 42.17
+    },
+    {
+      "ticker": "LRCX",
+      "name": "Lam Research Corporation",
+      "sector": "Information Technology",
+      "dist_sma5": -5.0,
+      "rsi14": 42.29
+    },
+    {
+      "ticker": "CIEN",
+      "name": "Ciena Corporation",
+      "sector": "Information Technology",
+      "dist_sma5": -4.64,
+      "rsi14": 49.31
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -4.55,
+      "rsi14": 51.13
+    },
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -4.37,
+      "rsi14": 42.5
     }
   ]
 }
