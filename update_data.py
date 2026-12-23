@@ -153,7 +153,7 @@ def get_google_data(name, symbol_path):
         return None, None
 
 # 3. Yahoo Finance 데이터 가져오기 (v8/finance/chart API 사용)
-def get_yahoo_data(name, ticker):
+def get_yahoo_data(name, ticker, local_prev_date=None, local_prev_close=None):
     url = f"https://query1.finance.yahoo.com/v8/finance/chart/{ticker}?interval=1d&range=5d"
     try:
         r = requests.get(url, headers=headers, timeout=10, verify=False)
@@ -162,21 +162,74 @@ def get_yahoo_data(name, ticker):
             res = data['chart']['result'][0]
             meta = res['meta']
             price = meta.get('regularMarketPrice')
-            
-            # 종가 리스트 추출
-            closes = [c for c in res.get('indicators', {}).get('quote', [{}])[0].get('close', []) if c is not None]
-            
+
+            try:
+                import pytz
+                et_tz = pytz.timezone("America/New_York")
+            except Exception:
+                et_tz = datetime.timezone(datetime.timedelta(hours=-5))
+
+            timestamps = res.get('timestamp', []) or []
+            raw_closes = res.get('indicators', {}).get('quote', [{}])[0].get('close', []) or []
+
             prev_close = None
-            if len(closes) >= 2:
-                last_close = closes[-1]
-                # 마지막 데이터가 현재가와 거의 동일하면 그 전 거래일 종가 사용
-                if abs(last_close - price) / price < 0.0001:
-                    prev_close = closes[-2]
+            if timestamps and len(timestamps) == len(raw_closes):
+                bars = [
+                    (datetime.datetime.fromtimestamp(ts, et_tz).strftime("%Y-%m-%d"), c)
+                    for ts, c in zip(timestamps, raw_closes)
+                ]
+                reg_time = meta.get('regularMarketTime')
+                reg_date_str = (
+                    datetime.datetime.fromtimestamp(reg_time, et_tz).strftime("%Y-%m-%d")
+                    if reg_time else None
+                )
+
+                last_date, last_close = bars[-1]
+                is_same_day = (
+                    (reg_date_str is not None and last_date == reg_date_str)
+                    or (last_close is not None and price and abs(last_close - price) / price < 0.0001)
+                )
+                prior_bars = bars[:-1] if is_same_day else bars
+
+                yahoo_prev_date = None
+                yahoo_prev_close = None
+                for d_str, c in reversed(prior_bars):
+                    if c is not None:
+                        yahoo_prev_date = d_str
+                        yahoo_prev_close = c
+                        break
+
+                missing_prev_bar = bool(prior_bars and prior_bars[-1][1] is None)
+                if (
+                    local_prev_close is not None
+                    and local_prev_date is not None
+                    and (yahoo_prev_close is None or local_prev_date > yahoo_prev_date)
+                ):
+                    print(
+                        f"⚠️  [Yahoo] {name} 직전 거래일 종가 결측 감지 "
+                        f"(Yahoo 직전={yahoo_prev_date}, 로컬 직전={local_prev_date}) "
+                        f"-> 로컬 전일 종가({local_prev_close}) 사용"
+                    )
+                    prev_close = local_prev_close
                 else:
-                    prev_close = closes[-1]
-            elif len(closes) == 1:
-                prev_close = closes[0]
-                
+                    if missing_prev_bar:
+                        print(
+                            f"⚠️  [Yahoo] {name} 직전 거래일({prior_bars[-1][0]}) 종가 결측(None) 감지 "
+                            f"(로컬 폴백 불가, Yahoo 직전={yahoo_prev_date} 사용)"
+                        )
+                    prev_close = yahoo_prev_close
+            else:
+                # Fallback if timestamp array is unavailable
+                closes = [c for c in raw_closes if c is not None]
+                if len(closes) >= 2:
+                    last_close = closes[-1]
+                    if price and abs(last_close - price) / price < 0.0001:
+                        prev_close = closes[-2]
+                    else:
+                        prev_close = closes[-1]
+                elif len(closes) == 1:
+                    prev_close = closes[0]
+
             if price and prev_close:
                 pct_change = (price - prev_close) / prev_close * 100
                 return price, pct_change
@@ -187,9 +240,11 @@ def get_yahoo_data(name, ticker):
         return None, None
 
 # 4. 양측 데이터 수집 후 상호 검증 및 교차 체크
-def get_combined_metric(name, google_path, yahoo_ticker):
+def get_combined_metric(name, google_path, yahoo_ticker, local_prev_date=None, local_prev_close=None):
     g_price, g_change = get_google_data(name, google_path)
-    y_price, y_change = get_yahoo_data(name, yahoo_ticker)
+    y_price, y_change = get_yahoo_data(
+        name, yahoo_ticker, local_prev_date=local_prev_date, local_prev_close=local_prev_close
+    )
     
     final_price = None
     final_change = None
@@ -250,10 +305,12 @@ def get_finviz_dxy():
         print(f"[Finviz] DXY 수집 중 에러 발생: {e}")
         return None, None
 
-def get_dxy_metric():
+def get_dxy_metric(local_prev_date=None, local_prev_close=None):
     """Yahoo Finance와 Finviz의 DXY 데이터를 수집하여 상호 검증 후 최종 반영합니다."""
     f_price, f_change = get_finviz_dxy()
-    y_price, y_change = get_yahoo_data("DXY", "DX-Y.NYB")
+    y_price, y_change = get_yahoo_data(
+        "DXY", "DX-Y.NYB", local_prev_date=local_prev_date, local_prev_close=local_prev_close
+    )
     
     final_price = None
     final_change = None
@@ -672,9 +729,10 @@ def main():
     else:
         dashboard_data = {}
         
-    # 이전 날짜 중 가장 최근 날짜의 데이터를 찾음 (전일 데이터 carry-over용)
+    # 이전 날짜 중 가장 최근 날짜의 데이터를 찾음 (전일 데이터 carry-over 및 결측 폴백용)
     sorted_dates = sorted([d for d in dashboard_data.keys() if d < today_str], reverse=True)
-    prev_data = dashboard_data[sorted_dates[0]] if sorted_dates else {}
+    prev_date = sorted_dates[0] if sorted_dates else None
+    prev_data = dashboard_data[prev_date] if prev_date else {}
     
     print("=== CNN Fear & Greed 수집 시작 ===")
     fng_value = get_fear_and_greed()
@@ -696,10 +754,10 @@ def main():
             print(f"AAII 수집 실패! 이전 데이터 적용: Bullish={aaii_data['bullish']}%, Bearish={aaii_data['bearish']}%")
     
     print("\n=== 시장 지수 및 환율 데이터 수집 시작 (Google & Yahoo 교차 체크) ===")
-    sp500 = get_combined_metric("S&P 500", ".INX:INDEXSP", "^GSPC")
-    nasdaq = get_combined_metric("Nasdaq Composite", ".IXIC:INDEXNASDAQ", "^IXIC")
-    vix = get_combined_metric("VIX", "VIX:INDEXCBOE", "^VIX")
-    dxy = get_dxy_metric()
+    sp500 = get_combined_metric("S&P 500", ".INX:INDEXSP", "^GSPC", prev_date, prev_data.get("sp500_price"))
+    nasdaq = get_combined_metric("Nasdaq Composite", ".IXIC:INDEXNASDAQ", "^IXIC", prev_date, prev_data.get("nasdaq_price"))
+    vix = get_combined_metric("VIX", "VIX:INDEXCBOE", "^VIX", prev_date, prev_data.get("vix_price"))
+    dxy = get_dxy_metric(prev_date, prev_data.get("dxy_price"))
     
     # 평일 데이터 보완 (수집 실패 시 전일/직전 영업일 데이터 그대로 적용)
     def carry_over_if_needed(metric_dict, name, price_key, change_key):

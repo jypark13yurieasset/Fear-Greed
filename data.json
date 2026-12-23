@@ -53521,13 +53521,13 @@
     "2026-12-23": {
         "fear_and_greed": 49,
         "sp500_price": 7378.44,
-        "sp500_change": 0.4,
+        "sp500_change": 0.82,
         "nasdaq_price": 25028.96,
-        "nasdaq_change": 0.05,
+        "nasdaq_change": 1.14,
         "vix_price": 15.68,
-        "vix_change": -7.76,
+        "vix_change": -9.63,
         "dxy_price": 106.34,
-        "dxy_change": 0.17,
+        "dxy_change": 0.19,
         "btc_data": {
             "price": 47147.5,
             "ath": 126198.07,
