@@ -1193,24 +1193,21 @@ print(f"✅ SMA20 Laggards 로그 데이터가 {sma20_laggards_log_js_path}에 �
 def send_telegram_notification(is_stale):
     """골든크로스 임박 종목 리스트를 텔레그램으로 전송합니다."""
     env_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env")
-    if not os.path.exists(env_path):
-        print("\n⚠️ .env 파일이 없어 텔레그램 알림을 건너뜁니다.")
-        return
-    
-    # .env 파일에서 토큰과 채팅 ID 로드
+    # .env 파일에서 토큰과 채팅 ID 로드 (없으면 환경변수에서 로드)
     env_vars = {}
-    with open(env_path, 'r') as f:
-        for line in f:
-            line = line.strip()
-            if '=' in line and not line.startswith('#'):
-                key, val = line.split('=', 1)
-                env_vars[key.strip()] = val.strip()
+    if os.path.exists(env_path):
+        with open(env_path, 'r') as f:
+            for line in f:
+                line = line.strip()
+                if '=' in line and not line.startswith('#'):
+                    key, val = line.split('=', 1)
+                    env_vars[key.strip()] = val.strip()
     
-    bot_token = env_vars.get('TELEGRAM_BOT_TOKEN')
-    chat_id = env_vars.get('TELEGRAM_CHAT_ID')
+    bot_token = env_vars.get('TELEGRAM_BOT_TOKEN') or os.environ.get('TELEGRAM_BOT_TOKEN')
+    chat_id = env_vars.get('TELEGRAM_CHAT_ID') or os.environ.get('TELEGRAM_CHAT_ID')
     
     if not bot_token or not chat_id:
-        print("\n⚠️ TELEGRAM_BOT_TOKEN 또는 TELEGRAM_CHAT_ID가 .env에 없습니다.")
+        print("\n⚠️ TELEGRAM_BOT_TOKEN 또는 TELEGRAM_CHAT_ID가 .env 또는 환경변수에 없어 텔레그램 알림을 건너뜁니다.")
         return
     
     # 골든크로스 임박 (200일 이평선 상회 + EPS 성장률 양수 + EMA 상승 반전 + 상승 모멘텀)

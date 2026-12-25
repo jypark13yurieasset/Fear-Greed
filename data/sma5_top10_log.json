@@ -1,76 +1,4 @@
 {
-  "2026-12-15": [
-    {
-      "ticker": "ORCL",
-      "name": "Oracle Corporation",
-      "sector": "Information Technology",
-      "dist_sma5": 8.27,
-      "rsi14": 49.49
-    },
-    {
-      "ticker": "SHOP",
-      "name": "Shopify Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 6.08,
-      "rsi14": 64.99
-    },
-    {
-      "ticker": "DDOG",
-      "name": "Datadog, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 5.35,
-      "rsi14": 50.24
-    },
-    {
-      "ticker": "SPCX",
-      "name": "SpaceX",
-      "sector": "Industrials",
-      "dist_sma5": 3.91,
-      "rsi14": 59.74
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 3.66,
-      "rsi14": 56.96
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Tesla, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": 3.16,
-      "rsi14": 45.36
-    },
-    {
-      "ticker": "BSX",
-      "name": "Boston Scientific Corporation",
-      "sector": "Health Care",
-      "dist_sma5": 3.11,
-      "rsi14": 57.63
-    },
-    {
-      "ticker": "CEG",
-      "name": "Constellation Energy Corporation",
-      "sector": "Utilities",
-      "dist_sma5": 2.71,
-      "rsi14": 46.55
-    },
-    {
-      "ticker": "EQIX",
-      "name": "Equinix, Inc.",
-      "sector": "Real Estate",
-      "dist_sma5": 2.46,
-      "rsi14": 53.3
-    },
-    {
-      "ticker": "CPRT",
-      "name": "Copart, Inc.",
-      "sector": "Industrials",
-      "dist_sma5": 2.28,
-      "rsi14": 60.54
-    }
-  ],
   "2026-12-16": [
     {
       "ticker": "CRWV",
@@ -501,6 +429,78 @@
       "sector": "Consumer Discretionary",
       "dist_sma5": 4.93,
       "rsi14": 61.55
+    }
+  ],
+  "2026-12-24": [
+    {
+      "ticker": "MSTR",
+      "name": "Strategy Inc",
+      "sector": "Information Technology",
+      "dist_sma5": 7.7,
+      "rsi14": 40.73
+    },
+    {
+      "ticker": "ANT",
+      "name": "Anthropic, PBC",
+      "sector": "Information Technology",
+      "dist_sma5": 4.51,
+      "rsi14": 70.54
+    },
+    {
+      "ticker": "HPE",
+      "name": "Hewlett Packard Enterprise Company",
+      "sector": "Information Technology",
+      "dist_sma5": 3.42,
+      "rsi14": 58.43
+    },
+    {
+      "ticker": "DELL",
+      "name": "Dell Technologies Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 3.32,
+      "rsi14": 55.3
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix, Inc.",
+      "sector": "Communication Services",
+      "dist_sma5": 3.08,
+      "rsi14": 64.21
+    },
+    {
+      "ticker": "SHOP",
+      "name": "Shopify Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 2.99,
+      "rsi14": 70.42
+    },
+    {
+      "ticker": "WELL",
+      "name": "Welltower Inc.",
+      "sector": "Real Estate",
+      "dist_sma5": 2.83,
+      "rsi14": 73.57
+    },
+    {
+      "ticker": "OKE",
+      "name": "ONEOK, Inc.",
+      "sector": "Energy",
+      "dist_sma5": 2.83,
+      "rsi14": 63.03
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 2.79,
+      "rsi14": 73.01
+    },
+    {
+      "ticker": "AZO",
+      "name": "AutoZone, Inc.",
+      "sector": "Consumer Discretionary",
+      "dist_sma5": 2.77,
+      "rsi14": 47.24
     }
   ]
 }

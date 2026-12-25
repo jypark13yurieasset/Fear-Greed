@@ -74,6 +74,18 @@ def main():
         print("📭 오픈할 Finviz 종목이 없습니다.")
         return
 
+    is_headless_linux = sys.platform.startswith("linux") and (
+        not (os.environ.get("DISPLAY") or os.environ.get("WAYLAND_DISPLAY"))
+        or os.environ.get("DISPLAY") == ":99"
+        or os.path.exists("/opt/antigravity")
+    )
+    if is_headless_linux:
+        print(f"🔗 원격/헤드리스 환경이므로 Finviz 링크 {len(pre_golden)}개를 출력합니다:")
+        for t in pre_golden:
+            finviz_ticker = t.replace(".", "-")
+            print(f"  - {t}: https://finviz.com/quote.ashx?t={finviz_ticker}")
+        return
+
     print(f"🌐 Finviz 차트 {len(pre_golden)}개 탭을 순서대로 엽니다...")
     for t in pre_golden:
         finviz_ticker = t.replace(".", "-")
