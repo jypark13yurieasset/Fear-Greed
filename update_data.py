@@ -178,18 +178,26 @@ def get_yahoo_data(name, ticker, local_prev_date=None, local_prev_close=None):
                     (datetime.datetime.fromtimestamp(ts, et_tz).strftime("%Y-%m-%d"), c)
                     for ts, c in zip(timestamps, raw_closes)
                 ]
+                # 휴장일 등 말미에 붙는 빈(None) 바 제거 (예: 크리스마스 휴장일 VIX None 바)
+                while bars and bars[-1][1] is None:
+                    bars.pop()
+
                 reg_time = meta.get('regularMarketTime')
                 reg_date_str = (
                     datetime.datetime.fromtimestamp(reg_time, et_tz).strftime("%Y-%m-%d")
                     if reg_time else None
                 )
 
-                last_date, last_close = bars[-1]
-                is_same_day = (
-                    (reg_date_str is not None and last_date == reg_date_str)
-                    or (last_close is not None and price and abs(last_close - price) / price < 0.0001)
-                )
-                prior_bars = bars[:-1] if is_same_day else bars
+                if not bars:
+                    prior_bars = []
+                elif reg_date_str is not None:
+                    prior_bars = [b for b in bars if b[0] < reg_date_str]
+                else:
+                    last_date, last_close = bars[-1]
+                    is_same_day = (
+                        last_close is not None and price and abs(last_close - price) / price < 0.0001
+                    )
+                    prior_bars = bars[:-1] if is_same_day else bars
 
                 yahoo_prev_date = None
                 yahoo_prev_close = None
