@@ -1,76 +1,4 @@
 {
-  "2026-12-16": [
-    {
-      "ticker": "CRWV",
-      "name": "CoreWeave, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 10.9,
-      "rsi14": 48.55
-    },
-    {
-      "ticker": "WDC",
-      "name": "Western Digital Corporation",
-      "sector": "Information Technology",
-      "dist_sma5": 10.28,
-      "rsi14": 58.04
-    },
-    {
-      "ticker": "ALAB",
-      "name": "Astera Labs, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 9.61,
-      "rsi14": 49.44
-    },
-    {
-      "ticker": "ORCL",
-      "name": "Oracle Corporation",
-      "sector": "Information Technology",
-      "dist_sma5": 9.51,
-      "rsi14": 53.11
-    },
-    {
-      "ticker": "STX",
-      "name": "Seagate Technology Holdings plc",
-      "sector": "Information Technology",
-      "dist_sma5": 8.39,
-      "rsi14": 52.88
-    },
-    {
-      "ticker": "ARM",
-      "name": "Arm Holdings plc",
-      "sector": "Information Technology",
-      "dist_sma5": 8.34,
-      "rsi14": 48.57
-    },
-    {
-      "ticker": "LITE",
-      "name": "Lumentum Holdings Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 8.02,
-      "rsi14": 53.75
-    },
-    {
-      "ticker": "GEV",
-      "name": "GE Vernova Inc.",
-      "sector": "Industrials",
-      "dist_sma5": 7.93,
-      "rsi14": 49.97
-    },
-    {
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 7.87,
-      "rsi14": 49.62
-    },
-    {
-      "ticker": "MU",
-      "name": "Micron Technology, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 6.87,
-      "rsi14": 55.72
-    }
-  ],
   "2026-12-17": [
     {
       "ticker": "ALAB",
@@ -501,6 +429,78 @@
       "sector": "Consumer Discretionary",
       "dist_sma5": 2.77,
       "rsi14": 47.24
+    }
+  ],
+  "2026-12-28": [
+    {
+      "ticker": "HSY",
+      "name": "The Hershey Company",
+      "sector": "Consumer Staples",
+      "dist_sma5": 4.21,
+      "rsi14": 58.67
+    },
+    {
+      "ticker": "SKYD",
+      "name": "Skydance Corporation",
+      "sector": "Communication Services",
+      "dist_sma5": 3.12,
+      "rsi14": 71.69
+    },
+    {
+      "ticker": "ANT",
+      "name": "Anthropic, PBC",
+      "sector": "Information Technology",
+      "dist_sma5": 2.71,
+      "rsi14": 68.28
+    },
+    {
+      "ticker": "PAYX",
+      "name": "Paychex, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 2.7,
+      "rsi14": 54.57
+    },
+    {
+      "ticker": "GILD",
+      "name": "Gilead Sciences, Inc.",
+      "sector": "Health Care",
+      "dist_sma5": 2.47,
+      "rsi14": 52.25
+    },
+    {
+      "ticker": "MSTR",
+      "name": "Strategy Inc",
+      "sector": "Information Technology",
+      "dist_sma5": 2.45,
+      "rsi14": 38.86
+    },
+    {
+      "ticker": "FDX",
+      "name": "FedEx Corporation",
+      "sector": "Industrials",
+      "dist_sma5": 2.21,
+      "rsi14": 58.54
+    },
+    {
+      "ticker": "NUE",
+      "name": "Nucor Corporation",
+      "sector": "Materials",
+      "dist_sma5": 2.18,
+      "rsi14": 63.27
+    },
+    {
+      "ticker": "SBUX",
+      "name": "Starbucks Corporation",
+      "sector": "Consumer Discretionary",
+      "dist_sma5": 2.15,
+      "rsi14": 56.43
+    },
+    {
+      "ticker": "ORLY",
+      "name": "O'Reilly Automotive, Inc.",
+      "sector": "Consumer Discretionary",
+      "dist_sma5": 2.13,
+      "rsi14": 53.08
     }
   ]
 }

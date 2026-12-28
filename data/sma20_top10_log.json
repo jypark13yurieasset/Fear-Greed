@@ -1,76 +1,4 @@
 {
-  "2026-12-16": [
-    {
-      "ticker": "SHOP",
-      "name": "Shopify Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": 16.03,
-      "rsi14": 64.73
-    },
-    {
-      "ticker": "MU",
-      "name": "Micron Technology, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": 14.22,
-      "rsi14": 55.72
-    },
-    {
-      "ticker": "WDC",
-      "name": "Western Digital Corporation",
-      "sector": "Information Technology",
-      "dist_sma20": 14.06,
-      "rsi14": 58.04
-    },
-    {
-      "ticker": "LITE",
-      "name": "Lumentum Holdings Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": 13.71,
-      "rsi14": 53.75
-    },
-    {
-      "ticker": "CSCO",
-      "name": "Cisco Systems, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": 13.15,
-      "rsi14": 67.78
-    },
-    {
-      "ticker": "FTNT",
-      "name": "Fortinet, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": 12.57,
-      "rsi14": 61.17
-    },
-    {
-      "ticker": "PANW",
-      "name": "Palo Alto Networks, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": 11.11,
-      "rsi14": 64.04
-    },
-    {
-      "ticker": "COHR",
-      "name": "Coherent Corp.",
-      "sector": "Information Technology",
-      "dist_sma20": 10.25,
-      "rsi14": 56.83
-    },
-    {
-      "ticker": "APP",
-      "name": "AppLovin Corporation",
-      "sector": "Communication Services",
-      "dist_sma20": 9.88,
-      "rsi14": 64.65
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": 9.77,
-      "rsi14": 60.13
-    }
-  ],
   "2026-12-17": [
     {
       "ticker": "LITE",
@@ -501,6 +429,78 @@
       "sector": "Information Technology",
       "dist_sma20": 13.53,
       "rsi14": 66.31
+    }
+  ],
+  "2026-12-28": [
+    {
+      "ticker": "SKYD",
+      "name": "Skydance Corporation",
+      "sector": "Communication Services",
+      "dist_sma20": 19.8,
+      "rsi14": 71.69
+    },
+    {
+      "ticker": "ANT",
+      "name": "Anthropic, PBC",
+      "sector": "Information Technology",
+      "dist_sma20": 18.96,
+      "rsi14": 68.28
+    },
+    {
+      "ticker": "P",
+      "name": "Everpure, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": 14.9,
+      "rsi14": 65.27
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": 14.78,
+      "rsi14": 73.27
+    },
+    {
+      "ticker": "ANET",
+      "name": "Arista Networks, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": 13.95,
+      "rsi14": 69.5
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": 13.68,
+      "rsi14": 67.71
+    },
+    {
+      "ticker": "APP",
+      "name": "AppLovin Corporation",
+      "sector": "Communication Services",
+      "dist_sma20": 11.61,
+      "rsi14": 71.09
+    },
+    {
+      "ticker": "CSCO",
+      "name": "Cisco Systems, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": 11.37,
+      "rsi14": 74.06
+    },
+    {
+      "ticker": "NTAP",
+      "name": "NetApp, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": 10.29,
+      "rsi14": 60.59
+    },
+    {
+      "ticker": "SHOP",
+      "name": "Shopify Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": 10.15,
+      "rsi14": 64.23
     }
   ]
 }

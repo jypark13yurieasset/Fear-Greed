@@ -1,76 +1,4 @@
 const SMA5_LAGGARDS_LOG = {
-  "2026-12-16": [
-    {
-      "ticker": "MSTR",
-      "name": "Strategy Inc",
-      "sector": "Information Technology",
-      "dist_sma5": -8.77,
-      "rsi14": 24.48
-    },
-    {
-      "ticker": "CMG",
-      "name": "Chipotle Mexican Grill, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": -6.52,
-      "rsi14": 43.78
-    },
-    {
-      "ticker": "TTWO",
-      "name": "Take-Two Interactive Software, Inc.",
-      "sector": "Communication Services",
-      "dist_sma5": -6.43,
-      "rsi14": 38.69
-    },
-    {
-      "ticker": "PFE",
-      "name": "Pfizer Inc.",
-      "sector": "Health Care",
-      "dist_sma5": -6.19,
-      "rsi14": 25.02
-    },
-    {
-      "ticker": "BMY",
-      "name": "Bristol-Myers Squibb Company",
-      "sector": "Health Care",
-      "dist_sma5": -5.46,
-      "rsi14": 28.35
-    },
-    {
-      "ticker": "ACN",
-      "name": "Accenture plc",
-      "sector": "Information Technology",
-      "dist_sma5": -4.92,
-      "rsi14": 39.4
-    },
-    {
-      "ticker": "AZO",
-      "name": "AutoZone, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": -4.61,
-      "rsi14": 35.1
-    },
-    {
-      "ticker": "GE",
-      "name": "GE Aerospace",
-      "sector": "Industrials",
-      "dist_sma5": -4.07,
-      "rsi14": 44.79
-    },
-    {
-      "ticker": "RKLB",
-      "name": "Rocket Lab Corporation",
-      "sector": "Industrials",
-      "dist_sma5": -4.03,
-      "rsi14": 46.51
-    },
-    {
-      "ticker": "CRM",
-      "name": "Salesforce, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": -3.98,
-      "rsi14": 21.09
-    }
-  ],
   "2026-12-17": [
     {
       "ticker": "ACN",
@@ -501,6 +429,78 @@ const SMA5_LAGGARDS_LOG = {
       "sector": "Information Technology",
       "dist_sma5": -3.71,
       "rsi14": 50.76
+    }
+  ],
+  "2026-12-28": [
+    {
+      "ticker": "RKLB",
+      "name": "Rocket Lab Corporation",
+      "sector": "Industrials",
+      "dist_sma5": -5.04,
+      "rsi14": 46.28
+    },
+    {
+      "ticker": "MRNA",
+      "name": "Moderna, Inc.",
+      "sector": "Health Care",
+      "dist_sma5": -4.76,
+      "rsi14": 49.0
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "sector": "Information Technology",
+      "dist_sma5": -3.4,
+      "rsi14": 50.54
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -3.12,
+      "rsi14": 48.4
+    },
+    {
+      "ticker": "CDNS",
+      "name": "Cadence Design Systems, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -3.11,
+      "rsi14": 38.32
+    },
+    {
+      "ticker": "CIEN",
+      "name": "Ciena Corporation",
+      "sector": "Information Technology",
+      "dist_sma5": -3.06,
+      "rsi14": 47.07
+    },
+    {
+      "ticker": "SNPS",
+      "name": "Synopsys, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -2.82,
+      "rsi14": 44.23
+    },
+    {
+      "ticker": "RCL",
+      "name": "Royal Caribbean Cruises Ltd.",
+      "sector": "Consumer Discretionary",
+      "dist_sma5": -2.37,
+      "rsi14": 42.44
+    },
+    {
+      "ticker": "KEYS",
+      "name": "Keysight Technologies, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -2.25,
+      "rsi14": 50.6
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Robinhood Markets, Inc.",
+      "sector": "Financials",
+      "dist_sma5": -1.98,
+      "rsi14": 50.24
     }
   ]
 };
