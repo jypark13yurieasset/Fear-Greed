@@ -1,76 +1,4 @@
 {
-  "2026-12-17": [
-    {
-      "ticker": "MSTR",
-      "name": "Strategy Inc",
-      "sector": "Information Technology",
-      "dist_sma20": -17.42,
-      "rsi14": 30.83
-    },
-    {
-      "ticker": "CRM",
-      "name": "Salesforce, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": -11.42,
-      "rsi14": 24.57
-    },
-    {
-      "ticker": "BMY",
-      "name": "Bristol-Myers Squibb Company",
-      "sector": "Health Care",
-      "dist_sma20": -10.29,
-      "rsi14": 30.42
-    },
-    {
-      "ticker": "ACN",
-      "name": "Accenture plc",
-      "sector": "Information Technology",
-      "dist_sma20": -9.02,
-      "rsi14": 36.23
-    },
-    {
-      "ticker": "GILD",
-      "name": "Gilead Sciences, Inc.",
-      "sector": "Health Care",
-      "dist_sma20": -8.6,
-      "rsi14": 31.1
-    },
-    {
-      "ticker": "ADSK",
-      "name": "Autodesk, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": -8.3,
-      "rsi14": 33.14
-    },
-    {
-      "ticker": "TTWO",
-      "name": "Take-Two Interactive Software, Inc.",
-      "sector": "Communication Services",
-      "dist_sma20": -8.24,
-      "rsi14": 41.37
-    },
-    {
-      "ticker": "CRH",
-      "name": "CRH plc",
-      "sector": "Materials",
-      "dist_sma20": -7.48,
-      "rsi14": 38.92
-    },
-    {
-      "ticker": "MET",
-      "name": "MetLife, Inc.",
-      "sector": "Financials",
-      "dist_sma20": -7.43,
-      "rsi14": 33.62
-    },
-    {
-      "ticker": "NOW",
-      "name": "ServiceNow, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": -7.32,
-      "rsi14": 32.63
-    }
-  ],
   "2026-12-18": [
     {
       "ticker": "MSTR",
@@ -501,6 +429,78 @@
       "sector": "Information Technology",
       "dist_sma20": -3.88,
       "rsi14": 44.23
+    }
+  ],
+  "2026-12-29": [
+    {
+      "ticker": "CDNS",
+      "name": "Cadence Design Systems, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": -7.03,
+      "rsi14": 38.67
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": -6.81,
+      "rsi14": 27.0
+    },
+    {
+      "ticker": "DHI",
+      "name": "D.R. Horton, Inc.",
+      "sector": "Consumer Discretionary",
+      "dist_sma20": -5.92,
+      "rsi14": 34.9
+    },
+    {
+      "ticker": "EL",
+      "name": "The Estée Lauder Companies Inc.",
+      "sector": "Consumer Staples",
+      "dist_sma20": -5.91,
+      "rsi14": 39.9
+    },
+    {
+      "ticker": "RKLB",
+      "name": "Rocket Lab Corporation",
+      "sector": "Industrials",
+      "dist_sma20": -5.72,
+      "rsi14": 45.47
+    },
+    {
+      "ticker": "TTWO",
+      "name": "Take-Two Interactive Software, Inc.",
+      "sector": "Communication Services",
+      "dist_sma20": -5.27,
+      "rsi14": 43.63
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group N.V.",
+      "sector": "Communication Services",
+      "dist_sma20": -5.25,
+      "rsi14": 42.63
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": -5.04,
+      "rsi14": 44.78
+    },
+    {
+      "ticker": "RCL",
+      "name": "Royal Caribbean Cruises Ltd.",
+      "sector": "Consumer Discretionary",
+      "dist_sma20": -5.02,
+      "rsi14": 43.15
+    },
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": -4.93,
+      "rsi14": 42.23
     }
   ]
 }

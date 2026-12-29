@@ -54765,5 +54765,421 @@ window.fng_data = {
             }
         ],
         "updated_at": "12-29 07:33 KST"
+    },
+    "2026-12-29": {
+        "fear_and_greed": 49,
+        "sp500_price": 7393.4,
+        "sp500_change": -0.34,
+        "nasdaq_price": 24936.33,
+        "nasdaq_change": -0.61,
+        "vix_price": 15.55,
+        "vix_change": 0.78,
+        "dxy_price": 106.79,
+        "dxy_change": 0.37,
+        "btc_data": {
+            "price": 48174.31,
+            "ath": 126198.07,
+            "drawdown": -61.83
+        },
+        "assets_top20": [
+            {
+                "rank": 1,
+                "name": "Gold",
+                "code": "GOLD",
+                "mcap": "$24.725 T"
+            },
+            {
+                "rank": 2,
+                "name": "Apple",
+                "code": "AAPL",
+                "mcap": "$4.990 T"
+            },
+            {
+                "rank": 3,
+                "name": "Alphabet (Google)",
+                "code": "GOOG",
+                "mcap": "$3.463 T"
+            },
+            {
+                "rank": 4,
+                "name": "Microsoft",
+                "code": "MSFT",
+                "mcap": "$3.429 T"
+            },
+            {
+                "rank": 5,
+                "name": "NVIDIA",
+                "code": "NVDA",
+                "mcap": "$3.362 T"
+            },
+            {
+                "rank": 6,
+                "name": "Amazon",
+                "code": "AMZN",
+                "mcap": "$2.962 T"
+            },
+            {
+                "rank": 7,
+                "name": "Silver",
+                "code": "SILVER",
+                "mcap": "$2.330 T"
+            },
+            {
+                "rank": 8,
+                "name": "SpaceX",
+                "code": "SPCX",
+                "mcap": "$2.098 T"
+            },
+            {
+                "rank": 9,
+                "name": "Anthropic",
+                "code": "ANT",
+                "mcap": "$2.009 T"
+            },
+            {
+                "rank": 10,
+                "name": "Broadcom",
+                "code": "AVGO",
+                "mcap": "$1.903 T"
+            },
+            {
+                "rank": 11,
+                "name": "Meta Platforms (Facebook)",
+                "code": "META",
+                "mcap": "$1.845 T"
+            },
+            {
+                "rank": 12,
+                "name": "TSMC",
+                "code": "TSM",
+                "mcap": "$1.776 T"
+            },
+            {
+                "rank": 13,
+                "name": "Saudi Aramco",
+                "code": "2222.SR",
+                "mcap": "$1.691 T"
+            },
+            {
+                "rank": 14,
+                "name": "Tesla",
+                "code": "TSLA",
+                "mcap": "$1.518 T"
+            },
+            {
+                "rank": 15,
+                "name": "Berkshire Hathaway",
+                "code": "BRK-B",
+                "mcap": "$1.255 T"
+            },
+            {
+                "rank": 16,
+                "name": "Eli Lilly",
+                "code": "LLY",
+                "mcap": "$1.202 T"
+            },
+            {
+                "rank": 17,
+                "name": "Vanguard S&P 500 ETF",
+                "code": "VOO",
+                "mcap": "$1.065 T"
+            },
+            {
+                "rank": 18,
+                "name": "Walmart",
+                "code": "WMT",
+                "mcap": "$986.72 B"
+            },
+            {
+                "rank": 19,
+                "name": "Bitcoin",
+                "code": "BTC",
+                "mcap": "$970.13 B"
+            },
+            {
+                "rank": 20,
+                "name": "Samsung",
+                "code": "005930.KS",
+                "mcap": "$885.20 B"
+            }
+        ],
+        "aaii_bullish": 41.5,
+        "aaii_neutral": 25.4,
+        "aaii_bearish": 33.2,
+        "aaii_date": "2026-12-23",
+        "us_etfs": {
+            "ARKK": {
+                "date": "2026-12-30",
+                "holdings": [
+                    {
+                        "ticker": "TSLA",
+                        "name": "Tesla, Inc.",
+                        "weight": 11.51
+                    },
+                    {
+                        "ticker": "SPCX",
+                        "name": "Space Exploration Technologies Corp.",
+                        "weight": 9.83
+                    },
+                    {
+                        "ticker": "TEM",
+                        "name": "Tempus AI, Inc.",
+                        "weight": 5.36
+                    },
+                    {
+                        "ticker": "n/a",
+                        "name": "OPENAI GROUP PBC SERIES C",
+                        "weight": 4.52
+                    },
+                    {
+                        "ticker": "ANT",
+                        "name": "Anthropic, PBC",
+                        "weight": 4.32
+                    },
+                    {
+                        "ticker": "CRCL",
+                        "name": "Circle Internet Group, Inc.",
+                        "weight": 3.52
+                    },
+                    {
+                        "ticker": "TWST",
+                        "name": "Twist Bioscience Corporation",
+                        "weight": 3.45
+                    },
+                    {
+                        "ticker": "COIN",
+                        "name": "Coinbase Global, Inc.",
+                        "weight": 3.18
+                    },
+                    {
+                        "ticker": "SHOP",
+                        "name": "Shopify Inc.",
+                        "weight": 2.96
+                    },
+                    {
+                        "ticker": "PLTR",
+                        "name": "Palantir Technologies Inc.",
+                        "weight": 2.89
+                    }
+                ]
+            },
+            "IVES": {
+                "date": "2026-12-30",
+                "holdings": [
+                    {
+                        "ticker": "AVGO",
+                        "name": "Broadcom Inc.",
+                        "weight": 4.81
+                    },
+                    {
+                        "ticker": "NVDA",
+                        "name": "NVIDIA Corporation",
+                        "weight": 4.72
+                    },
+                    {
+                        "ticker": "AMD",
+                        "name": "Advanced Micro Devices, Inc.",
+                        "weight": 4.62
+                    },
+                    {
+                        "ticker": "AMZN",
+                        "name": "Amazon.com, Inc.",
+                        "weight": 4.59
+                    },
+                    {
+                        "ticker": "TSLA",
+                        "name": "Tesla, Inc.",
+                        "weight": 4.54
+                    },
+                    {
+                        "ticker": "GOOGL",
+                        "name": "Alphabet Inc.",
+                        "weight": 4.5
+                    },
+                    {
+                        "ticker": "MSFT",
+                        "name": "Microsoft Corporation",
+                        "weight": 4.49
+                    },
+                    {
+                        "ticker": "META",
+                        "name": "Meta Platforms, Inc.",
+                        "weight": 4.41
+                    },
+                    {
+                        "ticker": "AAPL",
+                        "name": "Apple Inc.",
+                        "weight": 4.39
+                    },
+                    {
+                        "ticker": "TSM",
+                        "name": "Taiwan Semiconductor Manufacturing Company Limited",
+                        "weight": 4.39
+                    }
+                ]
+            },
+            "GRNY": {
+                "date": "2026-12-30",
+                "holdings": [
+                    {
+                        "ticker": "PLTR",
+                        "name": "Palantir Technologies Inc.",
+                        "weight": 2.91
+                    },
+                    {
+                        "ticker": "ANET",
+                        "name": "Arista Networks, Inc.",
+                        "weight": 2.75
+                    },
+                    {
+                        "ticker": "PWR",
+                        "name": "Quanta Services, Inc.",
+                        "weight": 2.45
+                    },
+                    {
+                        "ticker": "GE",
+                        "name": "GE Aerospace",
+                        "weight": 2.4
+                    },
+                    {
+                        "ticker": "NFLX",
+                        "name": "Netflix, Inc.",
+                        "weight": 2.39
+                    },
+                    {
+                        "ticker": "V",
+                        "name": "Visa Inc.",
+                        "weight": 2.39
+                    },
+                    {
+                        "ticker": "LMT",
+                        "name": "Lockheed Martin Corporation",
+                        "weight": 2.37
+                    },
+                    {
+                        "ticker": "OKE",
+                        "name": "ONEOK, Inc.",
+                        "weight": 2.37
+                    },
+                    {
+                        "ticker": "SPCX",
+                        "name": "Space Exploration Technologies Corp.",
+                        "weight": 2.37
+                    },
+                    {
+                        "ticker": "HOOD",
+                        "name": "Robinhood Markets, Inc.",
+                        "weight": 2.36
+                    }
+                ]
+            }
+        },
+        "koact_date": "2026-12-30",
+        "koact_holdings": [
+            {
+                "name": "BLOOM ENERGY CORPORATION",
+                "ticker": "BE",
+                "weight": 8.12
+            },
+            {
+                "name": "Amazon.com Inc",
+                "ticker": "AMZN",
+                "weight": 7.02
+            },
+            {
+                "name": "ALPHABET INC-CL A",
+                "ticker": "GOOGL",
+                "weight": 5.65
+            },
+            {
+                "name": "Meta Platforms Inc-CL A",
+                "ticker": "META",
+                "weight": 5.0
+            },
+            {
+                "name": "Anthropic PBC",
+                "ticker": "ANT",
+                "weight": 4.67
+            },
+            {
+                "name": "Palantir Technologies Inc -A",
+                "ticker": "PLTR",
+                "weight": 4.62
+            },
+            {
+                "name": "BROADCOM LTD",
+                "ticker": "AVGO",
+                "weight": 3.87
+            },
+            {
+                "name": "MICROSOFT",
+                "ticker": "MSFT",
+                "weight": 3.78
+            },
+            {
+                "name": "Cloudflare Inc",
+                "ticker": "NET",
+                "weight": 3.62
+            },
+            {
+                "name": "MICRON TECH",
+                "ticker": "MU",
+                "weight": 3.41
+            }
+        ],
+        "time_date": "2026-12-29",
+        "time_holdings": [
+            {
+                "name": "Bloom Energy Corp",
+                "ticker": "BE",
+                "weight": 5.94
+            },
+            {
+                "name": "Alphabet Inc",
+                "ticker": "GOOGL",
+                "weight": 5.83
+            },
+            {
+                "name": "Meta Platforms Inc",
+                "ticker": "META",
+                "weight": 5.45
+            },
+            {
+                "name": "Anthropic PBC",
+                "ticker": "ANT",
+                "weight": 4.77
+            },
+            {
+                "name": "Microsoft Corp",
+                "ticker": "MSFT",
+                "weight": 4.45
+            },
+            {
+                "name": "Palo Alto Networks Inc",
+                "ticker": "PANW",
+                "weight": 4.36
+            },
+            {
+                "name": "Broadcom Inc",
+                "ticker": "AVGO",
+                "weight": 4.17
+            },
+            {
+                "name": "International Business Machines Corp",
+                "ticker": "IBM",
+                "weight": 4.16
+            },
+            {
+                "name": "Amazon.com Inc",
+                "ticker": "AMZN",
+                "weight": 3.46
+            },
+            {
+                "name": "Tesla Inc",
+                "ticker": "TSLA",
+                "weight": 3.36
+            }
+        ],
+        "updated_at": "12-30 07:25 KST"
     }
 };

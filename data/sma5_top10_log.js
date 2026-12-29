@@ -1,76 +1,4 @@
 const SMA5_TOP10_LOG = {
-  "2026-12-17": [
-    {
-      "ticker": "ALAB",
-      "name": "Astera Labs, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 18.38,
-      "rsi14": 57.38
-    },
-    {
-      "ticker": "CRWV",
-      "name": "CoreWeave, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 17.13,
-      "rsi14": 53.56
-    },
-    {
-      "ticker": "ARM",
-      "name": "Arm Holdings plc",
-      "sector": "Information Technology",
-      "dist_sma5": 16.21,
-      "rsi14": 56.88
-    },
-    {
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 14.94,
-      "rsi14": 56.93
-    },
-    {
-      "ticker": "STX",
-      "name": "Seagate Technology Holdings plc",
-      "sector": "Information Technology",
-      "dist_sma5": 14.93,
-      "rsi14": 60.06
-    },
-    {
-      "ticker": "WDC",
-      "name": "Western Digital Corporation",
-      "sector": "Information Technology",
-      "dist_sma5": 14.45,
-      "rsi14": 63.9
-    },
-    {
-      "ticker": "LITE",
-      "name": "Lumentum Holdings Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 14.1,
-      "rsi14": 60.64
-    },
-    {
-      "ticker": "NBIS",
-      "name": "Nebius Group N.V.",
-      "sector": "Communication Services",
-      "dist_sma5": 13.71,
-      "rsi14": 47.77
-    },
-    {
-      "ticker": "BE",
-      "name": "Bloom Energy Corporation",
-      "sector": "Industrials",
-      "dist_sma5": 13.48,
-      "rsi14": 56.28
-    },
-    {
-      "ticker": "MRVL",
-      "name": "Marvell Technology, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 13.06,
-      "rsi14": 58.63
-    }
-  ],
   "2026-12-18": [
     {
       "ticker": "CRWV",
@@ -501,6 +429,78 @@ const SMA5_TOP10_LOG = {
       "sector": "Consumer Discretionary",
       "dist_sma5": 2.13,
       "rsi14": 53.08
+    }
+  ],
+  "2026-12-29": [
+    {
+      "ticker": "OKTA",
+      "name": "Okta, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 4.44,
+      "rsi14": 65.85
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 3.07,
+      "rsi14": 75.3
+    },
+    {
+      "ticker": "PSX",
+      "name": "Phillips 66",
+      "sector": "Energy",
+      "dist_sma5": 2.95,
+      "rsi14": 62.8
+    },
+    {
+      "ticker": "NUE",
+      "name": "Nucor Corporation",
+      "sector": "Materials",
+      "dist_sma5": 2.71,
+      "rsi14": 65.96
+    },
+    {
+      "ticker": "VLO",
+      "name": "Valero Energy Corporation",
+      "sector": "Energy",
+      "dist_sma5": 2.51,
+      "rsi14": 63.63
+    },
+    {
+      "ticker": "MPC",
+      "name": "Marathon Petroleum Corporation",
+      "sector": "Energy",
+      "dist_sma5": 2.33,
+      "rsi14": 54.59
+    },
+    {
+      "ticker": "HUM",
+      "name": "Humana Inc.",
+      "sector": "Health Care",
+      "dist_sma5": 2.26,
+      "rsi14": 60.25
+    },
+    {
+      "ticker": "HSY",
+      "name": "The Hershey Company",
+      "sector": "Consumer Staples",
+      "dist_sma5": 2.17,
+      "rsi14": 56.58
+    },
+    {
+      "ticker": "COP",
+      "name": "ConocoPhillips",
+      "sector": "Energy",
+      "dist_sma5": 2.01,
+      "rsi14": 59.83
+    },
+    {
+      "ticker": "CVX",
+      "name": "Chevron Corporation",
+      "sector": "Energy",
+      "dist_sma5": 1.97,
+      "rsi14": 59.77
     }
   ]
 };

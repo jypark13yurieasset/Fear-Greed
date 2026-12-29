@@ -1,76 +1,4 @@
 const SMA5_LAGGARDS_LOG = {
-  "2026-12-17": [
-    {
-      "ticker": "ACN",
-      "name": "Accenture plc",
-      "sector": "Information Technology",
-      "dist_sma5": -5.78,
-      "rsi14": 36.23
-    },
-    {
-      "ticker": "PFE",
-      "name": "Pfizer Inc.",
-      "sector": "Health Care",
-      "dist_sma5": -2.86,
-      "rsi14": 31.51
-    },
-    {
-      "ticker": "TTWO",
-      "name": "Take-Two Interactive Software, Inc.",
-      "sector": "Communication Services",
-      "dist_sma5": -2.78,
-      "rsi14": 41.37
-    },
-    {
-      "ticker": "LYV",
-      "name": "Live Nation Entertainment, Inc.",
-      "sector": "Communication Services",
-      "dist_sma5": -2.37,
-      "rsi14": 52.48
-    },
-    {
-      "ticker": "DIS",
-      "name": "The Walt Disney Company",
-      "sector": "Communication Services",
-      "dist_sma5": -2.23,
-      "rsi14": 51.46
-    },
-    {
-      "ticker": "GILD",
-      "name": "Gilead Sciences, Inc.",
-      "sector": "Health Care",
-      "dist_sma5": -2.19,
-      "rsi14": 31.1
-    },
-    {
-      "ticker": "BMY",
-      "name": "Bristol-Myers Squibb Company",
-      "sector": "Health Care",
-      "dist_sma5": -2.18,
-      "rsi14": 30.42
-    },
-    {
-      "ticker": "RCL",
-      "name": "Royal Caribbean Cruises Ltd.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": -2.18,
-      "rsi14": 43.98
-    },
-    {
-      "ticker": "AZO",
-      "name": "AutoZone, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": -2.17,
-      "rsi14": 38.0
-    },
-    {
-      "ticker": "TRI",
-      "name": "Thomson Reuters Corporation",
-      "sector": "Industrials",
-      "dist_sma5": -2.16,
-      "rsi14": 37.3
-    }
-  ],
   "2026-12-18": [
     {
       "ticker": "NKE",
@@ -501,6 +429,78 @@ const SMA5_LAGGARDS_LOG = {
       "sector": "Financials",
       "dist_sma5": -1.98,
       "rsi14": 50.24
+    }
+  ],
+  "2026-12-29": [
+    {
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -5.37,
+      "rsi14": 44.78
+    },
+    {
+      "ticker": "ALAB",
+      "name": "Astera Labs, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -4.37,
+      "rsi14": 45.28
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Robinhood Markets, Inc.",
+      "sector": "Financials",
+      "dist_sma5": -3.55,
+      "rsi14": 47.42
+    },
+    {
+      "ticker": "RKLB",
+      "name": "Rocket Lab Corporation",
+      "sector": "Industrials",
+      "dist_sma5": -3.45,
+      "rsi14": 45.47
+    },
+    {
+      "ticker": "UBER",
+      "name": "Uber Technologies, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -3.04,
+      "rsi14": 34.72
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm Holdings plc",
+      "sector": "Information Technology",
+      "dist_sma5": -2.97,
+      "rsi14": 49.71
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group N.V.",
+      "sector": "Communication Services",
+      "dist_sma5": -2.76,
+      "rsi14": 42.63
+    },
+    {
+      "ticker": "KEYS",
+      "name": "Keysight Technologies, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -2.16,
+      "rsi14": 48.11
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corporation",
+      "sector": "Information Technology",
+      "dist_sma5": -2.14,
+      "rsi14": 52.27
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "sector": "Information Technology",
+      "dist_sma5": -2.13,
+      "rsi14": 49.37
     }
   ]
 };

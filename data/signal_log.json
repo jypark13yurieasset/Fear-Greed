@@ -1,269 +1,5 @@
 [
   {
-    "date": "2026-10-23",
-    "ticker": "META",
-    "name": "Meta Platforms, Inc.",
-    "type": "dead",
-    "streak": 2,
-    "entry_price": 642.6199951171875
-  },
-  {
-    "date": "2026-10-23",
-    "ticker": "VRTX",
-    "name": "Vertex Pharmaceuticals Incorporated",
-    "type": "golden",
-    "streak": 2,
-    "entry_price": 523.9299926757812
-  },
-  {
-    "date": "2026-10-23",
-    "ticker": "BMY",
-    "name": "Bristol-Myers Squibb Company",
-    "type": "golden",
-    "streak": 1,
-    "entry_price": 61.47999954223633
-  },
-  {
-    "date": "2026-10-23",
-    "ticker": "TT",
-    "name": "Trane Technologies plc",
-    "type": "dead",
-    "streak": 1,
-    "entry_price": 444.8999938964844
-  },
-  {
-    "date": "2026-10-23",
-    "ticker": "USB",
-    "name": "U.S. Bancorp",
-    "type": "golden",
-    "streak": 1,
-    "entry_price": 59.58000183105469
-  },
-  {
-    "date": "2026-10-23",
-    "ticker": "MMM",
-    "name": "3M Company",
-    "type": "golden",
-    "streak": 3,
-    "entry_price": 173.4600067138672
-  },
-  {
-    "date": "2026-10-23",
-    "ticker": "SNPS",
-    "name": "Synopsys, Inc.",
-    "type": "dead",
-    "streak": 1,
-    "entry_price": 430.1400146484375
-  },
-  {
-    "date": "2026-10-23",
-    "ticker": "SLB",
-    "name": "SLB N.V.",
-    "type": "golden",
-    "streak": 1,
-    "entry_price": 53.060001373291016
-  },
-  {
-    "date": "2026-10-23",
-    "ticker": "SPG",
-    "name": "Simon Property Group, Inc.",
-    "type": "golden",
-    "streak": 3,
-    "entry_price": 211.6300048828125
-  },
-  {
-    "date": "2026-10-23",
-    "ticker": "URI",
-    "name": "United Rentals, Inc.",
-    "type": "golden",
-    "streak": 3,
-    "entry_price": 1098.8800048828125
-  },
-  {
-    "date": "2026-10-23",
-    "ticker": "TEL",
-    "name": "TE Connectivity plc",
-    "type": "dead",
-    "streak": 2,
-    "entry_price": 208.0500030517578
-  },
-  {
-    "date": "2026-10-23",
-    "ticker": "D",
-    "name": "Dominion Energy, Inc.",
-    "type": "golden",
-    "streak": 2,
-    "entry_price": 65.19999694824219
-  },
-  {
-    "date": "2026-10-23",
-    "ticker": "AME",
-    "name": "AMETEK, Inc.",
-    "type": "dead",
-    "streak": 2,
-    "entry_price": 240.02999877929688
-  },
-  {
-    "date": "2026-10-23",
-    "ticker": "FITB",
-    "name": "Fifth Third Bancorp",
-    "type": "golden",
-    "streak": 1,
-    "entry_price": 52.97999954223633
-  },
-  {
-    "date": "2026-10-23",
-    "ticker": "VST",
-    "name": "Vistra Corp.",
-    "type": "dead",
-    "streak": 1,
-    "entry_price": 140.16000366210938
-  },
-  {
-    "date": "2026-10-23",
-    "ticker": "WAB",
-    "name": "Westinghouse Air Brake Technologies Corporation",
-    "type": "dead",
-    "streak": 2,
-    "entry_price": 272.3500061035156
-  },
-  {
-    "date": "2026-10-26",
-    "ticker": "AMZN",
-    "name": "Amazon.com, Inc.",
-    "type": "dead",
-    "streak": 2,
-    "entry_price": 249.08999633789062
-  },
-  {
-    "date": "2026-10-26",
-    "ticker": "META",
-    "name": "Meta Platforms, Inc.",
-    "type": "dead",
-    "streak": 3,
-    "entry_price": 630.5599975585938
-  },
-  {
-    "date": "2026-10-26",
-    "ticker": "JNJ",
-    "name": "Johnson & Johnson",
-    "type": "golden",
-    "streak": 1,
-    "entry_price": 266.29998779296875
-  },
-  {
-    "date": "2026-10-26",
-    "ticker": "MRK",
-    "name": "Merck & Co., Inc.",
-    "type": "dead",
-    "streak": 1,
-    "entry_price": 140.61000061035156
-  },
-  {
-    "date": "2026-10-26",
-    "ticker": "VRTX",
-    "name": "Vertex Pharmaceuticals Incorporated",
-    "type": "golden",
-    "streak": 3,
-    "entry_price": 517.489990234375
-  },
-  {
-    "date": "2026-10-26",
-    "ticker": "BMY",
-    "name": "Bristol-Myers Squibb Company",
-    "type": "golden",
-    "streak": 2,
-    "entry_price": 61.61000061035156
-  },
-  {
-    "date": "2026-10-26",
-    "ticker": "GD",
-    "name": "General Dynamics Corporation",
-    "type": "golden",
-    "streak": 1,
-    "entry_price": 357.0400085449219
-  },
-  {
-    "date": "2026-10-26",
-    "ticker": "USB",
-    "name": "U.S. Bancorp",
-    "type": "golden",
-    "streak": 2,
-    "entry_price": 59.70000076293945
-  },
-  {
-    "date": "2026-10-26",
-    "ticker": "SLB",
-    "name": "SLB N.V.",
-    "type": "golden",
-    "streak": 2,
-    "entry_price": 53.08000183105469
-  },
-  {
-    "date": "2026-10-26",
-    "ticker": "D",
-    "name": "Dominion Energy, Inc.",
-    "type": "golden",
-    "streak": 3,
-    "entry_price": 65.0999984741211
-  },
-  {
-    "date": "2026-10-26",
-    "ticker": "AME",
-    "name": "AMETEK, Inc.",
-    "type": "dead",
-    "streak": 3,
-    "entry_price": 242.80999755859375
-  },
-  {
-    "date": "2026-10-26",
-    "ticker": "FITB",
-    "name": "Fifth Third Bancorp",
-    "type": "golden",
-    "streak": 2,
-    "entry_price": 53.099998474121094
-  },
-  {
-    "date": "2026-10-26",
-    "ticker": "VST",
-    "name": "Vistra Corp.",
-    "type": "dead",
-    "streak": 2,
-    "entry_price": 141.72999572753906
-  },
-  {
-    "date": "2026-10-26",
-    "ticker": "WAB",
-    "name": "Westinghouse Air Brake Technologies Corporation",
-    "type": "dead",
-    "streak": 3,
-    "entry_price": 277.6700134277344
-  },
-  {
-    "date": "2026-10-26",
-    "ticker": "PDD",
-    "name": "PDD Holdings Inc.",
-    "type": "dead",
-    "streak": 1,
-    "entry_price": 78.12999725341797
-  },
-  {
-    "date": "2026-10-26",
-    "ticker": "MELI",
-    "name": "MercadoLibre, Inc.",
-    "type": "dead",
-    "streak": 1,
-    "entry_price": 1668.719970703125
-  },
-  {
-    "date": "2026-10-27",
-    "ticker": "AMZN",
-    "name": "Amazon.com, Inc.",
-    "type": "dead",
-    "streak": 3,
-    "entry_price": 253.10000610351562
-  },
-  {
     "date": "2026-10-27",
     "ticker": "JNJ",
     "name": "Johnson & Johnson",
@@ -7998,5 +7734,269 @@
     "type": "golden",
     "streak": 1,
     "entry_price": 288.1300048828125
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "XOM",
+    "name": "Exxon Mobil Corporation",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 162.83999633789062
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "ABBV",
+    "name": "AbbVie Inc.",
+    "type": "golden",
+    "streak": 3,
+    "entry_price": 295.0400085449219
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "CVX",
+    "name": "Chevron Corporation",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 215.1300048828125
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "BLK",
+    "name": "BlackRock, Inc.",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 1138.93994140625
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "COP",
+    "name": "ConocoPhillips",
+    "type": "golden",
+    "streak": 2,
+    "entry_price": 139.55999755859375
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "PGR",
+    "name": "The Progressive Corporation",
+    "type": "golden",
+    "streak": 2,
+    "entry_price": 232.3300018310547
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "MO",
+    "name": "Altria Group, Inc.",
+    "type": "golden",
+    "streak": 2,
+    "entry_price": 77.77999877929688
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "SBUX",
+    "name": "Starbucks Corporation",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 107.81999969482422
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "SO",
+    "name": "The Southern Company",
+    "type": "golden",
+    "streak": 2,
+    "entry_price": 94.08999633789062
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "PSX",
+    "name": "Phillips 66",
+    "type": "golden",
+    "streak": 3,
+    "entry_price": 261.8500061035156
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "MMM",
+    "name": "3M Company",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 190.66000366210938
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "WM",
+    "name": "Waste Management, Inc.",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 243.4199981689453
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "ECL",
+    "name": "Ecolab Inc.",
+    "type": "golden",
+    "streak": 2,
+    "entry_price": 306.7099914550781
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "ELV",
+    "name": "Elevance Health, Inc.",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 394.9200134277344
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "ITW",
+    "name": "Illinois Tool Works Inc.",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 281.5400085449219
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "SNPS",
+    "name": "Synopsys, Inc.",
+    "type": "dead",
+    "streak": 3,
+    "entry_price": 419.6600036621094
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "EOG",
+    "name": "EOG Resources, Inc.",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 150.44000244140625
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "NSC",
+    "name": "Norfolk Southern Corporation",
+    "type": "golden",
+    "streak": 3,
+    "entry_price": 334.7900085449219
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "RSG",
+    "name": "Republic Services, Inc.",
+    "type": "golden",
+    "streak": 2,
+    "entry_price": 251.83999633789062
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "AJG",
+    "name": "Arthur J. Gallagher & Co.",
+    "type": "golden",
+    "streak": 2,
+    "entry_price": 288.3599853515625
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "FDX",
+    "name": "FedEx Corporation",
+    "type": "golden",
+    "streak": 2,
+    "entry_price": 315.19000244140625
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "ALL",
+    "name": "The Allstate Corporation",
+    "type": "golden",
+    "streak": 2,
+    "entry_price": 264.739990234375
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "D",
+    "name": "Dominion Energy, Inc.",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 67.06999969482422
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "BDX",
+    "name": "Becton, Dickinson and Company",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 214.38999938964844
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "GRMN",
+    "name": "Garmin Ltd.",
+    "type": "golden",
+    "streak": 2,
+    "entry_price": 285.7300109863281
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "DAL",
+    "name": "Delta Air Lines, Inc.",
+    "type": "golden",
+    "streak": 3,
+    "entry_price": 83.13999938964844
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "XEL",
+    "name": "Xcel Energy Inc.",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 79.7300033569336
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "WAB",
+    "name": "Westinghouse Air Brake Technologies Corporation",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 289.92999267578125
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "MSCI",
+    "name": "MSCI Inc.",
+    "type": "golden",
+    "streak": 1,
+    "entry_price": 653.530029296875
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "KR",
+    "name": "The Kroger Co.",
+    "type": "golden",
+    "streak": 2,
+    "entry_price": 68.45999908447266
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "WEC",
+    "name": "WEC Energy Group, Inc.",
+    "type": "golden",
+    "streak": 2,
+    "entry_price": 117.61000061035156
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "VMC",
+    "name": "Vulcan Materials Company",
+    "type": "golden",
+    "streak": 2,
+    "entry_price": 287.69000244140625
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "RKLB",
+    "name": "Rocket Lab Corporation",
+    "type": "dead",
+    "streak": 1,
+    "entry_price": 53.66999816894531
   }
 ]
