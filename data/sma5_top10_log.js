@@ -1,76 +1,4 @@
 const SMA5_TOP10_LOG = {
-  "2026-12-18": [
-    {
-      "ticker": "CRWV",
-      "name": "CoreWeave, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 18.07,
-      "rsi14": 57.46
-    },
-    {
-      "ticker": "ALAB",
-      "name": "Astera Labs, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 13.72,
-      "rsi14": 58.04
-    },
-    {
-      "ticker": "ARM",
-      "name": "Arm Holdings plc",
-      "sector": "Information Technology",
-      "dist_sma5": 12.6,
-      "rsi14": 57.77
-    },
-    {
-      "ticker": "NBIS",
-      "name": "Nebius Group N.V.",
-      "sector": "Communication Services",
-      "dist_sma5": 12.5,
-      "rsi14": 49.7
-    },
-    {
-      "ticker": "P",
-      "name": "Everpure, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 11.88,
-      "rsi14": 65.38
-    },
-    {
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 11.55,
-      "rsi14": 57.64
-    },
-    {
-      "ticker": "NTAP",
-      "name": "NetApp, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 9.91,
-      "rsi14": 61.42
-    },
-    {
-      "ticker": "ANET",
-      "name": "Arista Networks, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 9.84,
-      "rsi14": 68.21
-    },
-    {
-      "ticker": "BE",
-      "name": "Bloom Energy Corporation",
-      "sector": "Industrials",
-      "dist_sma5": 9.51,
-      "rsi14": 56.48
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
-      "sector": "Information Technology",
-      "dist_sma5": 9.45,
-      "rsi14": 46.08
-    }
-  ],
   "2026-12-21": [
     {
       "ticker": "P",
@@ -501,6 +429,78 @@ const SMA5_TOP10_LOG = {
       "sector": "Energy",
       "dist_sma5": 1.97,
       "rsi14": 59.77
+    }
+  ],
+  "2026-12-30": [
+    {
+      "ticker": "OKTA",
+      "name": "Okta, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 6.83,
+      "rsi14": 69.87
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 4.57,
+      "rsi14": 77.69
+    },
+    {
+      "ticker": "MRNA",
+      "name": "Moderna, Inc.",
+      "sector": "Health Care",
+      "dist_sma5": 4.06,
+      "rsi14": 59.38
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike Holdings, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 3.76,
+      "rsi14": 64.12
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 3.41,
+      "rsi14": 76.09
+    },
+    {
+      "ticker": "ABT",
+      "name": "Abbott Laboratories",
+      "sector": "Health Care",
+      "dist_sma5": 3.04,
+      "rsi14": 64.53
+    },
+    {
+      "ticker": "DDOG",
+      "name": "Datadog, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 2.86,
+      "rsi14": 56.59
+    },
+    {
+      "ticker": "CSCO",
+      "name": "Cisco Systems, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 2.7,
+      "rsi14": 77.96
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 1.95,
+      "rsi14": 70.64
+    },
+    {
+      "ticker": "MPC",
+      "name": "Marathon Petroleum Corporation",
+      "sector": "Energy",
+      "dist_sma5": 1.71,
+      "rsi14": 54.3
     }
   ]
 };

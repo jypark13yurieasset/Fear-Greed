@@ -1,76 +1,4 @@
 const SMA5_LAGGARDS_LOG = {
-  "2026-12-18": [
-    {
-      "ticker": "NKE",
-      "name": "NIKE, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": -5.32,
-      "rsi14": 34.19
-    },
-    {
-      "ticker": "DHI",
-      "name": "D.R. Horton, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": -2.44,
-      "rsi14": 31.8
-    },
-    {
-      "ticker": "PFE",
-      "name": "Pfizer Inc.",
-      "sector": "Health Care",
-      "dist_sma5": -2.2,
-      "rsi14": 30.29
-    },
-    {
-      "ticker": "AZO",
-      "name": "AutoZone, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": -1.75,
-      "rsi14": 36.35
-    },
-    {
-      "ticker": "LLY",
-      "name": "Eli Lilly and Company",
-      "sector": "Health Care",
-      "dist_sma5": -1.6,
-      "rsi14": 37.99
-    },
-    {
-      "ticker": "HSY",
-      "name": "The Hershey Company",
-      "sector": "Consumer Staples",
-      "dist_sma5": -1.49,
-      "rsi14": 40.67
-    },
-    {
-      "ticker": "CRM",
-      "name": "Salesforce, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": -1.37,
-      "rsi14": 23.85
-    },
-    {
-      "ticker": "CMG",
-      "name": "Chipotle Mexican Grill, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": -1.06,
-      "rsi14": 46.05
-    },
-    {
-      "ticker": "CPRT",
-      "name": "Copart, Inc.",
-      "sector": "Industrials",
-      "dist_sma5": -0.99,
-      "rsi14": 57.08
-    },
-    {
-      "ticker": "ORLY",
-      "name": "O'Reilly Automotive, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": -0.9,
-      "rsi14": 36.18
-    }
-  ],
   "2026-12-21": [
     {
       "ticker": "DHI",
@@ -501,6 +429,78 @@ const SMA5_LAGGARDS_LOG = {
       "sector": "Information Technology",
       "dist_sma5": -2.13,
       "rsi14": 49.37
+    }
+  ],
+  "2026-12-30": [
+    {
+      "ticker": "SKYD",
+      "name": "Skydance Corporation",
+      "sector": "Communication Services",
+      "dist_sma5": -5.42,
+      "rsi14": 55.06
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -5.34,
+      "rsi14": 43.33
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group N.V.",
+      "sector": "Communication Services",
+      "dist_sma5": -4.89,
+      "rsi14": 41.06
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Robinhood Markets, Inc.",
+      "sector": "Financials",
+      "dist_sma5": -4.66,
+      "rsi14": 44.68
+    },
+    {
+      "ticker": "RKT",
+      "name": "Rocket Companies, Inc.",
+      "sector": "Financials",
+      "dist_sma5": -4.46,
+      "rsi14": 45.43
+    },
+    {
+      "ticker": "ALAB",
+      "name": "Astera Labs, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -4.46,
+      "rsi14": 44.47
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm Holdings plc",
+      "sector": "Information Technology",
+      "dist_sma5": -4.12,
+      "rsi14": 47.53
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "sector": "Information Technology",
+      "dist_sma5": -3.26,
+      "rsi14": 48.21
+    },
+    {
+      "ticker": "UBER",
+      "name": "Uber Technologies, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -3.17,
+      "rsi14": 33.03
+    },
+    {
+      "ticker": "PDD",
+      "name": "PDD Holdings Inc.",
+      "sector": "Consumer Discretionary",
+      "dist_sma5": -3.03,
+      "rsi14": 47.79
     }
   ]
 };

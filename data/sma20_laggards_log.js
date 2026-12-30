@@ -1,76 +1,4 @@
 const SMA20_LAGGARDS_LOG = {
-  "2026-12-18": [
-    {
-      "ticker": "MSTR",
-      "name": "Strategy Inc",
-      "sector": "Information Technology",
-      "dist_sma20": -15.32,
-      "rsi14": 31.26
-    },
-    {
-      "ticker": "CRM",
-      "name": "Salesforce, Inc.",
-      "sector": "Information Technology",
-      "dist_sma20": -11.67,
-      "rsi14": 23.85
-    },
-    {
-      "ticker": "DHI",
-      "name": "D.R. Horton, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma20": -9.97,
-      "rsi14": 31.8
-    },
-    {
-      "ticker": "NKE",
-      "name": "NIKE, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma20": -8.51,
-      "rsi14": 34.19
-    },
-    {
-      "ticker": "BMY",
-      "name": "Bristol-Myers Squibb Company",
-      "sector": "Health Care",
-      "dist_sma20": -8.29,
-      "rsi14": 34.95
-    },
-    {
-      "ticker": "AZO",
-      "name": "AutoZone, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma20": -7.36,
-      "rsi14": 36.35
-    },
-    {
-      "ticker": "PFE",
-      "name": "Pfizer Inc.",
-      "sector": "Health Care",
-      "dist_sma20": -7.34,
-      "rsi14": 30.29
-    },
-    {
-      "ticker": "GILD",
-      "name": "Gilead Sciences, Inc.",
-      "sector": "Health Care",
-      "dist_sma20": -7.14,
-      "rsi14": 35.36
-    },
-    {
-      "ticker": "CRH",
-      "name": "CRH plc",
-      "sector": "Materials",
-      "dist_sma20": -6.62,
-      "rsi14": 40.23
-    },
-    {
-      "ticker": "MET",
-      "name": "MetLife, Inc.",
-      "sector": "Financials",
-      "dist_sma20": -6.55,
-      "rsi14": 35.08
-    }
-  ],
   "2026-12-21": [
     {
       "ticker": "MSTR",
@@ -501,6 +429,78 @@ const SMA20_LAGGARDS_LOG = {
       "sector": "Information Technology",
       "dist_sma20": -4.93,
       "rsi14": 42.23
+    }
+  ],
+  "2026-12-30": [
+    {
+      "ticker": "CDNS",
+      "name": "Cadence Design Systems, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": -8.71,
+      "rsi14": 36.1
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": -7.66,
+      "rsi14": 24.79
+    },
+    {
+      "ticker": "DHI",
+      "name": "D.R. Horton, Inc.",
+      "sector": "Consumer Discretionary",
+      "dist_sma20": -7.66,
+      "rsi14": 30.96
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group N.V.",
+      "sector": "Communication Services",
+      "dist_sma20": -7.53,
+      "rsi14": 41.06
+    },
+    {
+      "ticker": "EBAY",
+      "name": "eBay Inc.",
+      "sector": "Consumer Discretionary",
+      "dist_sma20": -6.99,
+      "rsi14": 32.24
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": -6.71,
+      "rsi14": 43.33
+    },
+    {
+      "ticker": "EL",
+      "name": "The Estée Lauder Companies Inc.",
+      "sector": "Consumer Staples",
+      "dist_sma20": -6.38,
+      "rsi14": 37.85
+    },
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials, Inc.",
+      "sector": "Information Technology",
+      "dist_sma20": -6.32,
+      "rsi14": 40.43
+    },
+    {
+      "ticker": "LRCX",
+      "name": "Lam Research Corporation",
+      "sector": "Information Technology",
+      "dist_sma20": -5.96,
+      "rsi14": 41.05
+    },
+    {
+      "ticker": "TTWO",
+      "name": "Take-Two Interactive Software, Inc.",
+      "sector": "Communication Services",
+      "dist_sma20": -5.9,
+      "rsi14": 41.4
     }
   ]
 };
