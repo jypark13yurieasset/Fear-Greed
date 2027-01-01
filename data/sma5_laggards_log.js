@@ -1,76 +1,4 @@
 const SMA5_LAGGARDS_LOG = {
-  "2026-12-21": [
-    {
-      "ticker": "DHI",
-      "name": "D.R. Horton, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": -2.62,
-      "rsi14": 29.74
-    },
-    {
-      "ticker": "NKE",
-      "name": "NIKE, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": -2.17,
-      "rsi14": 37.96
-    },
-    {
-      "ticker": "CCEP",
-      "name": "Coca-Cola Europacific Partners PLC",
-      "sector": "Consumer Staples",
-      "dist_sma5": -2.08,
-      "rsi14": 39.2
-    },
-    {
-      "ticker": "YUM",
-      "name": "Yum! Brands, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": -1.79,
-      "rsi14": 45.21
-    },
-    {
-      "ticker": "TGT",
-      "name": "Target Corporation",
-      "sector": "Consumer Staples",
-      "dist_sma5": -1.76,
-      "rsi14": 41.95
-    },
-    {
-      "ticker": "CRM",
-      "name": "Salesforce, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": -1.69,
-      "rsi14": 22.79
-    },
-    {
-      "ticker": "TJX",
-      "name": "The TJX Companies, Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": -1.39,
-      "rsi14": 47.04
-    },
-    {
-      "ticker": "EL",
-      "name": "The Estée Lauder Companies Inc.",
-      "sector": "Consumer Staples",
-      "dist_sma5": -1.27,
-      "rsi14": 42.22
-    },
-    {
-      "ticker": "EBAY",
-      "name": "eBay Inc.",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": -1.19,
-      "rsi14": 32.97
-    },
-    {
-      "ticker": "ADSK",
-      "name": "Autodesk, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": -1.02,
-      "rsi14": 33.73
-    }
-  ],
   "2026-12-22": [
     {
       "ticker": "CDNS",
@@ -501,6 +429,78 @@ const SMA5_LAGGARDS_LOG = {
       "sector": "Consumer Discretionary",
       "dist_sma5": -3.03,
       "rsi14": 47.79
+    }
+  ],
+  "2026-12-31": [
+    {
+      "ticker": "SKYD",
+      "name": "Skydance Corporation",
+      "sector": "Communication Services",
+      "dist_sma5": -5.6,
+      "rsi14": 53.33
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": -5.47,
+      "rsi14": 41.47
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group N.V.",
+      "sector": "Communication Services",
+      "dist_sma5": -5.41,
+      "rsi14": 39.83
+    },
+    {
+      "ticker": "CARR",
+      "name": "Carrier Global Corporation",
+      "sector": "Industrials",
+      "dist_sma5": -4.78,
+      "rsi14": 31.94
+    },
+    {
+      "ticker": "ANT",
+      "name": "Anthropic, PBC",
+      "sector": "Information Technology",
+      "dist_sma5": -4.76,
+      "rsi14": 59.92
+    },
+    {
+      "ticker": "RKT",
+      "name": "Rocket Companies, Inc.",
+      "sector": "Financials",
+      "dist_sma5": -4.74,
+      "rsi14": 43.14
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm Holdings plc",
+      "sector": "Information Technology",
+      "dist_sma5": -4.55,
+      "rsi14": 45.64
+    },
+    {
+      "ticker": "VST",
+      "name": "Vistra Corp.",
+      "sector": "Utilities",
+      "dist_sma5": -4.32,
+      "rsi14": 51.01
+    },
+    {
+      "ticker": "MDLN",
+      "name": "Medline Inc.",
+      "sector": "Health Care",
+      "dist_sma5": -4.19,
+      "rsi14": 44.04
+    },
+    {
+      "ticker": "IBKR",
+      "name": "Interactive Brokers Group, Inc.",
+      "sector": "Financials",
+      "dist_sma5": -4.02,
+      "rsi14": 45.34
     }
   ]
 };

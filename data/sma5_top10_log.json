@@ -1,76 +1,4 @@
 {
-  "2026-12-21": [
-    {
-      "ticker": "P",
-      "name": "Everpure, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 9.33,
-      "rsi14": 67.09
-    },
-    {
-      "ticker": "VST",
-      "name": "Vistra Corp.",
-      "sector": "Utilities",
-      "dist_sma5": 8.85,
-      "rsi14": 65.32
-    },
-    {
-      "ticker": "ARM",
-      "name": "Arm Holdings plc",
-      "sector": "Information Technology",
-      "dist_sma5": 8.08,
-      "rsi14": 58.46
-    },
-    {
-      "ticker": "GM",
-      "name": "General Motors Company",
-      "sector": "Consumer Discretionary",
-      "dist_sma5": 7.99,
-      "rsi14": 65.01
-    },
-    {
-      "ticker": "ANET",
-      "name": "Arista Networks, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 7.68,
-      "rsi14": 69.74
-    },
-    {
-      "ticker": "HOOD",
-      "name": "Robinhood Markets, Inc.",
-      "sector": "Financials",
-      "dist_sma5": 7.48,
-      "rsi14": 52.81
-    },
-    {
-      "ticker": "FTNT",
-      "name": "Fortinet, Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 7.2,
-      "rsi14": 70.33
-    },
-    {
-      "ticker": "PLTR",
-      "name": "Palantir Technologies Inc.",
-      "sector": "Information Technology",
-      "dist_sma5": 7.05,
-      "rsi14": 68.83
-    },
-    {
-      "ticker": "APP",
-      "name": "AppLovin Corporation",
-      "sector": "Communication Services",
-      "dist_sma5": 6.99,
-      "rsi14": 72.89
-    },
-    {
-      "ticker": "AXON",
-      "name": "Axon Enterprise, Inc.",
-      "sector": "Industrials",
-      "dist_sma5": 6.93,
-      "rsi14": 70.3
-    }
-  ],
   "2026-12-22": [
     {
       "ticker": "MSTR",
@@ -501,6 +429,78 @@
       "sector": "Energy",
       "dist_sma5": 1.71,
       "rsi14": 54.3
+    }
+  ],
+  "2026-12-31": [
+    {
+      "ticker": "FCX",
+      "name": "Freeport-McMoRan Inc.",
+      "sector": "Materials",
+      "dist_sma5": 8.37,
+      "rsi14": 60.02
+    },
+    {
+      "ticker": "OKTA",
+      "name": "Okta, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 3.14,
+      "rsi14": 66.18
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 2.58,
+      "rsi14": 76.35
+    },
+    {
+      "ticker": "MRNA",
+      "name": "Moderna, Inc.",
+      "sector": "Health Care",
+      "dist_sma5": 1.88,
+      "rsi14": 56.84
+    },
+    {
+      "ticker": "ACN",
+      "name": "Accenture plc",
+      "sector": "Information Technology",
+      "dist_sma5": 1.83,
+      "rsi14": 51.99
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike Holdings, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 1.82,
+      "rsi14": 62.3
+    },
+    {
+      "ticker": "MPC",
+      "name": "Marathon Petroleum Corporation",
+      "sector": "Energy",
+      "dist_sma5": 1.73,
+      "rsi14": 56.0
+    },
+    {
+      "ticker": "VLO",
+      "name": "Valero Energy Corporation",
+      "sector": "Energy",
+      "dist_sma5": 1.6,
+      "rsi14": 63.27
+    },
+    {
+      "ticker": "CBOE",
+      "name": "Cboe Global Markets, Inc.",
+      "sector": "Financials",
+      "dist_sma5": 1.5,
+      "rsi14": 64.01
+    },
+    {
+      "ticker": "DDOG",
+      "name": "Datadog, Inc.",
+      "sector": "Information Technology",
+      "dist_sma5": 1.42,
+      "rsi14": 55.35
     }
   ]
 }

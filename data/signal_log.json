@@ -1,133 +1,5 @@
 [
   {
-    "date": "2026-10-29",
-    "ticker": "WFC",
-    "name": "Wells Fargo & Company",
-    "type": "golden",
-    "streak": 2,
-    "entry_price": 84.80999755859375
-  },
-  {
-    "date": "2026-10-29",
-    "ticker": "QCOM",
-    "name": "QUALCOMM Incorporated",
-    "type": "golden",
-    "streak": 2,
-    "entry_price": 185.41000366210938
-  },
-  {
-    "date": "2026-10-29",
-    "ticker": "NOW",
-    "name": "ServiceNow, Inc.",
-    "type": "dead",
-    "streak": 1,
-    "entry_price": 109.66999816894531
-  },
-  {
-    "date": "2026-10-29",
-    "ticker": "VLO",
-    "name": "Valero Energy Corporation",
-    "type": "dead",
-    "streak": 2,
-    "entry_price": 384.57000732421875
-  },
-  {
-    "date": "2026-10-29",
-    "ticker": "BNY",
-    "name": "The Bank of New York Mellon Cor",
-    "type": "golden",
-    "streak": 2,
-    "entry_price": 149.3699951171875
-  },
-  {
-    "date": "2026-10-29",
-    "ticker": "FTNT",
-    "name": "Fortinet, Inc.",
-    "type": "dead",
-    "streak": 1,
-    "entry_price": 139.10000610351562
-  },
-  {
-    "date": "2026-10-29",
-    "ticker": "JCI",
-    "name": "Johnson Controls International plc",
-    "type": "golden",
-    "streak": 2,
-    "entry_price": 158.27000427246094
-  },
-  {
-    "date": "2026-10-29",
-    "ticker": "CDNS",
-    "name": "Cadence Design Systems, Inc.",
-    "type": "golden",
-    "streak": 1,
-    "entry_price": 342.75
-  },
-  {
-    "date": "2026-10-29",
-    "ticker": "PNC",
-    "name": "The PNC Financial Services Group, Inc.",
-    "type": "golden",
-    "streak": 1,
-    "entry_price": 231.8300018310547
-  },
-  {
-    "date": "2026-10-29",
-    "ticker": "WMB",
-    "name": "The Williams Companies, Inc.",
-    "type": "golden",
-    "streak": 3,
-    "entry_price": 74.87999725341797
-  },
-  {
-    "date": "2026-10-29",
-    "ticker": "TEL",
-    "name": "TE Connectivity plc",
-    "type": "golden",
-    "streak": 3,
-    "entry_price": 222.75999450683594
-  },
-  {
-    "date": "2026-10-29",
-    "ticker": "BSX",
-    "name": "Boston Scientific Corporation",
-    "type": "dead",
-    "streak": 1,
-    "entry_price": 42.689998626708984
-  },
-  {
-    "date": "2026-10-29",
-    "ticker": "ROK",
-    "name": "Rockwell Automation, Inc.",
-    "type": "golden",
-    "streak": 2,
-    "entry_price": 451.3999938964844
-  },
-  {
-    "date": "2026-10-29",
-    "ticker": "MCHP",
-    "name": "Microchip Technology Incorporated",
-    "type": "golden",
-    "streak": 1,
-    "entry_price": 81.12000274658203
-  },
-  {
-    "date": "2026-10-29",
-    "ticker": "ODFL",
-    "name": "Old Dominion Freight Line, Inc.",
-    "type": "dead",
-    "streak": 2,
-    "entry_price": 172.35000610351562
-  },
-  {
-    "date": "2026-10-30",
-    "ticker": "JPM",
-    "name": "JPMorgan Chase & Co.",
-    "type": "golden",
-    "streak": 2,
-    "entry_price": 337.0400085449219
-  },
-  {
     "date": "2026-10-30",
     "ticker": "MRK",
     "name": "Merck & Co., Inc.",
@@ -7998,5 +7870,133 @@
     "type": "dead",
     "streak": 2,
     "entry_price": 53.459999084472656
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "MU",
+    "name": "Micron Technology, Inc.",
+    "type": "dead",
+    "streak": 2,
+    "entry_price": 680.030029296875
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "XOM",
+    "name": "Exxon Mobil Corporation",
+    "type": "golden",
+    "streak": 3,
+    "entry_price": 163.72999572753906
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "CVX",
+    "name": "Chevron Corporation",
+    "type": "golden",
+    "streak": 3,
+    "entry_price": 215.8699951171875
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "SBUX",
+    "name": "Starbucks Corporation",
+    "type": "golden",
+    "streak": 3,
+    "entry_price": 105.70999908447266
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "SO",
+    "name": "The Southern Company",
+    "type": "dead",
+    "streak": 1,
+    "entry_price": 92.62999725341797
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "ABNB",
+    "name": "Airbnb, Inc.",
+    "type": "dead",
+    "streak": 1,
+    "entry_price": 178.10000610351562
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "MPC",
+    "name": "Marathon Petroleum Corporation",
+    "type": "golden",
+    "streak": 2,
+    "entry_price": 379.1199951171875
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "WM",
+    "name": "Waste Management, Inc.",
+    "type": "golden",
+    "streak": 3,
+    "entry_price": 240.2100067138672
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "ELV",
+    "name": "Elevance Health, Inc.",
+    "type": "golden",
+    "streak": 3,
+    "entry_price": 391.07000732421875
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "ECL",
+    "name": "Ecolab Inc.",
+    "type": "dead",
+    "streak": 1,
+    "entry_price": 299.55999755859375
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "EOG",
+    "name": "EOG Resources, Inc.",
+    "type": "golden",
+    "streak": 3,
+    "entry_price": 149.1999969482422
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "BDX",
+    "name": "Becton, Dickinson and Company",
+    "type": "golden",
+    "streak": 3,
+    "entry_price": 211.1999969482422
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "O",
+    "name": "Realty Income Corporation",
+    "type": "dead",
+    "streak": 1,
+    "entry_price": 57.68000030517578
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "VEEV",
+    "name": "Veeva Systems Inc.",
+    "type": "golden",
+    "streak": 2,
+    "entry_price": 277.5899963378906
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "PAYX",
+    "name": "Paychex, Inc.",
+    "type": "golden",
+    "streak": 2,
+    "entry_price": 113.87999725341797
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "RKLB",
+    "name": "Rocket Lab Corporation",
+    "type": "dead",
+    "streak": 3,
+    "entry_price": 51.95000076293945
   }
 ]
